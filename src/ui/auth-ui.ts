@@ -185,7 +185,7 @@ function updateSyncIndicator(indicator: HTMLSpanElement, status: SyncStatus): vo
 	indicator.title = `Sync: ${status}`;
 
 	if (status === "idle") {
-		indicator.classList.remove("hidden");
+		indicator.classList.add("hidden");
 	} else {
 		indicator.classList.remove("hidden");
 	}
@@ -212,8 +212,15 @@ export function initAuthUI(): void {
 		showModal(container);
 	});
 
+	// Track sync listener unsubscribe to prevent memory leaks
+	let unsubSyncStatus: (() => void) | null = null;
+
 	// Update UI based on auth state
 	const renderLoggedIn = (email: string) => {
+		if (unsubSyncStatus) {
+			unsubSyncStatus();
+			unsubSyncStatus = null;
+		}
 		wrapper.innerHTML = "";
 		const userInfo = createUserInfo(email);
 		const newSyncIndicator = createSyncIndicator();
@@ -224,7 +231,7 @@ export function initAuthUI(): void {
 		updateSyncIndicator(newSyncIndicator, getSyncStatus());
 
 		// Listen for sync changes
-		onSyncStatusChange((status) => {
+		unsubSyncStatus = onSyncStatusChange((status) => {
 			updateSyncIndicator(newSyncIndicator, status);
 		});
 
