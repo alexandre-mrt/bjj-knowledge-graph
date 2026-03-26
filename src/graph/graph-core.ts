@@ -269,8 +269,8 @@ function renderGraph(linkNums: Map<string, number>): void {
 
 	// Particles removed per user request
 
-	// Tick handler
-	simulation.on("tick", () => {
+	// Tick handler — update DOM positions from simulation
+	function updatePositions(): void {
 		linkElements.attr("d", (d) => linkPath(d, linkNums));
 
 		linkLabels
@@ -289,6 +289,14 @@ function renderGraph(linkNums: Map<string, number>): void {
 		nodeLabels.attr("x", (d) => d.x ?? 0).attr("y", (d) => (d.y ?? 0) + d.radius + 14);
 
 		updateClusterHulls(state as GraphState);
+	}
+
+	simulation.on("tick", updatePositions);
+
+	// Stop simulation permanently once settled — no more DOM updates
+	simulation.on("end", () => {
+		updatePositions(); // final render
+		simulation.stop();
 	});
 }
 
