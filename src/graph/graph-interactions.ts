@@ -16,26 +16,18 @@ export function setupNodeHover(state: GraphState): void {
 	const { nodeElements, linkElements, nodeLabels, adjacencyMap } = state;
 	if (!nodeElements || !linkElements || !nodeLabels) return;
 
-	let pinnedNodes: GraphNode[] = [];
-	let savedAlpha = 0;
+	let hoveredId: string | null = null;
 
 	nodeElements
 		.on("mouseenter.hover", function (_event, d) {
+			// Skip if already hovering this node (prevents re-trigger from child elements)
+			if (hoveredId === d.id) return;
+			hoveredId = d.id;
+
 			const neighbors = adjacencyMap.get(d.id) ?? new Set<string>();
 
-			// Freeze simulation and pin hovered node + all neighbors
-			savedAlpha = state.simulation.alpha();
-			state.simulation.stop();
-			d.fx = d.x;
-			d.fy = d.y;
-			pinnedNodes = [d];
-			for (const node of state.nodes) {
-				if (neighbors.has(node.id)) {
-					node.fx = node.x;
-					node.fy = node.y;
-					pinnedNodes.push(node);
-				}
-			}
+			// Disable edge pointer events to prevent flicker with overlapping edges
+			linkElements.style("pointer-events", "none");
 
 			// Glow on hovered node
 			d3.select(this).select("circle").style("filter", "url(#glow-hover)");
@@ -68,16 +60,16 @@ export function setupNodeHover(state: GraphState): void {
 		.on("mousemove.hover", (event) => {
 			state.tooltip.style("left", `${event.pageX + 12}px`).style("top", `${event.pageY - 28}px`);
 		})
-		.on("mouseleave.hover", function () {
-			// Unpin all nodes and resume simulation
-			for (const node of pinnedNodes) {
-				node.fx = null;
-				node.fy = null;
-			}
-			pinnedNodes = [];
-			if (savedAlpha > 0.005) {
-				state.simulation.alpha(savedAlpha).restart();
-			}
+		.on("mouseleave.hover", function (_event, d) {
+			// Only reset if actually leaving this node (not just moving between children)
+			const relatedTarget = (_event as MouseEvent).relatedTarget as Element | null;
+			const thisEl = this as Element;
+			if (relatedTarget && thisEl.contains(relatedTarget)) return;
+
+			hoveredId = null;
+
+			// Re-enable edge pointer events
+			linkElements.style("pointer-events", "auto");
 
 			// Reset filter
 			d3.select(this).select("circle").style("filter", "url(#glow)");
