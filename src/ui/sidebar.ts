@@ -70,7 +70,8 @@ export function initSidebar(
 			!sidebar.contains(target) &&
 			!target.closest(".node-group") &&
 			!target.closest("#toolbar") &&
-			!target.closest("#flow-panel")
+			!target.closest("#flow-panel") &&
+			!target.closest(".context-menu")
 		) {
 			closeSidebar();
 		}
