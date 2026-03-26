@@ -15,9 +15,9 @@ Execution
 - [x] T2: Research YouTube videos for Gi techniques (63/63 covered, 20 weak matches) | agent: research | parallel: yes | has_ui: no | contract: no
 - [x] T3: Research YouTube videos for No-Gi techniques (56/56 covered, 15 weak matches) | agent: research | parallel: yes | has_ui: no | contract: no
 - [x] T4: Research YouTube videos for Common techniques (62/62 covered) | agent: research | parallel: yes | has_ui: no | contract: no
-- [ ] T5: Refactor graph.ts — split into modules, improve physics (cluster forces, collision, alpha decay, velocity) | agent: code | parallel: no (depends: T1) | has_ui: yes | contract: yes
-- [ ] T6: Add interaction improvements (hover glow, edge hover, click zoom, double-click neighborhood, drag, selection, multi-select) | agent: code | parallel: no (depends: T5) | has_ui: yes | contract: yes
-- [ ] T7: Add visual improvements (curved edges, edge thickness, subtle particles, node pulse, cluster backgrounds, labels) | agent: code | parallel: no (depends: T5) | has_ui: yes | contract: yes
+- [x] T5: Refactor graph.ts into 7 modules + physics + interactions + visuals (all-in-one) | agent: code | has_ui: yes
+- [x] T6: Interactions included in T5 (hover glow, click zoom, dbl-click, multi-select, context menu) | agent: code | has_ui: yes
+- [x] T7: Visuals included in T5 (curved edges, particles, pulse, cluster hulls, arrows) | agent: code | has_ui: yes
 - [ ] T8: Update JSON data with videoUrl fields for all techniques | agent: code | parallel: no (depends: T2, T3, T4) | has_ui: no | contract: no
 - [ ] T9: Build video UI — iframe player in sidebar + open in new tab + thumbnail | agent: code | parallel: no (depends: T8) | has_ui: yes | contract: yes
 - [ ] T10: Context menu (right-click) on nodes | agent: code | parallel: no (depends: T6) | has_ui: yes | contract: yes

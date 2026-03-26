@@ -12,7 +12,8 @@
 		"counters": ["mount_elbow_knee_escape", "mount_trap_and_roll"],
 		"famous_for": "Roger Gracie",
 		"video_keywords": "Roger Gracie cross collar choke mount",
-		"attack_chains": ["ezekiel_choke_mount", "armbar_from_mount", "mounted_triangle"]
+		"attack_chains": ["ezekiel_choke_mount", "armbar_from_mount", "mounted_triangle"],
+		"video_url": "https://www.youtube.com/watch?v=5tQmr_iYzBo"
 	},
 	{
 		"id": "cross_collar_choke_guard",
@@ -27,7 +28,8 @@
 		"counters": ["posture_in_closed_guard", "stack_pass_gi"],
 		"famous_for": "Roger Gracie",
 		"video_keywords": "Roger Gracie cross choke closed guard",
-		"attack_chains": ["armbar_from_guard", "pendulum_sweep", "hip_bump_sweep"]
+		"attack_chains": ["armbar_from_guard", "pendulum_sweep", "hip_bump_sweep"],
+		"video_url": "https://www.youtube.com/watch?v=seS_m8pXk9w"
 	},
 	{
 		"id": "bow_and_arrow_choke",
@@ -42,7 +44,8 @@
 		"counters": ["back_escape_to_guard"],
 		"famous_for": "Mendes Brothers",
 		"video_keywords": "bow and arrow choke back control gi",
-		"attack_chains": ["rnc", "collar_choke_from_back", "armbar_from_back"]
+		"attack_chains": ["rnc", "collar_choke_from_back", "armbar_from_back"],
+		"video_url": "https://www.youtube.com/watch?v=SU2gClmfODY"
 	},
 	{
 		"id": "roger_gracie_choke",
@@ -57,7 +60,8 @@
 		"counters": ["rnc", "back_escape_to_guard"],
 		"famous_for": "Roger Gracie",
 		"video_keywords": "Roger Gracie choke back control collar",
-		"attack_chains": ["rnc", "bow_and_arrow_choke", "armbar_from_back"]
+		"attack_chains": ["rnc", "bow_and_arrow_choke", "armbar_from_back"],
+		"video_url": "https://www.youtube.com/watch?v=tOI8K7rPkLE"
 	},
 	{
 		"id": "collar_choke_from_back",
@@ -72,7 +76,8 @@
 		"counters": ["back_escape_to_guard"],
 		"famous_for": "Mendes Brothers",
 		"video_keywords": "collar choke from back BJJ gi",
-		"attack_chains": ["rnc", "bow_and_arrow_choke", "armbar_from_back"]
+		"attack_chains": ["rnc", "bow_and_arrow_choke", "armbar_from_back"],
+		"video_url": "https://www.youtube.com/watch?v=SU2gClmfODY"
 	},
 	{
 		"id": "paper_cutter_choke",
@@ -87,7 +92,12 @@
 		"counters": ["side_control_shrimp_to_guard"],
 		"famous_for": "General",
 		"video_keywords": "paper cutter choke side control gi",
-		"attack_chains": ["mount_transition_from_side", "americana_side_control", "kimura_side_control"]
+		"attack_chains": [
+			"mount_transition_from_side",
+			"americana_side_control",
+			"kimura_side_control"
+		],
+		"video_url": "https://www.youtube.com/watch?v=T46fOa6N4eE"
 	},
 	{
 		"id": "baseball_bat_choke",
@@ -102,7 +112,8 @@
 		"counters": ["kob_push_knee_escape"],
 		"famous_for": "General",
 		"video_keywords": "baseball bat choke knee on belly",
-		"attack_chains": ["collar_choke_kob", "armbar_from_kob"]
+		"attack_chains": ["collar_choke_kob", "armbar_from_kob"],
+		"video_url": "https://www.youtube.com/watch?v=mBcQiWrIdhs"
 	},
 	{
 		"id": "clock_choke",
@@ -117,7 +128,8 @@
 		"counters": ["turtle_granby_roll"],
 		"famous_for": "General",
 		"video_keywords": "clock choke turtle position gi",
-		"attack_chains": ["back_take_from_turtle"]
+		"attack_chains": ["back_take_from_turtle"],
+		"video_url": "https://www.youtube.com/watch?v=Tic7jLcm8h0"
 	},
 	{
 		"id": "loop_choke",
@@ -132,7 +144,8 @@
 		"counters": ["posture_in_closed_guard"],
 		"famous_for": "Mendes Brothers",
 		"video_keywords": "loop choke half guard gi",
-		"attack_chains": ["kimura_half_guard"]
+		"attack_chains": ["kimura_half_guard"],
+		"video_url": "https://www.youtube.com/watch?v=AKdvSeoB5lY"
 	},
 	{
 		"id": "ezekiel_choke_mount",
@@ -147,7 +160,8 @@
 		"counters": ["mount_trap_and_roll"],
 		"famous_for": "Roger Gracie",
 		"video_keywords": "Ezekiel choke mount gi sleeve grip",
-		"attack_chains": ["armbar_from_mount", "cross_collar_choke_mount", "mounted_triangle"]
+		"attack_chains": ["armbar_from_mount", "cross_collar_choke_mount", "mounted_triangle"],
+		"video_url": "https://www.youtube.com/watch?v=w-KCxVQFMOU"
 	},
 	{
 		"id": "spider_guard_triangle",
@@ -162,7 +176,8 @@
 		"counters": ["stack_pass_gi", "toreando_pass"],
 		"famous_for": "Leandro Lo",
 		"video_keywords": "spider guard triangle choke BJJ",
-		"attack_chains": ["spider_guard_sweep", "spider_guard_armbar", "spider_guard_omoplata"]
+		"attack_chains": ["spider_guard_sweep", "spider_guard_armbar", "spider_guard_omoplata"],
+		"video_url": "https://www.youtube.com/watch?v=nbKKqQ98kPU"
 	},
 	{
 		"id": "spider_guard_omoplata",
@@ -177,7 +192,8 @@
 		"counters": ["posture_in_closed_guard", "stack_pass_gi", "hip_bump_sweep"],
 		"famous_for": "Leandro Lo",
 		"video_keywords": "omoplata spider guard BJJ",
-		"attack_chains": ["spider_guard_triangle", "spider_guard_sweep", "spider_guard_armbar"]
+		"attack_chains": ["spider_guard_triangle", "spider_guard_sweep", "spider_guard_armbar"],
+		"video_url": "https://www.youtube.com/watch?v=yKiJR5lh2jI"
 	},
 	{
 		"id": "spider_guard_armbar",
@@ -192,7 +208,8 @@
 		"counters": ["stack_pass_gi"],
 		"famous_for": "Leandro Lo",
 		"video_keywords": "armbar spider guard BJJ",
-		"attack_chains": ["spider_guard_triangle"]
+		"attack_chains": ["spider_guard_triangle"],
+		"video_url": "https://www.youtube.com/watch?v=nbKKqQ98kPU"
 	},
 	{
 		"id": "lasso_guard_triangle",
@@ -207,7 +224,8 @@
 		"counters": ["stack_pass_gi", "toreando_pass"],
 		"famous_for": "Leandro Lo",
 		"video_keywords": "lasso guard triangle choke BJJ",
-		"attack_chains": ["lasso_guard_sweep", "lasso_guard_omoplata"]
+		"attack_chains": ["lasso_guard_sweep", "lasso_guard_omoplata"],
+		"video_url": "https://www.youtube.com/watch?v=5VvuJWWRDS8"
 	},
 	{
 		"id": "lasso_guard_omoplata",
@@ -222,7 +240,8 @@
 		"counters": ["hip_bump_sweep"],
 		"famous_for": "General",
 		"video_keywords": "omoplata lasso guard BJJ",
-		"attack_chains": ["lasso_guard_triangle"]
+		"attack_chains": ["lasso_guard_triangle"],
+		"video_url": "https://www.youtube.com/watch?v=KER-URyfEPQ"
 	},
 	{
 		"id": "caio_terra_ankle_lock",
@@ -237,7 +256,8 @@
 		"counters": ["leg_drag_pass", "straight_ankle_lock"],
 		"famous_for": "Caio Terra",
 		"video_keywords": "Caio Terra ankle lock DLR guard",
-		"attack_chains": ["dlr_sweep", "berimbolo", "dlr_arm_drag_back_take"]
+		"attack_chains": ["dlr_sweep", "berimbolo", "dlr_arm_drag_back_take"],
+		"video_url": "https://www.youtube.com/watch?v=uz9ABB1o2FY"
 	},
 	{
 		"id": "lapeloplata",
@@ -252,7 +272,8 @@
 		"counters": ["toreando_pass", "leg_drag_pass"],
 		"famous_for": "Keenan Cornelius",
 		"video_keywords": "lapeloplata Keenan Cornelius squid guard",
-		"attack_chains": ["worm_guard_sweep", "worm_guard_back_take", "worm_guard_omoplata"]
+		"attack_chains": ["worm_guard_sweep", "worm_guard_back_take", "worm_guard_omoplata"],
+		"video_url": "https://www.youtube.com/watch?v=5M1TLgoOBNU"
 	},
 	{
 		"id": "worm_guard_omoplata",
@@ -267,7 +288,8 @@
 		"counters": ["toreando_pass"],
 		"famous_for": "Keenan Cornelius",
 		"video_keywords": "worm guard omoplata Keenan Cornelius",
-		"attack_chains": ["worm_guard_sweep", "lapeloplata"]
+		"attack_chains": ["worm_guard_sweep", "lapeloplata"],
+		"video_url": "https://www.youtube.com/watch?v=lLvkMU0xdHw"
 	},
 	{
 		"id": "crucifix_lapel_choke",
@@ -282,7 +304,8 @@
 		"counters": ["knee_cut_pass_gi"],
 		"famous_for": "Caio Terra",
 		"video_keywords": "crucifix lapel choke deep half guard",
-		"attack_chains": ["tornado_sweep", "homer_simpson_sweep", "waiter_sweep"]
+		"attack_chains": ["tornado_sweep", "homer_simpson_sweep", "waiter_sweep"],
+		"video_url": "https://www.youtube.com/watch?v=adbXsY1gPL8"
 	},
 	{
 		"id": "berimbolo",
@@ -302,7 +325,8 @@
 			"rnc",
 			"bow_and_arrow_choke",
 			"collar_choke_from_back"
-		]
+		],
+		"video_url": "https://www.youtube.com/watch?v=A6rFk8pUCIc"
 	},
 	{
 		"id": "kiss_of_the_dragon",
@@ -317,7 +341,8 @@
 		"counters": ["knee_cut_pass_gi", "leg_drag_pass"],
 		"famous_for": "Mendes Brothers",
 		"video_keywords": "kiss of the dragon RDLR back take Mendes",
-		"attack_chains": ["rnc", "bow_and_arrow_choke", "collar_choke_from_back"]
+		"attack_chains": ["rnc", "bow_and_arrow_choke", "collar_choke_from_back"],
+		"video_url": "https://www.youtube.com/watch?v=jK7t5RTcUQ4"
 	},
 	{
 		"id": "collar_sleeve_sweep",
@@ -332,7 +357,8 @@
 		"counters": ["toreando_pass", "leg_drag_pass"],
 		"famous_for": "Mendes Brothers",
 		"video_keywords": "collar sleeve guard sweep BJJ",
-		"attack_chains": ["cross_collar_choke_mount"]
+		"attack_chains": ["cross_collar_choke_mount"],
+		"video_url": "https://www.youtube.com/watch?v=sJRPf_OdJBA"
 	},
 	{
 		"id": "balloon_sweep_dlr",
@@ -347,7 +373,8 @@
 		"counters": ["toreando_pass", "leg_drag_pass"],
 		"famous_for": "Mendes Brothers",
 		"video_keywords": "balloon sweep DLR guard Mendes Brothers",
-		"attack_chains": ["berimbolo", "cross_collar_choke_mount"]
+		"attack_chains": ["berimbolo", "cross_collar_choke_mount"],
+		"video_url": "https://www.youtube.com/watch?v=MaRCmgehjo8"
 	},
 	{
 		"id": "dlr_technical_standup_sweep",
@@ -362,7 +389,8 @@
 		"counters": ["leg_drag_pass"],
 		"famous_for": "Mendes Brothers",
 		"video_keywords": "DLR technical standup sweep",
-		"attack_chains": ["single_leg_finish_to_side_control"]
+		"attack_chains": ["single_leg_finish_to_side_control"],
+		"video_url": "https://www.youtube.com/watch?v=ne1Rb6_LUX4"
 	},
 	{
 		"id": "spider_guard_sweep",
@@ -377,7 +405,8 @@
 		"counters": ["toreando_pass"],
 		"famous_for": "Leandro Lo",
 		"video_keywords": "spider guard sweep BJJ competition",
-		"attack_chains": ["cross_collar_choke_mount"]
+		"attack_chains": ["cross_collar_choke_mount"],
+		"video_url": "https://www.youtube.com/watch?v=ne1Rb6_LUX4"
 	},
 	{
 		"id": "lasso_guard_sweep",
@@ -392,7 +421,8 @@
 		"counters": ["toreando_pass"],
 		"famous_for": "General",
 		"video_keywords": "lasso guard sweep balloon BJJ",
-		"attack_chains": ["cross_collar_choke_mount", "lasso_guard_triangle", "lasso_guard_omoplata"]
+		"attack_chains": ["cross_collar_choke_mount", "lasso_guard_triangle", "lasso_guard_omoplata"],
+		"video_url": "https://www.youtube.com/watch?v=m-HD9blc300"
 	},
 	{
 		"id": "lumberjack_sweep",
@@ -407,7 +437,8 @@
 		"counters": ["toreando_pass", "leg_drag_pass"],
 		"famous_for": "Leandro Lo",
 		"video_keywords": "lumberjack sweep Leandro Lo spider X guard",
-		"attack_chains": ["toreando_pass", "cross_collar_choke_mount", "x_guard_back_take"]
+		"attack_chains": ["toreando_pass", "cross_collar_choke_mount", "x_guard_back_take"],
+		"video_url": "https://www.youtube.com/watch?v=2PV7BwhIioE"
 	},
 	{
 		"id": "worm_guard_sweep",
@@ -422,7 +453,8 @@
 		"counters": ["toreando_pass", "leg_drag_pass"],
 		"famous_for": "Keenan Cornelius",
 		"video_keywords": "worm guard sweep Keenan Cornelius",
-		"attack_chains": ["cross_collar_choke_mount", "lapeloplata", "worm_guard_back_take"]
+		"attack_chains": ["cross_collar_choke_mount", "lapeloplata", "worm_guard_back_take"],
+		"video_url": "https://www.youtube.com/watch?v=C_t03V8Y-BA"
 	},
 	{
 		"id": "worm_guard_back_take",
@@ -437,7 +469,8 @@
 		"counters": ["toreando_pass"],
 		"famous_for": "Keenan Cornelius",
 		"video_keywords": "worm guard back take Keenan Cornelius",
-		"attack_chains": ["rnc", "bow_and_arrow_choke", "collar_choke_from_back"]
+		"attack_chains": ["rnc", "bow_and_arrow_choke", "collar_choke_from_back"],
+		"video_url": "https://www.youtube.com/watch?v=gA4_8zorkyE"
 	},
 	{
 		"id": "wormnado",
@@ -452,7 +485,8 @@
 		"counters": ["toreando_pass", "leg_drag_pass"],
 		"famous_for": "Keenan Cornelius",
 		"video_keywords": "wormnado sweep Keenan Cornelius",
-		"attack_chains": ["rnc", "bow_and_arrow_choke", "collar_choke_from_back"]
+		"attack_chains": ["rnc", "bow_and_arrow_choke", "collar_choke_from_back"],
+		"video_url": "https://www.youtube.com/watch?v=adbXsY1gPL8"
 	},
 	{
 		"id": "rdlr_sweep",
@@ -467,7 +501,8 @@
 		"counters": ["leg_drag_pass"],
 		"famous_for": "Mendes Brothers",
 		"video_keywords": "reverse DLR sweep BJJ gi",
-		"attack_chains": ["cross_collar_choke_mount"]
+		"attack_chains": ["cross_collar_choke_mount"],
+		"video_url": "https://www.youtube.com/watch?v=sViKOV2epJI"
 	},
 	{
 		"id": "toreando_pass",
@@ -487,7 +522,8 @@
 			"mount_transition_from_side",
 			"americana_side_control",
 			"kimura_side_control"
-		]
+		],
+		"video_url": "https://www.youtube.com/watch?v=-KNKBvr7Z-o"
 	},
 	{
 		"id": "knee_cut_pass_gi",
@@ -502,7 +538,12 @@
 		"counters": ["half_guard_sweep_underhook", "z_guard_sweep", "kimura_side_control"],
 		"famous_for": "Leandro Lo",
 		"video_keywords": "knee cut pass gi Leandro Lo competition",
-		"attack_chains": ["back_take_from_side", "americana_side_control", "mount_transition_from_side"]
+		"attack_chains": [
+			"back_take_from_side",
+			"americana_side_control",
+			"mount_transition_from_side"
+		],
+		"video_url": "https://www.youtube.com/watch?v=rqDjsE-qV-s"
 	},
 	{
 		"id": "leg_drag_pass",
@@ -517,7 +558,8 @@
 		"counters": ["leg_drag_pass"],
 		"famous_for": "Mendes Brothers",
 		"video_keywords": "leg drag pass Mendes Brothers BJJ",
-		"attack_chains": ["mount_transition_from_side", "back_take_from_side"]
+		"attack_chains": ["mount_transition_from_side", "back_take_from_side"],
+		"video_url": "https://www.youtube.com/watch?v=vddhMjk2Dgs"
 	},
 	{
 		"id": "stack_pass_gi",
@@ -532,7 +574,8 @@
 		"counters": ["triangle_from_guard"],
 		"famous_for": "Mendes Brothers",
 		"video_keywords": "stack pass double under BJJ gi",
-		"attack_chains": ["americana_side_control"]
+		"attack_chains": ["americana_side_control"],
+		"video_url": "https://www.youtube.com/watch?v=FrYVub_l24Q"
 	},
 	{
 		"id": "long_step_pass",
@@ -547,7 +590,8 @@
 		"counters": ["leg_drag_pass"],
 		"famous_for": "Mendes Brothers",
 		"video_keywords": "long step pass BJJ gi Mendes",
-		"attack_chains": ["mount_transition_from_side"]
+		"attack_chains": ["mount_transition_from_side"],
+		"video_url": "https://www.youtube.com/watch?v=anHrOeI-Sek"
 	},
 	{
 		"id": "buchecha_folding_pass",
@@ -562,7 +606,8 @@
 		"counters": ["half_guard_sweep_underhook", "z_guard_sweep"],
 		"famous_for": "Buchecha",
 		"video_keywords": "Buchecha folding pass pressure guard",
-		"attack_chains": ["mount_transition_from_side", "pressure_pass_to_mount", "over_under_pass_gi"]
+		"attack_chains": ["mount_transition_from_side", "pressure_pass_to_mount", "over_under_pass_gi"],
+		"video_url": "https://www.youtube.com/watch?v=NPvw5sAS8-k"
 	},
 	{
 		"id": "over_under_pass_gi",
@@ -577,7 +622,8 @@
 		"counters": ["half_guard_sweep_underhook"],
 		"famous_for": "Buchecha",
 		"video_keywords": "over under pass Buchecha gi pressure",
-		"attack_chains": ["buchecha_folding_pass", "mount_transition_from_side", "back_take_from_side"]
+		"attack_chains": ["buchecha_folding_pass", "mount_transition_from_side", "back_take_from_side"],
+		"video_url": "https://www.youtube.com/watch?v=SnZNco6Nb4k"
 	},
 	{
 		"id": "pressure_pass_to_mount",
@@ -592,7 +638,8 @@
 		"counters": ["side_control_shrimp_to_guard", "mount_elbow_knee_escape"],
 		"famous_for": "Buchecha",
 		"video_keywords": "Buchecha pressure pass straight to mount",
-		"attack_chains": ["armbar_from_mount", "cross_collar_choke_mount"]
+		"attack_chains": ["armbar_from_mount", "cross_collar_choke_mount"],
+		"video_url": "https://www.youtube.com/watch?v=NPvw5sAS8-k"
 	},
 	{
 		"id": "dlr_to_worm_guard",
@@ -607,7 +654,8 @@
 		"counters": ["toreando_pass"],
 		"famous_for": "Keenan Cornelius",
 		"video_keywords": "DLR to worm guard Keenan Cornelius",
-		"attack_chains": ["worm_guard_sweep", "lapeloplata"]
+		"attack_chains": ["worm_guard_sweep", "lapeloplata"],
+		"video_url": "https://www.youtube.com/watch?v=lLvkMU0xdHw"
 	},
 	{
 		"id": "collar_sleeve_to_dlr",
@@ -622,7 +670,8 @@
 		"counters": ["leg_drag_pass"],
 		"famous_for": "Mendes Brothers",
 		"video_keywords": "collar sleeve to DLR guard transition",
-		"attack_chains": ["berimbolo", "balloon_sweep_dlr"]
+		"attack_chains": ["berimbolo", "balloon_sweep_dlr"],
+		"video_url": "https://www.youtube.com/watch?v=sJRPf_OdJBA"
 	},
 	{
 		"id": "spider_to_lo_guard",
@@ -637,7 +686,8 @@
 		"counters": ["toreando_pass"],
 		"famous_for": "Leandro Lo",
 		"video_keywords": "spider guard Lo guard spider X transition",
-		"attack_chains": ["lumberjack_sweep"]
+		"attack_chains": ["lumberjack_sweep"],
+		"video_url": "https://www.youtube.com/watch?v=2PV7BwhIioE"
 	},
 	{
 		"id": "spider_to_lasso",
@@ -652,7 +702,8 @@
 		"counters": ["toreando_pass"],
 		"famous_for": "General",
 		"video_keywords": "spider to lasso guard transition BJJ",
-		"attack_chains": ["lasso_guard_sweep", "lasso_guard_triangle"]
+		"attack_chains": ["lasso_guard_sweep", "lasso_guard_triangle"],
+		"video_url": "https://www.youtube.com/watch?v=2PV7BwhIioE"
 	},
 	{
 		"id": "dlr_sweep",
@@ -667,7 +718,8 @@
 		"counters": ["toreando_pass", "leg_drag_pass"],
 		"famous_for": "Leandro Lo",
 		"video_keywords": "DLR sweep BJJ competition Leandro Lo",
-		"attack_chains": ["berimbolo", "caio_terra_ankle_lock", "cross_collar_choke_mount"]
+		"attack_chains": ["berimbolo", "caio_terra_ankle_lock", "cross_collar_choke_mount"],
+		"video_url": "https://www.youtube.com/watch?v=ne1Rb6_LUX4"
 	},
 	{
 		"id": "tornado_sweep",
@@ -682,7 +734,8 @@
 		"counters": ["knee_cut_pass_gi"],
 		"famous_for": "Caio Terra",
 		"video_keywords": "tornado sweep deep half Caio Terra",
-		"attack_chains": ["cross_collar_choke_mount", "homer_simpson_sweep"]
+		"attack_chains": ["cross_collar_choke_mount", "homer_simpson_sweep"],
+		"video_url": "https://www.youtube.com/watch?v=A6rFk8pUCIc"
 	},
 	{
 		"id": "electric_chair_sweep",
@@ -697,7 +750,8 @@
 		"counters": ["knee_cut_pass_gi", "half_guard_to_deep_half"],
 		"famous_for": "Caio Terra",
 		"video_keywords": "electric chair sweep lockdown half guard",
-		"attack_chains": ["cross_collar_choke_mount", "half_guard_sweep_underhook"]
+		"attack_chains": ["cross_collar_choke_mount", "half_guard_sweep_underhook"],
+		"video_url": "https://www.youtube.com/watch?v=3f2Qkpb98WI"
 	},
 	{
 		"id": "berimbolo_to_leg_drag",
@@ -712,7 +766,8 @@
 		"counters": ["side_control_shrimp_to_guard"],
 		"famous_for": "Mendes Brothers",
 		"video_keywords": "berimbolo to leg drag Mendes Brothers",
-		"attack_chains": ["mount_transition_from_side"]
+		"attack_chains": ["mount_transition_from_side"],
+		"video_url": "https://www.youtube.com/watch?v=A6rFk8pUCIc"
 	},
 	{
 		"id": "dlr_arm_drag_back_take",
@@ -727,7 +782,8 @@
 		"counters": ["toreando_pass"],
 		"famous_for": "Mendes Brothers",
 		"video_keywords": "arm drag back take DLR guard gi",
-		"attack_chains": ["rnc", "bow_and_arrow_choke"]
+		"attack_chains": ["rnc", "bow_and_arrow_choke"],
+		"video_url": "https://www.youtube.com/watch?v=sViKOV2epJI"
 	},
 	{
 		"id": "fifty_fifty_sweep_gi",
@@ -742,7 +798,8 @@
 		"counters": ["fifty_fifty_sweep"],
 		"famous_for": "Caio Terra",
 		"video_keywords": "50/50 sweep gi BJJ Caio Terra",
-		"attack_chains": ["cross_collar_choke_mount", "straight_ankle_lock"]
+		"attack_chains": ["cross_collar_choke_mount", "straight_ankle_lock"],
+		"video_url": "https://www.youtube.com/watch?v=MbQ5f8rQiTM"
 	},
 	{
 		"id": "bread_cutter_choke",
@@ -757,7 +814,8 @@
 		"counters": ["side_control_shrimp_to_guard"],
 		"famous_for": "General",
 		"video_keywords": "bread cutter choke side control gi",
-		"attack_chains": ["americana_side_control", "kimura_side_control"]
+		"attack_chains": ["americana_side_control", "kimura_side_control"],
+		"video_url": "https://www.youtube.com/watch?v=HDcmw4_l6YE"
 	},
 	{
 		"id": "bicep_slicer_spider",
@@ -772,7 +830,8 @@
 		"counters": ["toreando_pass"],
 		"famous_for": "General",
 		"video_keywords": "bicep slicer spider guard BJJ gi",
-		"attack_chains": ["spider_guard_triangle"]
+		"attack_chains": ["spider_guard_triangle"],
+		"video_url": "https://www.youtube.com/watch?v=nbKKqQ98kPU"
 	},
 	{
 		"id": "collar_choke_kob",
@@ -787,7 +846,8 @@
 		"counters": ["kob_push_knee_escape"],
 		"famous_for": "General",
 		"video_keywords": "collar choke knee on belly gi BJJ",
-		"attack_chains": ["baseball_bat_choke", "armbar_from_kob"]
+		"attack_chains": ["baseball_bat_choke", "armbar_from_kob"],
+		"video_url": "https://www.youtube.com/watch?v=8gthAZ5hmu0"
 	},
 	{
 		"id": "gubber_guard_entry",
@@ -802,7 +862,8 @@
 		"counters": ["toreando_pass"],
 		"famous_for": "Keenan Cornelius",
 		"video_keywords": "gubber guard Keenan Cornelius gi rubber guard",
-		"attack_chains": ["armbar_from_guard", "triangle_from_guard", "omoplata"]
+		"attack_chains": ["armbar_from_guard", "triangle_from_guard", "omoplata"],
+		"video_url": "https://www.youtube.com/watch?v=lLvkMU0xdHw"
 	},
 	{
 		"id": "crab_ride_back_take",
@@ -817,7 +878,8 @@
 		"counters": ["turtle_granby_roll"],
 		"famous_for": "Mendes Brothers",
 		"video_keywords": "crab ride back take Mendes Brothers turtle",
-		"attack_chains": ["rnc", "bow_and_arrow_choke"]
+		"attack_chains": ["rnc", "bow_and_arrow_choke"],
+		"video_url": "https://www.youtube.com/watch?v=rt1eUsQFzhE"
 	},
 	{
 		"id": "squid_guard_sweep",
@@ -832,7 +894,8 @@
 		"counters": ["toreando_pass"],
 		"famous_for": "Keenan Cornelius",
 		"video_keywords": "squid guard sweep Keenan Cornelius near leg",
-		"attack_chains": ["cross_collar_choke_mount", "lapeloplata"]
+		"attack_chains": ["cross_collar_choke_mount", "lapeloplata"],
+		"video_url": "https://www.youtube.com/watch?v=5M1TLgoOBNU"
 	},
 	{
 		"id": "worm_guard_triangle",
@@ -847,7 +910,8 @@
 		"counters": ["toreando_pass"],
 		"famous_for": "Keenan Cornelius",
 		"video_keywords": "worm guard triangle Keenan Cornelius",
-		"attack_chains": ["lapeloplata", "worm_guard_omoplata"]
+		"attack_chains": ["lapeloplata", "worm_guard_omoplata"],
+		"video_url": "https://www.youtube.com/watch?v=lLvkMU0xdHw"
 	},
 	{
 		"id": "worm_guard_armbar",
@@ -862,7 +926,8 @@
 		"counters": ["toreando_pass"],
 		"famous_for": "Keenan Cornelius",
 		"video_keywords": "worm guard armbar Keenan Cornelius",
-		"attack_chains": ["worm_guard_triangle", "lapeloplata"]
+		"attack_chains": ["worm_guard_triangle", "lapeloplata"],
+		"video_url": "https://www.youtube.com/watch?v=8w38PUe5bJY"
 	},
 	{
 		"id": "reverse_worm_guard_sweep",
@@ -877,7 +942,8 @@
 		"counters": ["leg_drag_pass"],
 		"famous_for": "Keenan Cornelius",
 		"video_keywords": "reverse worm guard RDLR lapel sweep",
-		"attack_chains": ["cross_collar_choke_mount"]
+		"attack_chains": ["cross_collar_choke_mount"],
+		"video_url": "https://www.youtube.com/watch?v=adbXsY1gPL8"
 	},
 	{
 		"id": "toe_hold_fifty_fifty_gi",
@@ -892,7 +958,8 @@
 		"counters": ["fifty_fifty_sweep_gi"],
 		"famous_for": "Caio Terra",
 		"video_keywords": "toe hold 50/50 gi Caio Terra",
-		"attack_chains": ["fifty_fifty_sweep_gi", "straight_ankle_lock"]
+		"attack_chains": ["fifty_fifty_sweep_gi", "straight_ankle_lock"],
+		"video_url": "https://www.youtube.com/watch?v=MbQ5f8rQiTM"
 	},
 	{
 		"id": "darce_choke_passing",
@@ -907,7 +974,8 @@
 		"counters": ["half_guard_sweep_underhook"],
 		"famous_for": "Buchecha",
 		"video_keywords": "darce choke passing Buchecha gi",
-		"attack_chains": ["knee_cut_pass_gi", "buchecha_folding_pass"]
+		"attack_chains": ["knee_cut_pass_gi", "buchecha_folding_pass"],
+		"video_url": "https://www.youtube.com/watch?v=FBIxL-54pBg"
 	},
 	{
 		"id": "anaconda_choke_passing",
@@ -922,7 +990,8 @@
 		"counters": ["half_guard_sweep_underhook"],
 		"famous_for": "Buchecha",
 		"video_keywords": "anaconda choke passing Buchecha gi",
-		"attack_chains": ["darce_choke_passing", "knee_cut_pass_gi"]
+		"attack_chains": ["darce_choke_passing", "knee_cut_pass_gi"],
+		"video_url": "https://www.youtube.com/watch?v=cX4KPJDTkwc"
 	},
 	{
 		"id": "arm_triangle_gi",
@@ -937,7 +1006,8 @@
 		"counters": ["side_control_shrimp_to_guard"],
 		"famous_for": "Buchecha",
 		"video_keywords": "arm triangle side control gi Buchecha",
-		"attack_chains": ["mount_transition_from_side", "kimura_side_control"]
+		"attack_chains": ["mount_transition_from_side", "kimura_side_control"],
+		"video_url": "https://www.youtube.com/watch?v=QaEZvScBX0A"
 	},
 	{
 		"id": "lapel_half_guard_sweep",
@@ -952,6 +1022,7 @@
 		"counters": ["knee_cut_pass_gi"],
 		"famous_for": "Keenan Cornelius",
 		"video_keywords": "lapel half guard sweep Keenan Cornelius",
-		"attack_chains": ["cross_collar_choke_mount"]
+		"attack_chains": ["cross_collar_choke_mount"],
+		"video_url": "https://www.youtube.com/watch?v=adbXsY1gPL8"
 	}
 ]

@@ -24,6 +24,7 @@ interface RawTechnique {
 	counters?: string[];
 	famous_for?: string;
 	video_keywords?: string;
+	video_url?: string | null;
 	attack_chains?: string[];
 }
 
@@ -80,6 +81,7 @@ function mapTechnique(raw: RawTechnique): Technique {
 		counters: raw.counters,
 		attackChains: raw.attack_chains,
 		videoKeywords: raw.video_keywords,
+		videoUrl: raw.video_url ?? undefined,
 		giNogi: raw.gi_nogi,
 	};
 }

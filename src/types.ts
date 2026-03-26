@@ -29,6 +29,7 @@ export interface Technique {
 	counters?: string[];
 	attackChains?: string[];
 	videoKeywords?: string;
+	videoUrl?: string;
 	giNogi: string;
 }
 

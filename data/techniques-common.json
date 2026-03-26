@@ -12,7 +12,8 @@
 		"counters": ["back_escape_to_guard"],
 		"famous_for": "Marcelo Garcia",
 		"video_keywords": "rear naked choke back control RNC",
-		"attack_chains": ["mandible_strangle", "armbar_from_back"]
+		"attack_chains": ["mandible_strangle", "armbar_from_back"],
+		"video_url": "https://www.youtube.com/watch?v=l8-JI7NND3E"
 	},
 	{
 		"id": "armbar_from_mount",
@@ -27,7 +28,8 @@
 		"counters": ["mount_elbow_knee_escape", "posture_in_closed_guard", "mount_trap_and_roll"],
 		"famous_for": "Roger Gracie",
 		"video_keywords": "armbar from mount BJJ",
-		"attack_chains": ["arm_triangle_mount", "cross_collar_choke_mount", "mounted_triangle"]
+		"attack_chains": ["arm_triangle_mount", "cross_collar_choke_mount", "mounted_triangle"],
+		"video_url": "https://www.youtube.com/watch?v=GshEzcqlUbY"
 	},
 	{
 		"id": "armbar_from_guard",
@@ -42,7 +44,8 @@
 		"counters": ["posture_in_closed_guard", "stack_pass_gi"],
 		"famous_for": "Roger Gracie",
 		"video_keywords": "armbar closed guard BJJ fundamental",
-		"attack_chains": ["triangle_from_guard", "omoplata", "hip_bump_sweep"]
+		"attack_chains": ["triangle_from_guard", "omoplata", "hip_bump_sweep"],
+		"video_url": "https://www.youtube.com/watch?v=ti69uqWKbCU"
 	},
 	{
 		"id": "armbar_from_back",
@@ -57,7 +60,8 @@
 		"counters": ["back_escape_to_guard"],
 		"famous_for": "Mendes Brothers",
 		"video_keywords": "armbar from back control BJJ",
-		"attack_chains": ["rnc"]
+		"attack_chains": ["rnc"],
+		"video_url": "https://www.youtube.com/watch?v=CtcZlbLkedg"
 	},
 	{
 		"id": "armbar_from_kob",
@@ -72,7 +76,8 @@
 		"counters": ["kob_push_knee_escape"],
 		"famous_for": "General",
 		"video_keywords": "armbar knee on belly BJJ",
-		"attack_chains": ["collar_choke_kob", "baseball_bat_choke"]
+		"attack_chains": ["collar_choke_kob", "baseball_bat_choke"],
+		"video_url": "https://www.youtube.com/watch?v=80ZcMgSwJSM"
 	},
 	{
 		"id": "triangle_from_guard",
@@ -87,7 +92,8 @@
 		"counters": ["posture_in_closed_guard", "stack_pass_gi"],
 		"famous_for": "Craig Jones",
 		"video_keywords": "triangle choke closed guard BJJ",
-		"attack_chains": ["armbar_from_guard", "omoplata"]
+		"attack_chains": ["armbar_from_guard", "omoplata"],
+		"video_url": "https://www.youtube.com/watch?v=LDE0fkzZT6I"
 	},
 	{
 		"id": "kimura_side_control",
@@ -106,7 +112,8 @@
 			"mount_transition_from_side",
 			"arm_triangle_side_control",
 			"americana_side_control"
-		]
+		],
+		"video_url": "https://www.youtube.com/watch?v=p-6lmaseoGI"
 	},
 	{
 		"id": "kimura_half_guard",
@@ -121,7 +128,8 @@
 		"counters": ["half_guard_to_deep_half"],
 		"famous_for": "Buchecha",
 		"video_keywords": "kimura half guard bottom BJJ",
-		"attack_chains": ["half_guard_sweep_underhook"]
+		"attack_chains": ["half_guard_sweep_underhook"],
+		"video_url": "https://www.youtube.com/watch?v=mLLQBxG1ojo"
 	},
 	{
 		"id": "kimura_north_south",
@@ -136,7 +144,8 @@
 		"counters": ["side_control_shrimp_to_guard"],
 		"famous_for": "General",
 		"video_keywords": "kimura north south position BJJ",
-		"attack_chains": ["north_south_choke"]
+		"attack_chains": ["north_south_choke"],
+		"video_url": "https://www.youtube.com/watch?v=_aJ2NImA5jc"
 	},
 	{
 		"id": "americana_side_control",
@@ -151,7 +160,8 @@
 		"counters": ["side_control_shrimp_to_guard"],
 		"famous_for": "Roger Gracie",
 		"video_keywords": "americana side control BJJ fundamental",
-		"attack_chains": ["mount_transition_from_side", "kimura_side_control"]
+		"attack_chains": ["mount_transition_from_side", "kimura_side_control"],
+		"video_url": "https://www.youtube.com/watch?v=Zhh4W24rwrw"
 	},
 	{
 		"id": "guillotine_standing",
@@ -166,7 +176,8 @@
 		"counters": ["posture_in_closed_guard", "mount_transition_from_side", "body_lock_pass"],
 		"famous_for": "Marcelo Garcia",
 		"video_keywords": "guillotine choke standing takedown defense",
-		"attack_chains": ["anaconda_choke", "arm_drag_to_back", "darce_choke"]
+		"attack_chains": ["anaconda_choke", "arm_drag_to_back", "darce_choke"],
+		"video_url": "https://www.youtube.com/watch?v=XCiRr7TW2bk"
 	},
 	{
 		"id": "guillotine_butterfly",
@@ -181,7 +192,8 @@
 		"counters": ["posture_in_closed_guard", "mount_transition_from_side", "body_lock_pass"],
 		"famous_for": "Marcelo Garcia",
 		"video_keywords": "guillotine butterfly guard Marcelo Garcia",
-		"attack_chains": ["butterfly_hook_sweep", "arm_drag_to_back"]
+		"attack_chains": ["butterfly_hook_sweep", "arm_drag_to_back"],
+		"video_url": "https://www.youtube.com/watch?v=XCiRr7TW2bk"
 	},
 	{
 		"id": "omoplata",
@@ -196,7 +208,8 @@
 		"counters": ["posture_in_closed_guard", "stack_pass_gi", "hip_bump_sweep"],
 		"famous_for": "General",
 		"video_keywords": "omoplata closed guard BJJ",
-		"attack_chains": ["armbar_from_guard", "triangle_from_guard"]
+		"attack_chains": ["armbar_from_guard", "triangle_from_guard"],
+		"video_url": "https://www.youtube.com/watch?v=rJsJcGxDGJ0"
 	},
 	{
 		"id": "straight_ankle_lock",
@@ -211,7 +224,8 @@
 		"counters": ["inside_heel_hook", "straight_ankle_lock"],
 		"famous_for": "Caio Terra",
 		"video_keywords": "straight ankle lock ashi garami BJJ",
-		"attack_chains": ["inside_heel_hook", "toe_hold"]
+		"attack_chains": ["inside_heel_hook", "toe_hold"],
+		"video_url": "https://www.youtube.com/watch?v=cmimzr_oNbw"
 	},
 	{
 		"id": "hip_bump_sweep",
@@ -231,7 +245,8 @@
 			"armbar_from_mount",
 			"cross_collar_choke_mount",
 			"kimura_closed_guard"
-		]
+		],
+		"video_url": "https://www.youtube.com/watch?v=fQDbxaK3ix8"
 	},
 	{
 		"id": "scissor_sweep",
@@ -246,7 +261,8 @@
 		"counters": ["posture_in_closed_guard"],
 		"famous_for": "Roger Gracie",
 		"video_keywords": "scissor sweep closed guard BJJ fundamental",
-		"attack_chains": ["armbar_from_mount", "cross_collar_choke_mount"]
+		"attack_chains": ["armbar_from_mount", "cross_collar_choke_mount"],
+		"video_url": "https://www.youtube.com/watch?v=fcZJvERQcw0"
 	},
 	{
 		"id": "pendulum_sweep",
@@ -261,7 +277,8 @@
 		"counters": ["posture_in_closed_guard"],
 		"famous_for": "Roger Gracie",
 		"video_keywords": "pendulum sweep flower sweep closed guard",
-		"attack_chains": ["armbar_from_mount", "cross_collar_choke_mount"]
+		"attack_chains": ["armbar_from_mount", "cross_collar_choke_mount"],
+		"video_url": "https://www.youtube.com/watch?v=58ItAArEM4s"
 	},
 	{
 		"id": "butterfly_hook_sweep",
@@ -281,7 +298,8 @@
 			"guillotine_butterfly",
 			"cross_collar_choke_mount",
 			"arm_drag_to_back"
-		]
+		],
+		"video_url": "https://www.youtube.com/watch?v=Gz9I4yIINjo"
 	},
 	{
 		"id": "elevator_sweep",
@@ -296,7 +314,8 @@
 		"counters": ["posture_in_closed_guard", "body_lock_pass"],
 		"famous_for": "Marcelo Garcia",
 		"video_keywords": "elevator sweep butterfly guard BJJ",
-		"attack_chains": ["cross_collar_choke_mount", "arm_drag_to_back"]
+		"attack_chains": ["cross_collar_choke_mount", "arm_drag_to_back"],
+		"video_url": "https://www.youtube.com/watch?v=VFbUih8C-Lk"
 	},
 	{
 		"id": "arm_drag_to_back",
@@ -311,7 +330,8 @@
 		"counters": ["toreando_pass", "body_lock_pass"],
 		"famous_for": "Marcelo Garcia",
 		"video_keywords": "arm drag back take Marcelo Garcia",
-		"attack_chains": ["butterfly_hook_sweep", "rnc"]
+		"attack_chains": ["butterfly_hook_sweep", "rnc"],
+		"video_url": "https://www.youtube.com/watch?v=p8Ly9dhK0D4"
 	},
 	{
 		"id": "x_guard_technical_standup",
@@ -326,7 +346,8 @@
 		"counters": ["toreando_pass", "body_lock_pass"],
 		"famous_for": "Marcelo Garcia",
 		"video_keywords": "X guard technical standup sweep",
-		"attack_chains": ["cross_collar_choke_mount", "north_south_choke"]
+		"attack_chains": ["cross_collar_choke_mount", "north_south_choke"],
+		"video_url": "https://www.youtube.com/watch?v=Kng3k1eWkyQ"
 	},
 	{
 		"id": "x_guard_overhead_sweep",
@@ -341,7 +362,8 @@
 		"counters": ["toreando_pass", "body_lock_pass"],
 		"famous_for": "Marcelo Garcia",
 		"video_keywords": "X guard overhead sweep Marcelo Garcia",
-		"attack_chains": ["arm_triangle_mount", "north_south_choke"]
+		"attack_chains": ["arm_triangle_mount", "north_south_choke"],
+		"video_url": "https://www.youtube.com/watch?v=m-ueyJXiShY"
 	},
 	{
 		"id": "x_guard_back_take",
@@ -356,7 +378,8 @@
 		"counters": ["toreando_pass"],
 		"famous_for": "Marcelo Garcia",
 		"video_keywords": "X guard back take Marcelo Garcia",
-		"attack_chains": ["rnc"]
+		"attack_chains": ["rnc"],
+		"video_url": "https://www.youtube.com/watch?v=l5FkoXGMBFU"
 	},
 	{
 		"id": "slx_sweep",
@@ -371,7 +394,8 @@
 		"counters": ["toreando_pass", "body_lock_pass"],
 		"famous_for": "Marcelo Garcia",
 		"video_keywords": "single leg X sweep BJJ",
-		"attack_chains": ["arm_triangle_mount", "body_lock_pass"]
+		"attack_chains": ["arm_triangle_mount", "body_lock_pass"],
+		"video_url": "https://www.youtube.com/watch?v=I9CQ42McRCc"
 	},
 	{
 		"id": "half_guard_sweep_underhook",
@@ -391,7 +415,8 @@
 		],
 		"famous_for": "Lachlan Giles",
 		"video_keywords": "half guard underhook sweep BJJ fundamental",
-		"attack_chains": ["cross_collar_choke_mount", "half_guard_back_take"]
+		"attack_chains": ["cross_collar_choke_mount", "half_guard_back_take"],
+		"video_url": "https://www.youtube.com/watch?v=pW2YL_n8Q_U"
 	},
 	{
 		"id": "half_guard_back_take",
@@ -406,7 +431,8 @@
 		"counters": ["knee_cut_pass_gi", "half_guard_to_deep_half", "kimura_half_guard"],
 		"famous_for": "Lachlan Giles",
 		"video_keywords": "half guard back take dogfight BJJ",
-		"attack_chains": ["rnc"]
+		"attack_chains": ["rnc"],
+		"video_url": "https://www.youtube.com/watch?v=HjVi4pl77tI"
 	},
 	{
 		"id": "waiter_sweep",
@@ -421,7 +447,8 @@
 		"counters": ["knee_cut_pass_gi", "posture_in_closed_guard", "body_lock_pass"],
 		"famous_for": "Caio Terra",
 		"video_keywords": "waiter sweep deep half guard BJJ",
-		"attack_chains": ["cross_collar_choke_mount", "homer_simpson_sweep"]
+		"attack_chains": ["cross_collar_choke_mount", "homer_simpson_sweep"],
+		"video_url": "https://www.youtube.com/watch?v=u84CBOPxvyg"
 	},
 	{
 		"id": "homer_simpson_sweep",
@@ -436,7 +463,8 @@
 		"counters": ["knee_cut_pass_gi"],
 		"famous_for": "Caio Terra",
 		"video_keywords": "Homer Simpson sweep deep half guard",
-		"attack_chains": ["cross_collar_choke_mount", "waiter_sweep"]
+		"attack_chains": ["cross_collar_choke_mount", "waiter_sweep"],
+		"video_url": "https://www.youtube.com/watch?v=gcJYbPWnp8Q"
 	},
 	{
 		"id": "mount_trap_and_roll",
@@ -451,7 +479,8 @@
 		"counters": ["high_mount_knee_walk"],
 		"famous_for": "General",
 		"video_keywords": "mount escape trap and roll upa BJJ",
-		"attack_chains": ["half_guard_sweep_underhook", "half_guard_back_take"]
+		"attack_chains": ["half_guard_sweep_underhook", "half_guard_back_take"],
+		"video_url": "https://www.youtube.com/watch?v=EMEueexp9zU"
 	},
 	{
 		"id": "mount_elbow_knee_escape",
@@ -466,7 +495,8 @@
 		"counters": ["high_mount_knee_walk"],
 		"famous_for": "General",
 		"video_keywords": "mount escape elbow knee shrimp BJJ",
-		"attack_chains": ["half_guard_sweep_underhook", "z_guard_sweep"]
+		"attack_chains": ["half_guard_sweep_underhook", "z_guard_sweep"],
+		"video_url": "https://www.youtube.com/watch?v=8T2SXB-4Fd8"
 	},
 	{
 		"id": "side_control_shrimp_to_guard",
@@ -481,7 +511,8 @@
 		"counters": ["americana_side_control"],
 		"famous_for": "General",
 		"video_keywords": "side control escape shrimp guard recovery BJJ",
-		"attack_chains": ["triangle_from_guard", "half_guard_sweep_underhook"]
+		"attack_chains": ["triangle_from_guard", "half_guard_sweep_underhook"],
+		"video_url": "https://www.youtube.com/watch?v=cuXq-k__9lQ"
 	},
 	{
 		"id": "back_escape_to_guard",
@@ -496,7 +527,8 @@
 		"counters": ["straight_jacket_system"],
 		"famous_for": "General",
 		"video_keywords": "back escape guard recovery BJJ",
-		"attack_chains": ["armbar_from_guard", "triangle_from_guard"]
+		"attack_chains": ["armbar_from_guard", "triangle_from_guard"],
+		"video_url": "https://www.youtube.com/watch?v=tu3F0O5WL64"
 	},
 	{
 		"id": "turtle_granby_roll",
@@ -511,7 +543,8 @@
 		"counters": ["back_take_from_turtle"],
 		"famous_for": "General",
 		"video_keywords": "granby roll turtle escape BJJ",
-		"attack_chains": ["triangle_from_guard", "half_guard_sweep_underhook"]
+		"attack_chains": ["triangle_from_guard", "half_guard_sweep_underhook"],
+		"video_url": "https://www.youtube.com/watch?v=gufPd37zsU4"
 	},
 	{
 		"id": "mount_transition_from_side",
@@ -526,7 +559,8 @@
 		"counters": ["side_control_shrimp_to_guard"],
 		"famous_for": "Roger Gracie",
 		"video_keywords": "side control to mount transition BJJ",
-		"attack_chains": ["armbar_from_mount", "cross_collar_choke_mount"]
+		"attack_chains": ["armbar_from_mount", "cross_collar_choke_mount"],
+		"video_url": "https://www.youtube.com/watch?v=Ehd846vFUfQ"
 	},
 	{
 		"id": "back_take_from_side",
@@ -541,7 +575,8 @@
 		"counters": ["side_control_shrimp_to_guard"],
 		"famous_for": "General",
 		"video_keywords": "side control to back take BJJ",
-		"attack_chains": ["rnc"]
+		"attack_chains": ["rnc"],
+		"video_url": "https://www.youtube.com/watch?v=Ehd846vFUfQ"
 	},
 	{
 		"id": "back_take_from_turtle",
@@ -556,7 +591,8 @@
 		"counters": ["turtle_granby_roll", "turtle_granby_roll"],
 		"famous_for": "General",
 		"video_keywords": "back take turtle position hooks BJJ",
-		"attack_chains": ["rnc"]
+		"attack_chains": ["rnc"],
+		"video_url": "https://www.youtube.com/watch?v=Zso1kcw8vY0"
 	},
 	{
 		"id": "back_take_from_truck",
@@ -571,7 +607,8 @@
 		"counters": ["turtle_granby_roll"],
 		"famous_for": "10th Planet System",
 		"video_keywords": "truck to back take 10th Planet",
-		"attack_chains": ["calf_slicer", "rnc"]
+		"attack_chains": ["calf_slicer", "rnc"],
+		"video_url": "https://www.youtube.com/watch?v=8Gx_PFb1RuI"
 	},
 	{
 		"id": "single_leg_finish_to_side_control",
@@ -586,7 +623,12 @@
 		"counters": ["guillotine_standing", "guillotine_standing"],
 		"famous_for": "General",
 		"video_keywords": "single leg takedown finish BJJ",
-		"attack_chains": ["mount_transition_from_side", "americana_side_control", "kimura_side_control"]
+		"attack_chains": [
+			"mount_transition_from_side",
+			"americana_side_control",
+			"kimura_side_control"
+		],
+		"video_url": "https://www.youtube.com/watch?v=eFRDsBeHfr4"
 	},
 	{
 		"id": "double_leg_finish",
@@ -601,7 +643,8 @@
 		"counters": ["guillotine_standing", "guillotine_standing"],
 		"famous_for": "Buchecha",
 		"video_keywords": "double leg takedown BJJ wrestling",
-		"attack_chains": ["mount_transition_from_side", "kimura_side_control"]
+		"attack_chains": ["mount_transition_from_side", "kimura_side_control"],
+		"video_url": "https://www.youtube.com/watch?v=Swoni-e1CFg"
 	},
 	{
 		"id": "body_lock_takedown",
@@ -616,7 +659,8 @@
 		"counters": ["kimura_half_guard", "kimura_side_control"],
 		"famous_for": "Buchecha",
 		"video_keywords": "body lock takedown clinch BJJ",
-		"attack_chains": ["mount_transition_from_side", "kimura_side_control"]
+		"attack_chains": ["mount_transition_from_side", "kimura_side_control"],
+		"video_url": "https://www.youtube.com/watch?v=RZIc_4rTYaQ"
 	},
 	{
 		"id": "inside_trip",
@@ -631,7 +675,8 @@
 		"counters": ["guillotine_standing"],
 		"famous_for": "General",
 		"video_keywords": "inside trip takedown clinch BJJ",
-		"attack_chains": ["mount_transition_from_side", "americana_side_control"]
+		"attack_chains": ["mount_transition_from_side", "americana_side_control"],
+		"video_url": "https://www.youtube.com/watch?v=V4cxh_H7x6o"
 	},
 	{
 		"id": "arm_drag_standing",
@@ -646,7 +691,8 @@
 		"counters": ["toreando_pass"],
 		"famous_for": "Marcelo Garcia",
 		"video_keywords": "arm drag standing back take Marcelo Garcia",
-		"attack_chains": ["rnc"]
+		"attack_chains": ["rnc"],
+		"video_url": "https://www.youtube.com/watch?v=aZyx1a__qLo"
 	},
 	{
 		"id": "kob_push_knee_escape",
@@ -661,7 +707,8 @@
 		"counters": ["armbar_from_kob"],
 		"famous_for": "General",
 		"video_keywords": "knee on belly escape push knee BJJ",
-		"attack_chains": ["dlr_hook_entry"]
+		"attack_chains": ["dlr_hook_entry"],
+		"video_url": "https://www.youtube.com/watch?v=VlZYyHyONZo"
 	},
 	{
 		"id": "high_mount_knee_walk",
@@ -676,7 +723,8 @@
 		"counters": ["mount_elbow_knee_escape"],
 		"famous_for": "Roger Gracie",
 		"video_keywords": "mount to high mount knee walk Roger Gracie",
-		"attack_chains": ["arm_triangle_mount", "armbar_from_mount", "cross_collar_choke_mount"]
+		"attack_chains": ["arm_triangle_mount", "armbar_from_mount", "cross_collar_choke_mount"],
+		"video_url": "https://www.youtube.com/watch?v=kft2AkvKhWU"
 	},
 	{
 		"id": "s_mount_transition",
@@ -691,7 +739,8 @@
 		"counters": ["mount_elbow_knee_escape"],
 		"famous_for": "Gordon Ryan",
 		"video_keywords": "S mount armbar transition mount BJJ",
-		"attack_chains": ["armbar_from_mount"]
+		"attack_chains": ["armbar_from_mount"],
+		"video_url": "https://www.youtube.com/watch?v=8FbGenSia08"
 	},
 	{
 		"id": "butterfly_to_slx",
@@ -706,7 +755,8 @@
 		"counters": ["toreando_pass"],
 		"famous_for": "Marcelo Garcia",
 		"video_keywords": "butterfly to single leg X guard transition",
-		"attack_chains": ["slx_sweep", "slx_to_x_guard", "straight_ankle_lock"]
+		"attack_chains": ["slx_sweep", "slx_to_x_guard", "straight_ankle_lock"],
+		"video_url": "https://www.youtube.com/watch?v=SIe3OnvXGz4"
 	},
 	{
 		"id": "slx_to_x_guard",
@@ -721,7 +771,8 @@
 		"counters": ["toreando_pass"],
 		"famous_for": "Marcelo Garcia",
 		"video_keywords": "single leg X to X guard transition",
-		"attack_chains": ["x_guard_technical_standup", "x_guard_overhead_sweep", "x_guard_back_take"]
+		"attack_chains": ["x_guard_technical_standup", "x_guard_overhead_sweep", "x_guard_back_take"],
+		"video_url": "https://www.youtube.com/watch?v=BezvexHHptg"
 	},
 	{
 		"id": "half_guard_to_deep_half",
@@ -736,7 +787,8 @@
 		"counters": ["knee_cut_pass_gi", "half_guard_to_deep_half"],
 		"famous_for": "Caio Terra",
 		"video_keywords": "half guard to deep half entry BJJ",
-		"attack_chains": ["homer_simpson_sweep", "waiter_sweep"]
+		"attack_chains": ["homer_simpson_sweep", "waiter_sweep"],
+		"video_url": "https://www.youtube.com/watch?v=E8x1Cva8hJ8"
 	},
 	{
 		"id": "fifty_fifty_sweep",
@@ -751,7 +803,8 @@
 		"counters": ["fifty_fifty_sweep"],
 		"famous_for": "Caio Terra",
 		"video_keywords": "50/50 sweep BJJ competition",
-		"attack_chains": ["straight_ankle_lock", "body_lock_pass"]
+		"attack_chains": ["straight_ankle_lock", "body_lock_pass"],
+		"video_url": "https://www.youtube.com/watch?v=iByvUzTk4Ko"
 	},
 	{
 		"id": "posture_in_closed_guard",
@@ -766,7 +819,8 @@
 		"counters": ["hip_bump_sweep", "armbar_from_guard"],
 		"famous_for": "General",
 		"video_keywords": "posture closed guard break open BJJ",
-		"attack_chains": ["knee_cut_pass_gi", "toreando_pass", "body_lock_pass"]
+		"attack_chains": ["knee_cut_pass_gi", "toreando_pass", "body_lock_pass"],
+		"video_url": "https://www.youtube.com/watch?v=xXZo1v74gm0"
 	},
 	{
 		"id": "dlr_hook_entry",
@@ -781,7 +835,8 @@
 		"counters": ["leg_drag_pass"],
 		"famous_for": "General",
 		"video_keywords": "DLR guard entry open guard BJJ",
-		"attack_chains": ["berimbolo", "dlr_sweep"]
+		"attack_chains": ["berimbolo", "dlr_sweep"],
+		"video_url": "https://www.youtube.com/watch?v=Fcg4mtegux0"
 	},
 	{
 		"id": "marceloplata",
@@ -796,7 +851,8 @@
 		"counters": ["posture_in_closed_guard"],
 		"famous_for": "Marcelo Garcia",
 		"video_keywords": "Marceloplata omoplata variation Marcelo Garcia",
-		"attack_chains": ["triangle_from_guard"]
+		"attack_chains": ["triangle_from_guard"],
+		"video_url": "https://www.youtube.com/watch?v=ra0tIjxI2Tc"
 	},
 	{
 		"id": "old_school_sweep",
@@ -811,7 +867,8 @@
 		"counters": ["half_guard_to_deep_half", "kimura_half_guard"],
 		"famous_for": "General",
 		"video_keywords": "old school sweep half guard underhook BJJ",
-		"attack_chains": ["cross_collar_choke_mount", "half_guard_back_take"]
+		"attack_chains": ["cross_collar_choke_mount", "half_guard_back_take"],
+		"video_url": "https://www.youtube.com/watch?v=pW2YL_n8Q_U"
 	},
 	{
 		"id": "z_guard_sweep",
@@ -826,7 +883,8 @@
 		"counters": ["knee_cut_pass_gi", "half_guard_to_deep_half", "body_lock_pass"],
 		"famous_for": "Craig Jones",
 		"video_keywords": "Z guard knee shield sweep BJJ",
-		"attack_chains": ["cross_collar_choke_mount", "z_guard_back_take"]
+		"attack_chains": ["cross_collar_choke_mount", "z_guard_back_take"],
+		"video_url": "https://www.youtube.com/watch?v=9-E8RqtMMUg"
 	},
 	{
 		"id": "z_guard_back_take",
@@ -841,7 +899,8 @@
 		"counters": ["half_guard_to_deep_half"],
 		"famous_for": "Craig Jones",
 		"video_keywords": "Z guard back take dogfight Craig Jones",
-		"attack_chains": ["rnc"]
+		"attack_chains": ["rnc"],
+		"video_url": "https://www.youtube.com/watch?v=T3Gwg-ABsZA"
 	},
 	{
 		"id": "kimura_closed_guard",
@@ -856,7 +915,8 @@
 		"counters": ["posture_in_closed_guard"],
 		"famous_for": "Roger Gracie",
 		"video_keywords": "kimura closed guard hip bump defense BJJ",
-		"attack_chains": ["hip_bump_sweep", "guillotine_butterfly"]
+		"attack_chains": ["hip_bump_sweep", "guillotine_butterfly"],
+		"video_url": "https://www.youtube.com/watch?v=58yqk2dsV_8"
 	},
 	{
 		"id": "guillotine_closed_guard",
@@ -871,7 +931,8 @@
 		"counters": ["posture_in_closed_guard"],
 		"famous_for": "Roger Gracie",
 		"video_keywords": "guillotine closed guard hip bump BJJ",
-		"attack_chains": ["hip_bump_sweep", "kimura_closed_guard"]
+		"attack_chains": ["hip_bump_sweep", "kimura_closed_guard"],
+		"video_url": "https://www.youtube.com/watch?v=EIPmckvI8Gk"
 	},
 	{
 		"id": "overhook_sweep",
@@ -886,7 +947,8 @@
 		"counters": ["posture_in_closed_guard"],
 		"famous_for": "Roger Gracie",
 		"video_keywords": "overhook sweep closed guard BJJ",
-		"attack_chains": ["cross_collar_choke_mount", "armbar_from_mount"]
+		"attack_chains": ["cross_collar_choke_mount", "armbar_from_mount"],
+		"video_url": "https://www.youtube.com/watch?v=ns_YcYn6wRc"
 	},
 	{
 		"id": "slx_back_take",
@@ -901,7 +963,8 @@
 		"counters": ["body_lock_pass"],
 		"famous_for": "Buchecha",
 		"video_keywords": "single leg X back take Buchecha BJJ",
-		"attack_chains": ["rnc"]
+		"attack_chains": ["rnc"],
+		"video_url": "https://www.youtube.com/watch?v=UCOIl2FF8zE"
 	},
 	{
 		"id": "north_south_transition",
@@ -916,7 +979,8 @@
 		"counters": ["side_control_shrimp_to_guard"],
 		"famous_for": "Marcelo Garcia",
 		"video_keywords": "side control to north south transition BJJ",
-		"attack_chains": ["north_south_choke", "kimura_north_south"]
+		"attack_chains": ["north_south_choke", "kimura_north_south"],
+		"video_url": "https://www.youtube.com/watch?v=Ehd846vFUfQ"
 	},
 	{
 		"id": "ankle_pick",
@@ -931,7 +995,8 @@
 		"counters": ["guillotine_standing"],
 		"famous_for": "Buchecha",
 		"video_keywords": "ankle pick takedown BJJ wrestling",
-		"attack_chains": ["mount_transition_from_side", "kimura_side_control"]
+		"attack_chains": ["mount_transition_from_side", "kimura_side_control"],
+		"video_url": "https://www.youtube.com/watch?v=RZIc_4rTYaQ"
 	},
 	{
 		"id": "x_guard_ankle_pick_sweep",
@@ -946,6 +1011,7 @@
 		"counters": ["toreando_pass"],
 		"famous_for": "Marcelo Garcia",
 		"video_keywords": "X guard ankle pick sweep Marcelo Garcia",
-		"attack_chains": ["mount_transition_from_side"]
+		"attack_chains": ["mount_transition_from_side"],
+		"video_url": "https://www.youtube.com/watch?v=qN5I9zdp7Tg"
 	}
 ]
