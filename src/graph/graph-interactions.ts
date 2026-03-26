@@ -20,7 +20,11 @@ export function setupNodeHover(state: GraphState): void {
 		.on("mouseenter.hover", function (_event, d) {
 			const neighbors = adjacencyMap.get(d.id) ?? new Set<string>();
 
-			// Glow on hovered node (no radius change to avoid bounce)
+			// Pin hovered node so simulation doesn't move it under cursor
+			d.fx = d.x;
+			d.fy = d.y;
+
+			// Glow on hovered node
 			d3.select(this).select("circle").style("filter", "url(#glow-hover)");
 
 			// Dim non-connected nodes
@@ -60,6 +64,10 @@ export function setupNodeHover(state: GraphState): void {
 			state.tooltip.style("left", `${event.pageX + 12}px`).style("top", `${event.pageY - 28}px`);
 		})
 		.on("mouseleave.hover", function (_event, d) {
+			// Unpin node
+			d.fx = null;
+			d.fy = null;
+
 			// Reset filter
 			d3.select(this).select("circle").style("filter", "url(#glow)");
 
