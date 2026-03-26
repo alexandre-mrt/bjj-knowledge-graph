@@ -43,11 +43,9 @@ export function setupNodeHover(state: GraphState): void {
 				n.id === d.id || neighbors.has(n.id) ? 1 : DIM_OPACITY,
 			);
 
-			// Highlight connected edges, dim others
+			// Highlight only edges starting FROM this node, dim others
 			linkElements.attr("stroke-opacity", (l: GraphLink) =>
-				(l.source as GraphNode).id === d.id || (l.target as GraphNode).id === d.id
-					? 1
-					: DIM_OPACITY,
+				(l.source as GraphNode).id === d.id ? 1 : DIM_OPACITY,
 			);
 
 			// Show tooltip
