@@ -36,16 +36,16 @@ export function setupNodeHover(state: GraphState): void {
 			nodeElements
 				.select("circle")
 				.attr("fill-opacity", (n: GraphNode) =>
-					n.id === d.id || neighbors.has(n.id) ? 0.95 : DIM_OPACITY,
+					n.id === d.id || neighbors.has(n.id) ? 1.0 : DIM_OPACITY,
 				);
 
 			nodeLabels.attr("opacity", (n: GraphNode) =>
-				n.id === d.id || neighbors.has(n.id) ? 1 : DIM_OPACITY,
+				n.id === d.id || neighbors.has(n.id) ? 1 : 0.03,
 			);
 
 			// Highlight only edges starting FROM this node, dim others
 			linkElements.attr("stroke-opacity", (l: GraphLink) =>
-				(l.source as GraphNode).id === d.id ? 1 : DIM_OPACITY,
+				(l.source as GraphNode).id === d.id ? 1 : 0.03,
 			);
 
 			// Show tooltip

@@ -183,7 +183,7 @@ body {
 	padding: 4px 10px;
 	font-size: 12px;
 	cursor: pointer;
-	transition: all 0.2s;
+	transition: background-color 0.1s, color 0.1s;
 }
 
 .filter-toggle-btn.active {
@@ -237,7 +237,7 @@ body {
 	border-radius: 4px;
 	cursor: pointer;
 	font-size: 12px;
-	transition: all 0.2s;
+	transition: background-color 0.1s, color 0.1s;
 	white-space: nowrap;
 }
 
@@ -264,7 +264,7 @@ body {
 	padding: 16px;
 	z-index: 20;
 	overflow-y: auto;
-	transition: transform 0.25s ease;
+	transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 #sidebar.hidden {
@@ -295,12 +295,16 @@ body {
 	align-items: center;
 	gap: 10px;
 	margin-bottom: 8px;
+	padding: 12px;
 	padding-right: 36px;
+	border-radius: 6px;
+	background: linear-gradient(135deg, rgba(15, 52, 96, 0.8), rgba(26, 26, 46, 0.6));
 }
 
 .sidebar-title {
-	font-size: 20px;
+	font-size: 1.8rem;
 	font-weight: 700;
+	letter-spacing: -0.02em;
 	color: var(--text);
 }
 
@@ -352,10 +356,10 @@ body {
 }
 
 .technique-group-title {
-	font-size: 13px;
-	font-weight: 700;
+	font-size: 0.95rem;
+	font-weight: 600;
 	text-transform: uppercase;
-	letter-spacing: 0.5px;
+	letter-spacing: 0.05em;
 	margin-bottom: 6px;
 }
 
@@ -367,7 +371,7 @@ body {
 	padding: 10px;
 	margin-bottom: 6px;
 	cursor: pointer;
-	transition: all 0.2s;
+	transition: background-color 0.1s, border-color 0.1s;
 }
 
 .technique-card:hover {
@@ -383,7 +387,7 @@ body {
 }
 
 .technique-name {
-	font-size: 14px;
+	font-size: 1rem;
 	font-weight: 600;
 	color: var(--text);
 }
@@ -393,8 +397,8 @@ body {
 }
 
 .technique-desc {
-	font-size: 12px;
-	color: var(--text-muted);
+	font-size: 0.8rem;
+	color: #9ca3af;
 	line-height: 1.4;
 	margin-bottom: 6px;
 }
@@ -406,29 +410,58 @@ body {
 }
 
 .diff-badge {
-	font-size: 10px;
-	padding: 1px 6px;
+	font-size: 0.7rem;
+	padding: 1px 5px;
 	border: 1px solid;
 	border-radius: 3px;
 	text-transform: capitalize;
+	opacity: 0.8;
 }
 
 .gi-tag,
 .style-tag {
-	font-size: 10px;
-	padding: 1px 6px;
+	font-size: 0.7rem;
+	padding: 1px 5px;
 	border-radius: 3px;
 	background: rgba(15, 52, 96, 0.5);
 	color: var(--text-muted);
+	opacity: 0.8;
 }
 
 .famous-tag {
-	font-size: 10px;
-	padding: 1px 6px;
+	font-size: 0.7rem;
+	padding: 1px 5px;
 	border-radius: 3px;
 	background: rgba(233, 69, 96, 0.15);
 	color: var(--accent);
 	font-style: italic;
+	opacity: 0.8;
+}
+
+/* === Technique Links (clickable counters/chains) === */
+.technique-link {
+	color: #60a5fa;
+	text-decoration: underline;
+	cursor: pointer;
+}
+
+.technique-link:hover {
+	color: #93c5fd;
+}
+
+@keyframes flash-highlight {
+	0% {
+		border-color: #facc15;
+		box-shadow: 0 0 8px rgba(250, 204, 21, 0.4);
+	}
+	100% {
+		border-color: var(--primary);
+		box-shadow: none;
+	}
+}
+
+.technique-card.flash-highlight {
+	animation: flash-highlight 0.8s ease-out;
 }
 
 /* === Video Thumbnail (collapsed card) === */
@@ -833,7 +866,6 @@ body {
 	pointer-events: none;
 	z-index: 30;
 	white-space: nowrap;
-	transition: opacity 0.15s;
 }
 
 /* === Context Menu === */

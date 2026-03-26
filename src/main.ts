@@ -29,11 +29,18 @@ async function init(): Promise<void> {
 		highlightNode(nodeId);
 	});
 
-	// Init sidebar with technique-to-flow handler
-	initSidebar(data, (techniqueId) => {
-		closeSidebar();
-		activateChainFromTechnique(techniqueId);
-	});
+	// Init sidebar with technique-to-flow handler + position navigate handler
+	initSidebar(
+		data,
+		(techniqueId) => {
+			closeSidebar();
+			activateChainFromTechnique(techniqueId);
+		},
+		(positionId) => {
+			highlightNode(positionId);
+			openSidebar(positionId);
+		},
+	);
 
 	// Init filters
 	initFilters((filters) => {

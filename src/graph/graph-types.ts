@@ -48,7 +48,7 @@ export const MIN_NODE_RADIUS = 12;
 export const MAX_NODE_RADIUS = 40;
 export const LINK_OPACITY = 0.5;
 export const ARROW_SIZE = 6;
-export const DIM_OPACITY = 0.1;
+export const DIM_OPACITY = 0.05;
 export const TRANSITION_DURATION = 300;
 export const ZOOM_DURATION = 750;
 
