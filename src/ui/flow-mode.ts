@@ -1,4 +1,5 @@
 import type { GraphData, Technique } from "../types";
+import { escapeHtml } from "../types";
 
 interface FlowState {
 	active: boolean;
@@ -143,12 +144,12 @@ function updateFlowPanel(): void {
 				Step ${flowState.currentStep + 1} of ${flowState.chain.length}
 			</div>
 			<div class="flow-current-technique">
-				<strong>${current.name}</strong>
-				<span class="flow-type-tag">${current.type}</span>
+				<strong>${escapeHtml(current.name)}</strong>
+				<span class="flow-type-tag">${escapeHtml(current.type)}</span>
 			</div>
 			<div class="flow-position-info">
-				From: ${positionName(current.fromPosition)}
-				${current.toPosition ? ` → To: ${positionName(current.toPosition)}` : ""}
+				From: ${escapeHtml(positionName(current.fromPosition))}
+				${current.toPosition ? ` → To: ${escapeHtml(positionName(current.toPosition))}` : ""}
 			</div>
 		`;
 	}

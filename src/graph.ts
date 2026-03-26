@@ -9,7 +9,7 @@ import type {
 	OnNodeClick,
 	TechniqueType,
 } from "./types";
-import { CATEGORY_COLORS, THEME, TYPE_COLORS } from "./types";
+import { CATEGORY_COLORS, THEME, TYPE_COLORS, escapeHtml } from "./types";
 
 // === Constants ===
 
@@ -323,7 +323,7 @@ function renderGraph(tooltip: d3.Selection<HTMLDivElement, unknown, null, undefi
 		.on("mouseenter", function (_event, d) {
 			tooltip
 				.style("opacity", 1)
-				.html(`<strong>${d.name}</strong><br/>${d.techniqueCount} techniques`);
+				.html(`<strong>${escapeHtml(d.name)}</strong><br/>${d.techniqueCount} techniques`);
 			d3.select(this).select("circle").attr("stroke-width", 4).attr("stroke", THEME.accent);
 		})
 		.on("mousemove", (event) => {
