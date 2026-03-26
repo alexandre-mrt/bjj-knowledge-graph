@@ -1,189 +1,80 @@
-# Sprint Contracts
+# Sprint Contracts (Phase 2)
 
-## T6: Graph Engine — Dual Layout Visualization
+## T5: Graph Physics
 
 ### Acceptance Criteria
-1. Force-directed graph renders with positions as nodes and transitions as edges
-2. Hierarchical layout renders positions in structured tiers (standing → clinch → ground top → ground bottom)
-3. Toggle button switches between force-directed and hierarchical views with smooth animation
-4. Nodes are sized proportionally to the number of techniques from that position
-5. Edges show technique names on hover
-6. Color coding: red = submission, blue = sweep, green = escape, yellow = pass, purple = takedown
-7. Graph is zoomable and pannable via mouse/trackpad
-8. Dragging nodes repositions them (force-directed mode)
-
-### How to Test
-- URL: http://localhost:5173
-- Steps: open page → see force-directed graph → toggle to hierarchical → toggle back → zoom in/out → drag a node → hover edges
-- Edge cases: empty data, single position, many overlapping edges
+1. Graph settles smoothly within 3 seconds (no jittery oscillation)
+2. Nodes of the same category cluster together visually
+3. No node overlap (labels readable)
+4. Link distance varies by number of techniques on the transition
+5. Graph re-stabilizes smoothly after dragging a node
+6. Hierarchical layout still works and transitions smoothly
 
 ### Pass Threshold
-- All acceptance criteria met
 - Weighted QA score >= 4.0/5
 - Zero critical issues
 
 ---
 
-## T7: Sidebar — Technique Detail Panel
+## T6: Graph Interactions
 
 ### Acceptance Criteria
-1. Clicking a position node opens sidebar with all techniques from that position
-2. Sidebar shows: position name, description, category (top/bottom/neutral)
-3. Techniques grouped by type (submissions, sweeps, escapes, passes)
-4. Each technique shows: name, description, difficulty badge, gi/nogi tag, famous_for attribution
-5. Clicking a technique shows its counters and attack chain follow-ups
-6. Sidebar is closeable via X button or clicking outside
-7. Smooth slide-in animation
-
-### How to Test
-- URL: http://localhost:5173
-- Steps: click a position node → sidebar opens → browse techniques → click a technique → see details → close sidebar
-- Edge cases: position with no techniques, technique with no counters
+1. Hover on node: glow effect + size increase + connected edges highlight
+2. Hover on edge: tooltip shows full technique list (not just count)
+3. Click node: smooth zoom + pan to center, sidebar opens
+4. Double-click node: non-connected nodes dimmed (opacity ~0.1), click elsewhere to reset
+5. Drag node: precise cursor following, connected edges animate
+6. Selection state: clicked node stays highlighted with border ring
+7. Shift+click: multi-select nodes, sidebar shows shared techniques
 
 ### Pass Threshold
-- All acceptance criteria met
 - Weighted QA score >= 4.0/5
 - Zero critical issues
 
 ---
 
-## T8: Filters — Gi/No-Gi/Both + Type Filters
+## T7: Graph Visuals
 
 ### Acceptance Criteria
-1. Three-way toggle: Gi Only / No-Gi Only / Both (default: Both)
-2. Gi-only mode hides no-gi techniques and dims edges that are no-gi-only
-3. No-gi mode hides gi techniques and dims gi-only edges
-4. Both mode shows all, with intersection techniques highlighted (glow effect)
-5. Type filter checkboxes: Submission, Sweep, Escape, Pass, Takedown, Transition
-6. Unchecking a type hides those edges from the graph
-7. Filters animate smoothly (edges fade in/out)
-8. Active filter state visible in UI
-
-### How to Test
-- URL: http://localhost:5173
-- Steps: toggle Gi → verify only gi techniques show → toggle No-Gi → verify → toggle Both → check glow → uncheck Submission → verify red edges gone
-- Edge cases: all filters unchecked, rapid toggling
+1. Bidirectional edges rendered as curves (not overlapping straight lines)
+2. Edge thickness proportional to technique count
+3. Subtle animated particles flow along edges (small dots, slow, elegant)
+4. Node pulse animation on hover (gentle scale up/down)
+5. Cluster background shapes visible (subtle colored regions per category)
+6. Labels don't overlap (dynamic repositioning)
+7. Improved arrow markers on directed edges
 
 ### Pass Threshold
-- All acceptance criteria met
 - Weighted QA score >= 4.0/5
 - Zero critical issues
 
 ---
 
-## T9: Search — Autocomplete Search Bar
+## T9: Video UI
 
 ### Acceptance Criteria
-1. Search bar at top of page with placeholder "Search techniques or positions..."
-2. Typing shows autocomplete dropdown with matching techniques and positions
-3. Selecting a result highlights the corresponding node/edge on the graph
-4. Camera pans to the selected node
-5. Search matches on technique name, position name, and famous_for
-6. Keyboard navigation: up/down arrows + enter to select
-7. Escape or click outside closes dropdown
-8. Clear button resets search and highlights
-
-### How to Test
-- URL: http://localhost:5173
-- Steps: type "arm" → see armbar, arm triangle, etc. → select armbar → node highlights → clear search → type "Danaher" → see Danaher-associated techniques
-- Edge cases: no results, single character, special characters
+1. Each technique card in sidebar has a "Watch" button with play icon
+2. Clicking "Watch" opens embedded YouTube iframe in sidebar at correct timestamp
+3. "Open in YouTube" link opens new tab at correct timestamp
+4. Video thumbnail visible in technique card (YouTube thumbnail API)
+5. Player closes when clicking another technique or closing sidebar
+6. Techniques without video show no Watch button (graceful degradation)
 
 ### Pass Threshold
-- All acceptance criteria met
 - Weighted QA score >= 4.0/5
 - Zero critical issues
 
 ---
 
-## T10: Flow Mode — Attack Chain Visualization
+## T10: Context Menu
 
 ### Acceptance Criteria
-1. "Flow Mode" toggle button in toolbar
-2. In flow mode, clicking a technique highlights its full attack chain (sequence of follow-up techniques)
-3. Chain path highlighted with animated dashed line
-4. Non-chain elements dimmed
-5. Step-by-step navigation: next/previous buttons to walk through the chain
-6. Chain info panel shows: current step, total steps, technique name at each step
-7. Exit flow mode returns to normal view
-8. Example chains work: closed guard → hip bump sweep → mount → cross collar choke
-
-### How to Test
-- URL: http://localhost:5173
-- Steps: enable flow mode → click a technique with an attack chain → see highlighted path → step through → exit flow mode
-- Edge cases: technique with no chain, circular references, very long chains
+1. Right-click on node shows context menu with options
+2. Menu options: "Show techniques", "Show connections", "Start flow from here", "Focus neighborhood"
+3. Each option performs the corresponding action
+4. Menu closes on click outside or after selecting an option
+5. Menu positioned correctly near the click point (no overflow off screen)
 
 ### Pass Threshold
-- All acceptance criteria met
-- Weighted QA score >= 4.0/5
-- Zero critical issues
-
----
-
-## T11: Dark Theme + Styling
-
-### Acceptance Criteria
-1. Dark charcoal background (#1a1a2e or similar) inspired by BJJ mat colors
-2. Consistent color palette across all UI elements
-3. Legend panel showing color coding for technique types
-4. Minimap in bottom-right corner showing full graph overview
-5. Responsive layout (works on 1920x1080 down to 1024x768)
-6. Typography: clean, readable sans-serif font
-7. Hover states, focus indicators, smooth transitions throughout
-8. No visual glitches or overlapping elements
-
-### How to Test
-- URL: http://localhost:5173
-- Steps: check overall look → verify legend → check minimap → resize browser → verify responsive behavior → check all hover states
-- Edge cases: very small screen, very large screen
-
-### Pass Threshold
-- All acceptance criteria met
-- Weighted QA score >= 4.0/5
-- Zero critical issues
-
----
-
-## T12: Personal Notes — localStorage
-
-### Acceptance Criteria
-1. Each technique in the sidebar has an "Add note" button
-2. Clicking opens a text area for writing personal notes
-3. Notes auto-save to localStorage on blur/typing pause
-4. Saved notes display below technique details with timestamp
-5. Notes are editable and deletable
-6. Notes persist across page reloads
-7. Visual indicator on techniques that have notes (small icon/badge)
-
-### How to Test
-- URL: http://localhost:5173
-- Steps: click position → click technique → add note → type text → blur → reload page → verify note persists → edit note → delete note
-- Edge cases: very long note, special characters in note, clearing localStorage
-
-### Pass Threshold
-- All acceptance criteria met
-- Weighted QA score >= 4.0/5
-- Zero critical issues
-
----
-
-## T14: Frontend Polish — Full App QA
-
-### Acceptance Criteria
-1. All features work together without conflicts
-2. Graph renders cleanly with all data loaded
-3. Switching between Gi/No-Gi while in flow mode works correctly
-4. Search + filter combination works (search within filtered view)
-5. No console errors or warnings
-6. Load time under 3 seconds
-7. Smooth 60fps animations
-8. All interactive elements have appropriate cursor styles
-
-### How to Test
-- URL: http://localhost:5173
-- Steps: full walkthrough of all features in sequence → stress test with rapid interactions → check console for errors
-- Edge cases: rapid filter toggling while searching, flow mode + filter changes, sidebar + search interaction
-
-### Pass Threshold
-- All acceptance criteria met
 - Weighted QA score >= 4.0/5
 - Zero critical issues
