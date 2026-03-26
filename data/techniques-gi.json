@@ -1,1299 +1,957 @@
 [
-  {
-    "id": "cross_collar_choke_mount",
-    "name": "Cross Collar Choke from Mount",
-    "description": "Feed both hands deep into the collar with wrists against the neck, crossing arms. Diagonal weight shift prevents bridging. Minimal wrist rotation finishes the blood choke.",
-    "from_position": "mount",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "mount_elbow_knee_escape",
-      "mount_trap_and_roll"
-    ],
-    "famous_for": "Roger Gracie",
-    "video_keywords": "Roger Gracie cross collar choke mount",
-    "attack_chains": [
-      "ezekiel_choke_mount",
-      "armbar_from_mount",
-      "mounted_triangle"
-    ]
-  },
-  {
-    "id": "cross_collar_choke_guard",
-    "name": "Cross Collar Choke from Guard",
-    "description": "From closed guard, establish deep cross collar grips while breaking opponent's posture. Squeeze inward against the carotid arteries.",
-    "from_position": "closed_guard",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "posture_in_closed_guard",
-      "stack_pass_gi"
-    ],
-    "famous_for": "Roger Gracie",
-    "video_keywords": "Roger Gracie cross choke closed guard",
-    "attack_chains": [
-      "armbar_from_guard",
-      "pendulum_sweep",
-      "hip_bump_sweep"
-    ]
-  },
-  {
-    "id": "bow_and_arrow_choke",
-    "name": "Bow and Arrow Choke",
-    "description": "From back control, grip the collar deep on one side and grab the far pant leg. Extend the body like drawing a bow to create a powerful strangle.",
-    "from_position": "back_control_hooks",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "back_escape_to_guard"
-    ],
-    "famous_for": "Mendes Brothers",
-    "video_keywords": "bow and arrow choke back control gi",
-    "attack_chains": [
-      "rnc",
-      "collar_choke_from_back",
-      "armbar_from_back"
-    ]
-  },
-  {
-    "id": "roger_gracie_choke",
-    "name": "Roger Gracie Choke (Modified Bow and Arrow)",
-    "description": "From back control, deep collar grip with one hand, free hand grabs the lapel to remove slack. Hooks stay in for positional dominance unlike traditional bow and arrow.",
-    "from_position": "back_control_hooks",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "rnc",
-      "back_escape_to_guard"
-    ],
-    "famous_for": "Roger Gracie",
-    "video_keywords": "Roger Gracie choke back control collar",
-    "attack_chains": [
-      "rnc",
-      "bow_and_arrow_choke",
-      "armbar_from_back"
-    ]
-  },
-  {
-    "id": "collar_choke_from_back",
-    "name": "Collar Choke from Back",
-    "description": "Standard collar choke applied from back control using gi collar grips. Multiple variations including cross choke and sliding collar configurations.",
-    "from_position": "back_control_hooks",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "back_escape_to_guard"
-    ],
-    "famous_for": "Mendes Brothers",
-    "video_keywords": "collar choke from back BJJ gi",
-    "attack_chains": [
-      "rnc",
-      "bow_and_arrow_choke",
-      "armbar_from_back"
-    ]
-  },
-  {
-    "id": "paper_cutter_choke",
-    "name": "Paper Cutter Choke",
-    "description": "From side control, grip the far collar and drive the forearm across the throat like a paper cutter blade while controlling opponent's near arm.",
-    "from_position": "side_control",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "side_control_shrimp_to_guard"
-    ],
-    "famous_for": "General",
-    "video_keywords": "paper cutter choke side control gi",
-    "attack_chains": [
-      "mount_transition_from_side",
-      "americana_side_control",
-      "kimura_side_control"
-    ]
-  },
-  {
-    "id": "baseball_bat_choke",
-    "name": "Baseball Bat Choke",
-    "description": "Grip the collar with both hands in a baseball bat configuration from knee on belly or side control. Spin to north-south to finish the choke.",
-    "from_position": "knee_on_belly",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "kob_push_knee_escape"
-    ],
-    "famous_for": "General",
-    "video_keywords": "baseball bat choke knee on belly",
-    "attack_chains": [
-      "collar_choke_kob",
-      "armbar_from_kob"
-    ]
-  },
-  {
-    "id": "clock_choke",
-    "name": "Clock Choke",
-    "description": "From top turtle, grip the far collar and walk around the opponent in a clockwise motion to tighten the choke using body weight and rotation.",
-    "from_position": "top_turtle",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "turtle_granby_roll"
-    ],
-    "famous_for": "General",
-    "video_keywords": "clock choke turtle position gi",
-    "attack_chains": [
-      "back_take_from_turtle"
-    ]
-  },
-  {
-    "id": "loop_choke",
-    "name": "Loop Choke",
-    "description": "Transitional collar choke applied during scrambles by looping the hand inside the collar and using rotation to tighten the strangle.",
-    "from_position": "z_guard",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "posture_in_closed_guard"
-    ],
-    "famous_for": "Mendes Brothers",
-    "video_keywords": "loop choke half guard gi",
-    "attack_chains": [
-      "kimura_half_guard"
-    ]
-  },
-  {
-    "id": "ezekiel_choke_mount",
-    "name": "Ezekiel Choke from Mount",
-    "description": "From mount, thread one hand inside the sleeve of the other arm and use the forearm to apply a choke across the throat. Works in gi using sleeve grip.",
-    "from_position": "mount",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "mount_trap_and_roll"
-    ],
-    "famous_for": "Roger Gracie",
-    "video_keywords": "Ezekiel choke mount gi sleeve grip",
-    "attack_chains": [
-      "armbar_from_mount",
-      "cross_collar_choke_mount",
-      "mounted_triangle"
-    ]
-  },
-  {
-    "id": "spider_guard_triangle",
-    "name": "Triangle from Spider Guard",
-    "description": "From spider guard with feet on biceps, create an angle and shoot one leg over the opponent's shoulder while controlling the arm. Lock the triangle and finish.",
-    "from_position": "spider_guard",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "stack_pass_gi",
-      "toreando_pass"
-    ],
-    "famous_for": "Leandro Lo",
-    "video_keywords": "spider guard triangle choke BJJ",
-    "attack_chains": [
-      "spider_guard_sweep",
-      "spider_guard_armbar",
-      "spider_guard_omoplata"
-    ]
-  },
-  {
-    "id": "spider_guard_omoplata",
-    "name": "Omoplata from Spider Guard",
-    "description": "From spider guard, when opponent's arm is extended, thread the leg over the shoulder and rotate to apply an omoplata shoulder lock.",
-    "from_position": "spider_guard",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "posture_in_closed_guard",
-      "stack_pass_gi",
-      "hip_bump_sweep"
-    ],
-    "famous_for": "Leandro Lo",
-    "video_keywords": "omoplata spider guard BJJ",
-    "attack_chains": [
-      "spider_guard_triangle",
-      "spider_guard_sweep",
-      "spider_guard_armbar"
-    ]
-  },
-  {
-    "id": "spider_guard_armbar",
-    "name": "Armbar from Spider Guard",
-    "description": "From spider guard with sleeve control, isolate one arm and pivot the hips to throw a leg over the face for the armbar finish.",
-    "from_position": "spider_guard",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "stack_pass_gi"
-    ],
-    "famous_for": "Leandro Lo",
-    "video_keywords": "armbar spider guard BJJ",
-    "attack_chains": [
-      "spider_guard_triangle"
-    ]
-  },
-  {
-    "id": "lasso_guard_triangle",
-    "name": "Triangle from Lasso Guard",
-    "description": "From lasso guard position with leg wrapped around opponent's arm, create an angle and transition to a triangle choke by shooting the free leg over the shoulder.",
-    "from_position": "lasso_guard",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "stack_pass_gi",
-      "toreando_pass"
-    ],
-    "famous_for": "Leandro Lo",
-    "video_keywords": "lasso guard triangle choke BJJ",
-    "attack_chains": [
-      "lasso_guard_sweep",
-      "lasso_guard_omoplata"
-    ]
-  },
-  {
-    "id": "lasso_guard_omoplata",
-    "name": "Omoplata from Lasso Guard",
-    "description": "From lasso guard, use the leg wrap to isolate the arm and rotate into an omoplata shoulder lock. The lasso makes arm isolation natural.",
-    "from_position": "lasso_guard",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "hip_bump_sweep"
-    ],
-    "famous_for": "General",
-    "video_keywords": "omoplata lasso guard BJJ",
-    "attack_chains": [
-      "lasso_guard_triangle"
-    ]
-  },
-  {
-    "id": "caio_terra_ankle_lock",
-    "name": "Caio Terra Ankle Lock (DLR Ankle Lock)",
-    "description": "From DLR guard, use the hook to isolate the opponent's foot, wrap both arms around it, and apply an ankle lock by extending hips and rotating. Changed how competitors approach DLR.",
-    "from_position": "de_la_riva",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "leg_drag_pass",
-      "straight_ankle_lock"
-    ],
-    "famous_for": "Caio Terra",
-    "video_keywords": "Caio Terra ankle lock DLR guard",
-    "attack_chains": [
-      "dlr_sweep",
-      "berimbolo",
-      "dlr_arm_drag_back_take"
-    ]
-  },
-  {
-    "id": "lapeloplata",
-    "name": "Lapeloplata",
-    "description": "Omoplata-style attack from squid guard using the same lapel grip. Invert and attack the shoulder while maintaining lapel entanglement.",
-    "from_position": "worm_guard",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass",
-      "leg_drag_pass"
-    ],
-    "famous_for": "Keenan Cornelius",
-    "video_keywords": "lapeloplata Keenan Cornelius squid guard",
-    "attack_chains": [
-      "worm_guard_sweep",
-      "worm_guard_back_take",
-      "worm_guard_omoplata"
-    ]
-  },
-  {
-    "id": "worm_guard_omoplata",
-    "name": "Omoplata from Worm Guard",
-    "description": "From worm guard, use the lapel anchor to isolate the opponent's arm and rotate into an omoplata. The lapel makes the arm isolation inescapable.",
-    "from_position": "worm_guard",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass"
-    ],
-    "famous_for": "Keenan Cornelius",
-    "video_keywords": "worm guard omoplata Keenan Cornelius",
-    "attack_chains": [
-      "worm_guard_sweep",
-      "lapeloplata"
-    ]
-  },
-  {
-    "id": "crucifix_lapel_choke",
-    "name": "Crucifix Lapel Choke from Deep Half",
-    "description": "When opponent defends deep half by posting far side, transition to crucifix-style control and use the lapel for a choke from this position.",
-    "from_position": "deep_half",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "knee_cut_pass_gi"
-    ],
-    "famous_for": "Caio Terra",
-    "video_keywords": "crucifix lapel choke deep half guard",
-    "attack_chains": [
-      "tornado_sweep",
-      "homer_simpson_sweep",
-      "waiter_sweep"
-    ]
-  },
-  {
-    "id": "berimbolo",
-    "name": "Berimbolo",
-    "description": "From DLR guard, deep hook behind opponent's leg with belt grip, invert rolling onto the shoulder. Hooks anchor to opponent's hips during rotation, ending behind them for the back take.",
-    "from_position": "de_la_riva",
-    "to_position": "back_control_hooks",
-    "type": "sweep",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "berimbolo_to_leg_drag",
-      "leg_drag_pass"
-    ],
-    "famous_for": "Mendes Brothers",
-    "video_keywords": "berimbolo Mendes Brothers DLR back take",
-    "attack_chains": [
-      "berimbolo_to_leg_drag",
-      "rnc",
-      "bow_and_arrow_choke",
-      "collar_choke_from_back"
-    ]
-  },
-  {
-    "id": "kiss_of_the_dragon",
-    "name": "Kiss of the Dragon",
-    "description": "From RDLR guard, invert between opponent's legs when they attempt a knee cut pass. Duck head through, clear body, and end behind them for back control.",
-    "from_position": "reverse_de_la_riva",
-    "to_position": "back_control_hooks",
-    "type": "sweep",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "knee_cut_pass_gi",
-      "leg_drag_pass"
-    ],
-    "famous_for": "Mendes Brothers",
-    "video_keywords": "kiss of the dragon RDLR back take Mendes",
-    "attack_chains": [
-      "rnc",
-      "bow_and_arrow_choke",
-      "collar_choke_from_back"
-    ]
-  },
-  {
-    "id": "collar_sleeve_sweep",
-    "name": "Collar-Sleeve Sweep",
-    "description": "From collar-sleeve guard, use push-pull dynamics with collar and sleeve grips to off-balance the opponent, then scissor or hook sweep to come on top.",
-    "from_position": "open_guard",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass",
-      "leg_drag_pass"
-    ],
-    "famous_for": "Mendes Brothers",
-    "video_keywords": "collar sleeve guard sweep BJJ",
-    "attack_chains": [
-      "cross_collar_choke_mount"
-    ]
-  },
-  {
-    "id": "balloon_sweep_dlr",
-    "name": "Balloon Sweep from DLR",
-    "description": "From DLR guard, when opponent drives forward use their momentum to elevate them overhead with the DLR hook and sweep them behind you.",
-    "from_position": "de_la_riva",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass",
-      "leg_drag_pass"
-    ],
-    "famous_for": "Mendes Brothers",
-    "video_keywords": "balloon sweep DLR guard Mendes Brothers",
-    "attack_chains": [
-      "berimbolo",
-      "cross_collar_choke_mount"
-    ]
-  },
-  {
-    "id": "dlr_technical_standup_sweep",
-    "name": "DLR Technical Stand-Up Sweep",
-    "description": "From DLR guard, pull opponent's base forward, then use a technical stand-up to come up into a single leg takedown position.",
-    "from_position": "de_la_riva",
-    "to_position": "single_leg",
-    "type": "sweep",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "leg_drag_pass"
-    ],
-    "famous_for": "Mendes Brothers",
-    "video_keywords": "DLR technical standup sweep",
-    "attack_chains": [
-      "single_leg_finish_to_side_control"
-    ]
-  },
-  {
-    "id": "spider_guard_sweep",
-    "name": "Spider Guard Sweep",
-    "description": "From spider guard with feet on biceps and sleeve grips, off-balance the opponent laterally and come up on top using push-pull dynamics.",
-    "from_position": "spider_guard",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass"
-    ],
-    "famous_for": "Leandro Lo",
-    "video_keywords": "spider guard sweep BJJ competition",
-    "attack_chains": [
-      "cross_collar_choke_mount"
-    ]
-  },
-  {
-    "id": "lasso_guard_sweep",
-    "name": "Lasso Guard Balloon Sweep",
-    "description": "From lasso guard, use the leg wrap around opponent's arm to control their posture while elevating with the other hook to sweep them overhead.",
-    "from_position": "lasso_guard",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass"
-    ],
-    "famous_for": "General",
-    "video_keywords": "lasso guard sweep balloon BJJ",
-    "attack_chains": [
-      "cross_collar_choke_mount",
-      "lasso_guard_triangle",
-      "lasso_guard_omoplata"
-    ]
-  },
-  {
-    "id": "lumberjack_sweep",
-    "name": "Lumberjack Sweep (Lo Sweep)",
-    "description": "From Lo Guard (spider-X hybrid), control the far ankle and extend the X-guard leg to chop the opponent down like felling a tree. Leandro Lo's patented signature sweep.",
-    "from_position": "x_guard",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass",
-      "leg_drag_pass"
-    ],
-    "famous_for": "Leandro Lo",
-    "video_keywords": "lumberjack sweep Leandro Lo spider X guard",
-    "attack_chains": [
-      "toreando_pass",
-      "cross_collar_choke_mount",
-      "x_guard_back_take"
-    ]
-  },
-  {
-    "id": "worm_guard_sweep",
-    "name": "Worm Guard Classic Sweep",
-    "description": "From worm guard, use the lapel tension to tilt opponent forward or backward. Extend legs while pulling the lapel to amplify the sweep.",
-    "from_position": "worm_guard",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass",
-      "leg_drag_pass"
-    ],
-    "famous_for": "Keenan Cornelius",
-    "video_keywords": "worm guard sweep Keenan Cornelius",
-    "attack_chains": [
-      "cross_collar_choke_mount",
-      "lapeloplata",
-      "worm_guard_back_take"
-    ]
-  },
-  {
-    "id": "worm_guard_back_take",
-    "name": "Worm Guard Back Take",
-    "description": "From worm guard, use lapel tension to create an angle and spin behind the opponent for back control while maintaining the lapel grip throughout.",
-    "from_position": "worm_guard",
-    "to_position": "back_control_hooks",
-    "type": "sweep",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass"
-    ],
-    "famous_for": "Keenan Cornelius",
-    "video_keywords": "worm guard back take Keenan Cornelius",
-    "attack_chains": [
-      "rnc",
-      "bow_and_arrow_choke",
-      "collar_choke_from_back"
-    ]
-  },
-  {
-    "id": "wormnado",
-    "name": "Wormnado Sweep",
-    "description": "From worm guard, initiate a berimbolo-style inversion while the lapel grip stays connected throughout. The inversion creates a flip that takes the opponent over.",
-    "from_position": "worm_guard",
-    "to_position": "back_control_hooks",
-    "type": "sweep",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass",
-      "leg_drag_pass"
-    ],
-    "famous_for": "Keenan Cornelius",
-    "video_keywords": "wormnado sweep Keenan Cornelius",
-    "attack_chains": [
-      "rnc",
-      "bow_and_arrow_choke",
-      "collar_choke_from_back"
-    ]
-  },
-  {
-    "id": "rdlr_sweep",
-    "name": "RDLR Sweep",
-    "description": "From reverse DLR, use the inside hook to unbalance opponent and come up on top. Often combined with collar and ankle control in gi.",
-    "from_position": "reverse_de_la_riva",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "leg_drag_pass"
-    ],
-    "famous_for": "Mendes Brothers",
-    "video_keywords": "reverse DLR sweep BJJ gi",
-    "attack_chains": [
-      "cross_collar_choke_mount"
-    ]
-  },
-  {
-    "id": "toreando_pass",
-    "name": "Toreando Pass (Bull Fighter)",
-    "description": "Grip both pant legs, pin them to one side, explosively step around to the opposite side for side control. Lo had the best toreando in BJJ history at 42% of his passes.",
-    "from_position": "headquarters",
-    "to_position": "side_control",
-    "type": "pass",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "lasso_guard_sweep",
-      "spider_guard_sweep",
-      "toreando_pass",
-      "leg_drag_pass"
-    ],
-    "famous_for": "Leandro Lo",
-    "video_keywords": "toreando pass Leandro Lo competition",
-    "attack_chains": [
-      "knee_cut_pass_gi",
-      "mount_transition_from_side",
-      "americana_side_control",
-      "kimura_side_control"
-    ]
-  },
-  {
-    "id": "knee_cut_pass_gi",
-    "name": "Knee Slice Pass (Gi)",
-    "description": "From half guard or headquarters, slide knee across opponent's thigh with underhook and lapel control. Lo's most successful pass at 57% of his guard passes.",
-    "from_position": "headquarters",
-    "to_position": "side_control",
-    "type": "pass",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "half_guard_sweep_underhook",
-      "z_guard_sweep",
-      "kimura_side_control"
-    ],
-    "famous_for": "Leandro Lo",
-    "video_keywords": "knee cut pass gi Leandro Lo competition",
-    "attack_chains": [
-      "back_take_from_side",
-      "americana_side_control",
-      "mount_transition_from_side"
-    ]
-  },
-  {
-    "id": "leg_drag_pass",
-    "name": "Leg Drag Pass",
-    "description": "Control opponent's ankle, position head outside, pin their shin on your hamstring with belt grip. Signature pass for the Mendes Brothers from DLR exchanges.",
-    "from_position": "headquarters",
-    "to_position": "side_control",
-    "type": "pass",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "leg_drag_pass"
-    ],
-    "famous_for": "Mendes Brothers",
-    "video_keywords": "leg drag pass Mendes Brothers BJJ",
-    "attack_chains": [
-      "mount_transition_from_side",
-      "back_take_from_side"
-    ]
-  },
-  {
-    "id": "stack_pass_gi",
-    "name": "Stack Pass (Double Under)",
-    "description": "From inside guard, get double underhooks on both legs, stack opponent by driving their legs over their head, and pass to one side.",
-    "from_position": "top_closed_guard",
-    "to_position": "side_control",
-    "type": "pass",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "triangle_from_guard"
-    ],
-    "famous_for": "Mendes Brothers",
-    "video_keywords": "stack pass double under BJJ gi",
-    "attack_chains": [
-      "americana_side_control"
-    ]
-  },
-  {
-    "id": "long_step_pass",
-    "name": "Long Step Pass",
-    "description": "Step over the legs with a large stride to clear guard. Part of the Mendes Brothers floating passing system combined with toreando and leg drag.",
-    "from_position": "headquarters",
-    "to_position": "side_control",
-    "type": "pass",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "leg_drag_pass"
-    ],
-    "famous_for": "Mendes Brothers",
-    "video_keywords": "long step pass BJJ gi Mendes",
-    "attack_chains": [
-      "mount_transition_from_side"
-    ]
-  },
-  {
-    "id": "buchecha_folding_pass",
-    "name": "Buchecha Folding Pass",
-    "description": "Establish two-point control on hip and knee, pull knee between your legs, execute long step, then fold opponent's guard under your weight. Works against all guard types.",
-    "from_position": "headquarters",
-    "to_position": "side_control",
-    "type": "pass",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "half_guard_sweep_underhook",
-      "z_guard_sweep"
-    ],
-    "famous_for": "Buchecha",
-    "video_keywords": "Buchecha folding pass pressure guard",
-    "attack_chains": [
-      "mount_transition_from_side",
-      "pressure_pass_to_mount",
-      "over_under_pass_gi"
-    ]
-  },
-  {
-    "id": "over_under_pass_gi",
-    "name": "Over-Under Pass (Gi)",
-    "description": "One arm over the leg, one arm under. Drive underhook shoulder into hip, sprawl back for pressure, walk around the underhook side to side control.",
-    "from_position": "top_closed_guard",
-    "to_position": "side_control",
-    "type": "pass",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "half_guard_sweep_underhook"
-    ],
-    "famous_for": "Buchecha",
-    "video_keywords": "over under pass Buchecha gi pressure",
-    "attack_chains": [
-      "buchecha_folding_pass",
-      "mount_transition_from_side",
-      "back_take_from_side"
-    ]
-  },
-  {
-    "id": "pressure_pass_to_mount",
-    "name": "Pressure Pass Direct to Mount",
-    "description": "During folding or over-under pass, instead of stopping at side control, immediately slide the knee across to establish mount in one continuous motion.",
-    "from_position": "top_half_guard",
-    "to_position": "mount",
-    "type": "pass",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "side_control_shrimp_to_guard",
-      "mount_elbow_knee_escape"
-    ],
-    "famous_for": "Buchecha",
-    "video_keywords": "Buchecha pressure pass straight to mount",
-    "attack_chains": [
-      "armbar_from_mount",
-      "cross_collar_choke_mount"
-    ]
-  },
-  {
-    "id": "dlr_to_worm_guard",
-    "name": "DLR to Worm Guard Transition",
-    "description": "From DLR guard, extract opponent's near-side lapel and thread it under their leg and around your shin to establish worm guard.",
-    "from_position": "de_la_riva",
-    "to_position": "worm_guard",
-    "type": "transition",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass"
-    ],
-    "famous_for": "Keenan Cornelius",
-    "video_keywords": "DLR to worm guard Keenan Cornelius",
-    "attack_chains": [
-      "worm_guard_sweep",
-      "lapeloplata"
-    ]
-  },
-  {
-    "id": "collar_sleeve_to_dlr",
-    "name": "Collar-Sleeve to DLR Transition",
-    "description": "From collar-sleeve guard, when opponent steps forward to pass, insert the DLR hook behind their lead leg while maintaining collar-sleeve grips.",
-    "from_position": "open_guard",
-    "to_position": "de_la_riva",
-    "type": "transition",
-    "gi_nogi": "gi_only",
-    "difficulty": "beginner",
-    "style": "transitional",
-    "counters": [
-      "leg_drag_pass"
-    ],
-    "famous_for": "Mendes Brothers",
-    "video_keywords": "collar sleeve to DLR guard transition",
-    "attack_chains": [
-      "berimbolo",
-      "balloon_sweep_dlr"
-    ]
-  },
-  {
-    "id": "spider_to_lo_guard",
-    "name": "Spider to Lo Guard (Spider-X) Transition",
-    "description": "From spider guard, insert an X-guard hook with the free leg while maintaining the spider bicep hook on the other side. Creates the hybrid Lo Guard sweeping platform.",
-    "from_position": "spider_guard",
-    "to_position": "x_guard",
-    "type": "transition",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass"
-    ],
-    "famous_for": "Leandro Lo",
-    "video_keywords": "spider guard Lo guard spider X transition",
-    "attack_chains": [
-      "lumberjack_sweep"
-    ]
-  },
-  {
-    "id": "spider_to_lasso",
-    "name": "Spider to Lasso Guard Transition",
-    "description": "From spider guard, thread one leg around opponent's arm to establish the lasso position while maintaining sleeve grip.",
-    "from_position": "spider_guard",
-    "to_position": "lasso_guard",
-    "type": "transition",
-    "gi_nogi": "gi_only",
-    "difficulty": "beginner",
-    "style": "transitional",
-    "counters": [
-      "toreando_pass"
-    ],
-    "famous_for": "General",
-    "video_keywords": "spider to lasso guard transition BJJ",
-    "attack_chains": [
-      "lasso_guard_sweep",
-      "lasso_guard_triangle"
-    ]
-  },
-  {
-    "id": "dlr_sweep",
-    "name": "DLR Sweep (Simple Pull-Forward)",
-    "description": "From DLR guard with deep hook and collar plus ankle control, pull opponent forward to off-balance them and come up on top. Simple and highly effective.",
-    "from_position": "de_la_riva",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass",
-      "leg_drag_pass"
-    ],
-    "famous_for": "Leandro Lo",
-    "video_keywords": "DLR sweep BJJ competition Leandro Lo",
-    "attack_chains": [
-      "berimbolo",
-      "caio_terra_ankle_lock",
-      "cross_collar_choke_mount"
-    ]
-  },
-  {
-    "id": "tornado_sweep",
-    "name": "Tornado Sweep",
-    "description": "From inverted or deep half position, spin underneath the opponent using rotational momentum to unbalance them. Come up on top as they fall.",
-    "from_position": "deep_half",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "knee_cut_pass_gi"
-    ],
-    "famous_for": "Caio Terra",
-    "video_keywords": "tornado sweep deep half Caio Terra",
-    "attack_chains": [
-      "cross_collar_choke_mount",
-      "homer_simpson_sweep"
-    ]
-  },
-  {
-    "id": "electric_chair_sweep",
-    "name": "Electric Chair Sweep",
-    "description": "From lockdown half guard, use the calf slicer motion on the trapped leg while underhooking the far leg to sweep the opponent. Can also finish as a submission.",
-    "from_position": "half_guard",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "knee_cut_pass_gi",
-      "half_guard_to_deep_half"
-    ],
-    "famous_for": "Caio Terra",
-    "video_keywords": "electric chair sweep lockdown half guard",
-    "attack_chains": [
-      "cross_collar_choke_mount",
-      "half_guard_sweep_underhook"
-    ]
-  },
-  {
-    "id": "berimbolo_to_leg_drag",
-    "name": "Berimbolo to Leg Drag",
-    "description": "When berimbolo inversion fails to reach the back, use the momentum to drag the opponent's legs and pass to side control. Key chain from the Mendes system.",
-    "from_position": "de_la_riva",
-    "to_position": "side_control",
-    "type": "pass",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "side_control_shrimp_to_guard"
-    ],
-    "famous_for": "Mendes Brothers",
-    "video_keywords": "berimbolo to leg drag Mendes Brothers",
-    "attack_chains": [
-      "mount_transition_from_side"
-    ]
-  },
-  {
-    "id": "dlr_arm_drag_back_take",
-    "name": "Arm Drag to Back Take from DLR",
-    "description": "From DLR guard, control the sleeve and pull the arm across the body while circling behind the opponent for a direct back take without inversion.",
-    "from_position": "de_la_riva",
-    "to_position": "back_control_hooks",
-    "type": "transition",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass"
-    ],
-    "famous_for": "Mendes Brothers",
-    "video_keywords": "arm drag back take DLR guard gi",
-    "attack_chains": [
-      "rnc",
-      "bow_and_arrow_choke"
-    ]
-  },
-  {
-    "id": "fifty_fifty_sweep_gi",
-    "name": "50/50 Sweep (Gi)",
-    "description": "From the 50/50 guard entanglement, use collar and sleeve grips to off-balance and come up on top for the sweep.",
-    "from_position": "fifty_fifty",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "fifty_fifty_sweep"
-    ],
-    "famous_for": "Caio Terra",
-    "video_keywords": "50/50 sweep gi BJJ Caio Terra",
-    "attack_chains": [
-      "cross_collar_choke_mount",
-      "straight_ankle_lock"
-    ]
-  },
-  {
-    "id": "bread_cutter_choke",
-    "name": "Bread Cutter Choke",
-    "description": "From side control, grip the far collar deep and use the forearm across the neck while applying shoulder pressure to create a grinding choke.",
-    "from_position": "side_control",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "side_control_shrimp_to_guard"
-    ],
-    "famous_for": "General",
-    "video_keywords": "bread cutter choke side control gi",
-    "attack_chains": [
-      "americana_side_control",
-      "kimura_side_control"
-    ]
-  },
-  {
-    "id": "bicep_slicer_spider",
-    "name": "Bicep Slicer from Spider Guard",
-    "description": "From spider guard, when opponent tries to posture, trap the arm and apply a bicep slicer by driving the shin bone into the crook of the elbow.",
-    "from_position": "spider_guard",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass"
-    ],
-    "famous_for": "General",
-    "video_keywords": "bicep slicer spider guard BJJ gi",
-    "attack_chains": [
-      "spider_guard_triangle"
-    ]
-  },
-  {
-    "id": "collar_choke_kob",
-    "name": "Collar Choke from Knee on Belly",
-    "description": "From knee on belly, use gi collar grips to apply a cross choke. The KOB pressure forces reactions that expose the neck.",
-    "from_position": "knee_on_belly",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "kob_push_knee_escape"
-    ],
-    "famous_for": "General",
-    "video_keywords": "collar choke knee on belly gi BJJ",
-    "attack_chains": [
-      "baseball_bat_choke",
-      "armbar_from_kob"
-    ]
-  },
-  {
-    "id": "gubber_guard_entry",
-    "name": "Gubber Guard Entry (Gi Rubber Guard)",
-    "description": "From closed guard, extract opponent's lapel and wrap it to create rubber guard-like control without requiring flexibility. One grip makes closed guard extremely dangerous.",
-    "from_position": "closed_guard",
-    "to_position": "closed_guard",
-    "type": "transition",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass"
-    ],
-    "famous_for": "Keenan Cornelius",
-    "video_keywords": "gubber guard Keenan Cornelius gi rubber guard",
-    "attack_chains": [
-      "armbar_from_guard",
-      "triangle_from_guard",
-      "omoplata"
-    ]
-  },
-  {
-    "id": "crab_ride_back_take",
-    "name": "Crab Ride to Back Take",
-    "description": "When opponent turtles during a back take attempt, use feet on hips and hands controlling the waist (crab ride) to follow them and re-establish hooks for back control.",
-    "from_position": "top_turtle",
-    "to_position": "back_control_hooks",
-    "type": "transition",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "turtle_granby_roll"
-    ],
-    "famous_for": "Mendes Brothers",
-    "video_keywords": "crab ride back take Mendes Brothers turtle",
-    "attack_chains": [
-      "rnc",
-      "bow_and_arrow_choke"
-    ]
-  },
-  {
-    "id": "squid_guard_sweep",
-    "name": "Squid Guard Sweep",
-    "description": "From squid guard (near-leg lapel entanglement), use the lapel control to off-balance the opponent and sweep to top position. Created when opponents defended worm guard by hiding the far leg.",
-    "from_position": "worm_guard",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass"
-    ],
-    "famous_for": "Keenan Cornelius",
-    "video_keywords": "squid guard sweep Keenan Cornelius near leg",
-    "attack_chains": [
-      "cross_collar_choke_mount",
-      "lapeloplata"
-    ]
-  },
-  {
-    "id": "worm_guard_triangle",
-    "name": "Triangle from Worm Guard",
-    "description": "From worm guard, when opponent postures, the lapel controls the arm creating an opening for the triangle by shooting the free leg over the shoulder.",
-    "from_position": "worm_guard",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass"
-    ],
-    "famous_for": "Keenan Cornelius",
-    "video_keywords": "worm guard triangle Keenan Cornelius",
-    "attack_chains": [
-      "lapeloplata",
-      "worm_guard_omoplata"
-    ]
-  },
-  {
-    "id": "worm_guard_armbar",
-    "name": "Armbar from Worm Guard",
-    "description": "From worm guard, the lapel anchor controls opponent's posture and exposes the arm for an armbar by pivoting the hips and throwing the leg over.",
-    "from_position": "worm_guard",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass"
-    ],
-    "famous_for": "Keenan Cornelius",
-    "video_keywords": "worm guard armbar Keenan Cornelius",
-    "attack_chains": [
-      "worm_guard_triangle",
-      "lapeloplata"
-    ]
-  },
-  {
-    "id": "reverse_worm_guard_sweep",
-    "name": "Reverse Worm Guard Sweep",
-    "description": "Hybrid combining RDLR with worm guard lapel control. Different angles from standard worm guard for sweeping and back-taking.",
-    "from_position": "reverse_de_la_riva",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "leg_drag_pass"
-    ],
-    "famous_for": "Keenan Cornelius",
-    "video_keywords": "reverse worm guard RDLR lapel sweep",
-    "attack_chains": [
-      "cross_collar_choke_mount"
-    ]
-  },
-  {
-    "id": "toe_hold_fifty_fifty_gi",
-    "name": "Toe Hold from 50/50 (Gi)",
-    "description": "From the 50/50 entanglement in gi, apply a kimura grip on the foot and twist the ankle. Legal at brown/black belt. Part of Caio Terra's 50/50 attack system.",
-    "from_position": "fifty_fifty",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "fifty_fifty_sweep_gi"
-    ],
-    "famous_for": "Caio Terra",
-    "video_keywords": "toe hold 50/50 gi Caio Terra",
-    "attack_chains": [
-      "fifty_fifty_sweep_gi",
-      "straight_ankle_lock"
-    ]
-  },
-  {
-    "id": "darce_choke_passing",
-    "name": "D'Arce Choke During Passing",
-    "description": "During guard passing sequences, when opponent attempts to underhook, thread the arm through for a d'arce choke. Buchecha's transitional finishing weapon.",
-    "from_position": "top_half_guard",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "half_guard_sweep_underhook"
-    ],
-    "famous_for": "Buchecha",
-    "video_keywords": "darce choke passing Buchecha gi",
-    "attack_chains": [
-      "knee_cut_pass_gi",
-      "buchecha_folding_pass"
-    ]
-  },
-  {
-    "id": "anaconda_choke_passing",
-    "name": "Anaconda Choke During Passing",
-    "description": "During guard passing, thread arm under opponent's neck and over their arm for the anaconda choke. Part of Buchecha's transitional submission game.",
-    "from_position": "top_half_guard",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "half_guard_sweep_underhook"
-    ],
-    "famous_for": "Buchecha",
-    "video_keywords": "anaconda choke passing Buchecha gi",
-    "attack_chains": [
-      "darce_choke_passing",
-      "knee_cut_pass_gi"
-    ]
-  },
-  {
-    "id": "arm_triangle_gi",
-    "name": "Arm Triangle from Side Control (Gi)",
-    "description": "From side control in gi, isolate opponent's arm across their face with crossface pressure. Lock the head-and-arm triangle and squeeze. Part of Buchecha's top pressure system.",
-    "from_position": "side_control",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "gi_only",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "side_control_shrimp_to_guard"
-    ],
-    "famous_for": "Buchecha",
-    "video_keywords": "arm triangle side control gi Buchecha",
-    "attack_chains": [
-      "mount_transition_from_side",
-      "kimura_side_control"
-    ]
-  },
-  {
-    "id": "lapel_half_guard_sweep",
-    "name": "Lapel Half Guard Sweep",
-    "description": "From bottom half guard, extract opponent's lapel and thread it to create lapel entanglement. The lapel prevents crossface and enables sweeps and back takes from half guard.",
-    "from_position": "half_guard",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "gi_only",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "knee_cut_pass_gi"
-    ],
-    "famous_for": "Keenan Cornelius",
-    "video_keywords": "lapel half guard sweep Keenan Cornelius",
-    "attack_chains": [
-      "cross_collar_choke_mount"
-    ]
-  }
+	{
+		"id": "cross_collar_choke_mount",
+		"name": "Cross Collar Choke from Mount",
+		"description": "Feed both hands deep into the collar with wrists against the neck, crossing arms. Diagonal weight shift prevents bridging. Minimal wrist rotation finishes the blood choke.",
+		"from_position": "mount",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["mount_elbow_knee_escape", "mount_trap_and_roll"],
+		"famous_for": "Roger Gracie",
+		"video_keywords": "Roger Gracie cross collar choke mount",
+		"attack_chains": ["ezekiel_choke_mount", "armbar_from_mount", "mounted_triangle"]
+	},
+	{
+		"id": "cross_collar_choke_guard",
+		"name": "Cross Collar Choke from Guard",
+		"description": "From closed guard, establish deep cross collar grips while breaking opponent's posture. Squeeze inward against the carotid arteries.",
+		"from_position": "closed_guard",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["posture_in_closed_guard", "stack_pass_gi"],
+		"famous_for": "Roger Gracie",
+		"video_keywords": "Roger Gracie cross choke closed guard",
+		"attack_chains": ["armbar_from_guard", "pendulum_sweep", "hip_bump_sweep"]
+	},
+	{
+		"id": "bow_and_arrow_choke",
+		"name": "Bow and Arrow Choke",
+		"description": "From back control, grip the collar deep on one side and grab the far pant leg. Extend the body like drawing a bow to create a powerful strangle.",
+		"from_position": "back_control_hooks",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["back_escape_to_guard"],
+		"famous_for": "Mendes Brothers",
+		"video_keywords": "bow and arrow choke back control gi",
+		"attack_chains": ["rnc", "collar_choke_from_back", "armbar_from_back"]
+	},
+	{
+		"id": "roger_gracie_choke",
+		"name": "Roger Gracie Choke (Modified Bow and Arrow)",
+		"description": "From back control, deep collar grip with one hand, free hand grabs the lapel to remove slack. Hooks stay in for positional dominance unlike traditional bow and arrow.",
+		"from_position": "back_control_hooks",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["rnc", "back_escape_to_guard"],
+		"famous_for": "Roger Gracie",
+		"video_keywords": "Roger Gracie choke back control collar",
+		"attack_chains": ["rnc", "bow_and_arrow_choke", "armbar_from_back"]
+	},
+	{
+		"id": "collar_choke_from_back",
+		"name": "Collar Choke from Back",
+		"description": "Standard collar choke applied from back control using gi collar grips. Multiple variations including cross choke and sliding collar configurations.",
+		"from_position": "back_control_hooks",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["back_escape_to_guard"],
+		"famous_for": "Mendes Brothers",
+		"video_keywords": "collar choke from back BJJ gi",
+		"attack_chains": ["rnc", "bow_and_arrow_choke", "armbar_from_back"]
+	},
+	{
+		"id": "paper_cutter_choke",
+		"name": "Paper Cutter Choke",
+		"description": "From side control, grip the far collar and drive the forearm across the throat like a paper cutter blade while controlling opponent's near arm.",
+		"from_position": "side_control",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["side_control_shrimp_to_guard"],
+		"famous_for": "General",
+		"video_keywords": "paper cutter choke side control gi",
+		"attack_chains": ["mount_transition_from_side", "americana_side_control", "kimura_side_control"]
+	},
+	{
+		"id": "baseball_bat_choke",
+		"name": "Baseball Bat Choke",
+		"description": "Grip the collar with both hands in a baseball bat configuration from knee on belly or side control. Spin to north-south to finish the choke.",
+		"from_position": "knee_on_belly",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["kob_push_knee_escape"],
+		"famous_for": "General",
+		"video_keywords": "baseball bat choke knee on belly",
+		"attack_chains": ["collar_choke_kob", "armbar_from_kob"]
+	},
+	{
+		"id": "clock_choke",
+		"name": "Clock Choke",
+		"description": "From top turtle, grip the far collar and walk around the opponent in a clockwise motion to tighten the choke using body weight and rotation.",
+		"from_position": "top_turtle",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["turtle_granby_roll"],
+		"famous_for": "General",
+		"video_keywords": "clock choke turtle position gi",
+		"attack_chains": ["back_take_from_turtle"]
+	},
+	{
+		"id": "loop_choke",
+		"name": "Loop Choke",
+		"description": "Transitional collar choke applied during scrambles by looping the hand inside the collar and using rotation to tighten the strangle.",
+		"from_position": "z_guard",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["posture_in_closed_guard"],
+		"famous_for": "Mendes Brothers",
+		"video_keywords": "loop choke half guard gi",
+		"attack_chains": ["kimura_half_guard"]
+	},
+	{
+		"id": "ezekiel_choke_mount",
+		"name": "Ezekiel Choke from Mount",
+		"description": "From mount, thread one hand inside the sleeve of the other arm and use the forearm to apply a choke across the throat. Works in gi using sleeve grip.",
+		"from_position": "mount",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["mount_trap_and_roll"],
+		"famous_for": "Roger Gracie",
+		"video_keywords": "Ezekiel choke mount gi sleeve grip",
+		"attack_chains": ["armbar_from_mount", "cross_collar_choke_mount", "mounted_triangle"]
+	},
+	{
+		"id": "spider_guard_triangle",
+		"name": "Triangle from Spider Guard",
+		"description": "From spider guard with feet on biceps, create an angle and shoot one leg over the opponent's shoulder while controlling the arm. Lock the triangle and finish.",
+		"from_position": "spider_guard",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["stack_pass_gi", "toreando_pass"],
+		"famous_for": "Leandro Lo",
+		"video_keywords": "spider guard triangle choke BJJ",
+		"attack_chains": ["spider_guard_sweep", "spider_guard_armbar", "spider_guard_omoplata"]
+	},
+	{
+		"id": "spider_guard_omoplata",
+		"name": "Omoplata from Spider Guard",
+		"description": "From spider guard, when opponent's arm is extended, thread the leg over the shoulder and rotate to apply an omoplata shoulder lock.",
+		"from_position": "spider_guard",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["posture_in_closed_guard", "stack_pass_gi", "hip_bump_sweep"],
+		"famous_for": "Leandro Lo",
+		"video_keywords": "omoplata spider guard BJJ",
+		"attack_chains": ["spider_guard_triangle", "spider_guard_sweep", "spider_guard_armbar"]
+	},
+	{
+		"id": "spider_guard_armbar",
+		"name": "Armbar from Spider Guard",
+		"description": "From spider guard with sleeve control, isolate one arm and pivot the hips to throw a leg over the face for the armbar finish.",
+		"from_position": "spider_guard",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["stack_pass_gi"],
+		"famous_for": "Leandro Lo",
+		"video_keywords": "armbar spider guard BJJ",
+		"attack_chains": ["spider_guard_triangle"]
+	},
+	{
+		"id": "lasso_guard_triangle",
+		"name": "Triangle from Lasso Guard",
+		"description": "From lasso guard position with leg wrapped around opponent's arm, create an angle and transition to a triangle choke by shooting the free leg over the shoulder.",
+		"from_position": "lasso_guard",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["stack_pass_gi", "toreando_pass"],
+		"famous_for": "Leandro Lo",
+		"video_keywords": "lasso guard triangle choke BJJ",
+		"attack_chains": ["lasso_guard_sweep", "lasso_guard_omoplata"]
+	},
+	{
+		"id": "lasso_guard_omoplata",
+		"name": "Omoplata from Lasso Guard",
+		"description": "From lasso guard, use the leg wrap to isolate the arm and rotate into an omoplata shoulder lock. The lasso makes arm isolation natural.",
+		"from_position": "lasso_guard",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["hip_bump_sweep"],
+		"famous_for": "General",
+		"video_keywords": "omoplata lasso guard BJJ",
+		"attack_chains": ["lasso_guard_triangle"]
+	},
+	{
+		"id": "caio_terra_ankle_lock",
+		"name": "Caio Terra Ankle Lock (DLR Ankle Lock)",
+		"description": "From DLR guard, use the hook to isolate the opponent's foot, wrap both arms around it, and apply an ankle lock by extending hips and rotating. Changed how competitors approach DLR.",
+		"from_position": "de_la_riva",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["leg_drag_pass", "straight_ankle_lock"],
+		"famous_for": "Caio Terra",
+		"video_keywords": "Caio Terra ankle lock DLR guard",
+		"attack_chains": ["dlr_sweep", "berimbolo", "dlr_arm_drag_back_take"]
+	},
+	{
+		"id": "lapeloplata",
+		"name": "Lapeloplata",
+		"description": "Omoplata-style attack from squid guard using the same lapel grip. Invert and attack the shoulder while maintaining lapel entanglement.",
+		"from_position": "worm_guard",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["toreando_pass", "leg_drag_pass"],
+		"famous_for": "Keenan Cornelius",
+		"video_keywords": "lapeloplata Keenan Cornelius squid guard",
+		"attack_chains": ["worm_guard_sweep", "worm_guard_back_take", "worm_guard_omoplata"]
+	},
+	{
+		"id": "worm_guard_omoplata",
+		"name": "Omoplata from Worm Guard",
+		"description": "From worm guard, use the lapel anchor to isolate the opponent's arm and rotate into an omoplata. The lapel makes the arm isolation inescapable.",
+		"from_position": "worm_guard",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["toreando_pass"],
+		"famous_for": "Keenan Cornelius",
+		"video_keywords": "worm guard omoplata Keenan Cornelius",
+		"attack_chains": ["worm_guard_sweep", "lapeloplata"]
+	},
+	{
+		"id": "crucifix_lapel_choke",
+		"name": "Crucifix Lapel Choke from Deep Half",
+		"description": "When opponent defends deep half by posting far side, transition to crucifix-style control and use the lapel for a choke from this position.",
+		"from_position": "deep_half",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["knee_cut_pass_gi"],
+		"famous_for": "Caio Terra",
+		"video_keywords": "crucifix lapel choke deep half guard",
+		"attack_chains": ["tornado_sweep", "homer_simpson_sweep", "waiter_sweep"]
+	},
+	{
+		"id": "berimbolo",
+		"name": "Berimbolo",
+		"description": "From DLR guard, deep hook behind opponent's leg with belt grip, invert rolling onto the shoulder. Hooks anchor to opponent's hips during rotation, ending behind them for the back take.",
+		"from_position": "de_la_riva",
+		"to_position": "back_control_hooks",
+		"type": "sweep",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["berimbolo_to_leg_drag", "leg_drag_pass"],
+		"famous_for": "Mendes Brothers",
+		"video_keywords": "berimbolo Mendes Brothers DLR back take",
+		"attack_chains": [
+			"berimbolo_to_leg_drag",
+			"rnc",
+			"bow_and_arrow_choke",
+			"collar_choke_from_back"
+		]
+	},
+	{
+		"id": "kiss_of_the_dragon",
+		"name": "Kiss of the Dragon",
+		"description": "From RDLR guard, invert between opponent's legs when they attempt a knee cut pass. Duck head through, clear body, and end behind them for back control.",
+		"from_position": "reverse_de_la_riva",
+		"to_position": "back_control_hooks",
+		"type": "sweep",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["knee_cut_pass_gi", "leg_drag_pass"],
+		"famous_for": "Mendes Brothers",
+		"video_keywords": "kiss of the dragon RDLR back take Mendes",
+		"attack_chains": ["rnc", "bow_and_arrow_choke", "collar_choke_from_back"]
+	},
+	{
+		"id": "collar_sleeve_sweep",
+		"name": "Collar-Sleeve Sweep",
+		"description": "From collar-sleeve guard, use push-pull dynamics with collar and sleeve grips to off-balance the opponent, then scissor or hook sweep to come on top.",
+		"from_position": "open_guard",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["toreando_pass", "leg_drag_pass"],
+		"famous_for": "Mendes Brothers",
+		"video_keywords": "collar sleeve guard sweep BJJ",
+		"attack_chains": ["cross_collar_choke_mount"]
+	},
+	{
+		"id": "balloon_sweep_dlr",
+		"name": "Balloon Sweep from DLR",
+		"description": "From DLR guard, when opponent drives forward use their momentum to elevate them overhead with the DLR hook and sweep them behind you.",
+		"from_position": "de_la_riva",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["toreando_pass", "leg_drag_pass"],
+		"famous_for": "Mendes Brothers",
+		"video_keywords": "balloon sweep DLR guard Mendes Brothers",
+		"attack_chains": ["berimbolo", "cross_collar_choke_mount"]
+	},
+	{
+		"id": "dlr_technical_standup_sweep",
+		"name": "DLR Technical Stand-Up Sweep",
+		"description": "From DLR guard, pull opponent's base forward, then use a technical stand-up to come up into a single leg takedown position.",
+		"from_position": "de_la_riva",
+		"to_position": "single_leg",
+		"type": "sweep",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["leg_drag_pass"],
+		"famous_for": "Mendes Brothers",
+		"video_keywords": "DLR technical standup sweep",
+		"attack_chains": ["single_leg_finish_to_side_control"]
+	},
+	{
+		"id": "spider_guard_sweep",
+		"name": "Spider Guard Sweep",
+		"description": "From spider guard with feet on biceps and sleeve grips, off-balance the opponent laterally and come up on top using push-pull dynamics.",
+		"from_position": "spider_guard",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["toreando_pass"],
+		"famous_for": "Leandro Lo",
+		"video_keywords": "spider guard sweep BJJ competition",
+		"attack_chains": ["cross_collar_choke_mount"]
+	},
+	{
+		"id": "lasso_guard_sweep",
+		"name": "Lasso Guard Balloon Sweep",
+		"description": "From lasso guard, use the leg wrap around opponent's arm to control their posture while elevating with the other hook to sweep them overhead.",
+		"from_position": "lasso_guard",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["toreando_pass"],
+		"famous_for": "General",
+		"video_keywords": "lasso guard sweep balloon BJJ",
+		"attack_chains": ["cross_collar_choke_mount", "lasso_guard_triangle", "lasso_guard_omoplata"]
+	},
+	{
+		"id": "lumberjack_sweep",
+		"name": "Lumberjack Sweep (Lo Sweep)",
+		"description": "From Lo Guard (spider-X hybrid), control the far ankle and extend the X-guard leg to chop the opponent down like felling a tree. Leandro Lo's patented signature sweep.",
+		"from_position": "x_guard",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["toreando_pass", "leg_drag_pass"],
+		"famous_for": "Leandro Lo",
+		"video_keywords": "lumberjack sweep Leandro Lo spider X guard",
+		"attack_chains": ["toreando_pass", "cross_collar_choke_mount", "x_guard_back_take"]
+	},
+	{
+		"id": "worm_guard_sweep",
+		"name": "Worm Guard Classic Sweep",
+		"description": "From worm guard, use the lapel tension to tilt opponent forward or backward. Extend legs while pulling the lapel to amplify the sweep.",
+		"from_position": "worm_guard",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["toreando_pass", "leg_drag_pass"],
+		"famous_for": "Keenan Cornelius",
+		"video_keywords": "worm guard sweep Keenan Cornelius",
+		"attack_chains": ["cross_collar_choke_mount", "lapeloplata", "worm_guard_back_take"]
+	},
+	{
+		"id": "worm_guard_back_take",
+		"name": "Worm Guard Back Take",
+		"description": "From worm guard, use lapel tension to create an angle and spin behind the opponent for back control while maintaining the lapel grip throughout.",
+		"from_position": "worm_guard",
+		"to_position": "back_control_hooks",
+		"type": "sweep",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["toreando_pass"],
+		"famous_for": "Keenan Cornelius",
+		"video_keywords": "worm guard back take Keenan Cornelius",
+		"attack_chains": ["rnc", "bow_and_arrow_choke", "collar_choke_from_back"]
+	},
+	{
+		"id": "wormnado",
+		"name": "Wormnado Sweep",
+		"description": "From worm guard, initiate a berimbolo-style inversion while the lapel grip stays connected throughout. The inversion creates a flip that takes the opponent over.",
+		"from_position": "worm_guard",
+		"to_position": "back_control_hooks",
+		"type": "sweep",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["toreando_pass", "leg_drag_pass"],
+		"famous_for": "Keenan Cornelius",
+		"video_keywords": "wormnado sweep Keenan Cornelius",
+		"attack_chains": ["rnc", "bow_and_arrow_choke", "collar_choke_from_back"]
+	},
+	{
+		"id": "rdlr_sweep",
+		"name": "RDLR Sweep",
+		"description": "From reverse DLR, use the inside hook to unbalance opponent and come up on top. Often combined with collar and ankle control in gi.",
+		"from_position": "reverse_de_la_riva",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["leg_drag_pass"],
+		"famous_for": "Mendes Brothers",
+		"video_keywords": "reverse DLR sweep BJJ gi",
+		"attack_chains": ["cross_collar_choke_mount"]
+	},
+	{
+		"id": "toreando_pass",
+		"name": "Toreando Pass (Bull Fighter)",
+		"description": "Grip both pant legs, pin them to one side, explosively step around to the opposite side for side control. Lo had the best toreando in BJJ history at 42% of his passes.",
+		"from_position": "headquarters",
+		"to_position": "side_control",
+		"type": "pass",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["lasso_guard_sweep", "spider_guard_sweep", "toreando_pass", "leg_drag_pass"],
+		"famous_for": "Leandro Lo",
+		"video_keywords": "toreando pass Leandro Lo competition",
+		"attack_chains": [
+			"knee_cut_pass_gi",
+			"mount_transition_from_side",
+			"americana_side_control",
+			"kimura_side_control"
+		]
+	},
+	{
+		"id": "knee_cut_pass_gi",
+		"name": "Knee Slice Pass (Gi)",
+		"description": "From half guard or headquarters, slide knee across opponent's thigh with underhook and lapel control. Lo's most successful pass at 57% of his guard passes.",
+		"from_position": "headquarters",
+		"to_position": "side_control",
+		"type": "pass",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["half_guard_sweep_underhook", "z_guard_sweep", "kimura_side_control"],
+		"famous_for": "Leandro Lo",
+		"video_keywords": "knee cut pass gi Leandro Lo competition",
+		"attack_chains": ["back_take_from_side", "americana_side_control", "mount_transition_from_side"]
+	},
+	{
+		"id": "leg_drag_pass",
+		"name": "Leg Drag Pass",
+		"description": "Control opponent's ankle, position head outside, pin their shin on your hamstring with belt grip. Signature pass for the Mendes Brothers from DLR exchanges.",
+		"from_position": "headquarters",
+		"to_position": "side_control",
+		"type": "pass",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["leg_drag_pass"],
+		"famous_for": "Mendes Brothers",
+		"video_keywords": "leg drag pass Mendes Brothers BJJ",
+		"attack_chains": ["mount_transition_from_side", "back_take_from_side"]
+	},
+	{
+		"id": "stack_pass_gi",
+		"name": "Stack Pass (Double Under)",
+		"description": "From inside guard, get double underhooks on both legs, stack opponent by driving their legs over their head, and pass to one side.",
+		"from_position": "top_closed_guard",
+		"to_position": "side_control",
+		"type": "pass",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["triangle_from_guard"],
+		"famous_for": "Mendes Brothers",
+		"video_keywords": "stack pass double under BJJ gi",
+		"attack_chains": ["americana_side_control"]
+	},
+	{
+		"id": "long_step_pass",
+		"name": "Long Step Pass",
+		"description": "Step over the legs with a large stride to clear guard. Part of the Mendes Brothers floating passing system combined with toreando and leg drag.",
+		"from_position": "headquarters",
+		"to_position": "side_control",
+		"type": "pass",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["leg_drag_pass"],
+		"famous_for": "Mendes Brothers",
+		"video_keywords": "long step pass BJJ gi Mendes",
+		"attack_chains": ["mount_transition_from_side"]
+	},
+	{
+		"id": "buchecha_folding_pass",
+		"name": "Buchecha Folding Pass",
+		"description": "Establish two-point control on hip and knee, pull knee between your legs, execute long step, then fold opponent's guard under your weight. Works against all guard types.",
+		"from_position": "headquarters",
+		"to_position": "side_control",
+		"type": "pass",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["half_guard_sweep_underhook", "z_guard_sweep"],
+		"famous_for": "Buchecha",
+		"video_keywords": "Buchecha folding pass pressure guard",
+		"attack_chains": ["mount_transition_from_side", "pressure_pass_to_mount", "over_under_pass_gi"]
+	},
+	{
+		"id": "over_under_pass_gi",
+		"name": "Over-Under Pass (Gi)",
+		"description": "One arm over the leg, one arm under. Drive underhook shoulder into hip, sprawl back for pressure, walk around the underhook side to side control.",
+		"from_position": "top_closed_guard",
+		"to_position": "side_control",
+		"type": "pass",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["half_guard_sweep_underhook"],
+		"famous_for": "Buchecha",
+		"video_keywords": "over under pass Buchecha gi pressure",
+		"attack_chains": ["buchecha_folding_pass", "mount_transition_from_side", "back_take_from_side"]
+	},
+	{
+		"id": "pressure_pass_to_mount",
+		"name": "Pressure Pass Direct to Mount",
+		"description": "During folding or over-under pass, instead of stopping at side control, immediately slide the knee across to establish mount in one continuous motion.",
+		"from_position": "top_half_guard",
+		"to_position": "mount",
+		"type": "pass",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["side_control_shrimp_to_guard", "mount_elbow_knee_escape"],
+		"famous_for": "Buchecha",
+		"video_keywords": "Buchecha pressure pass straight to mount",
+		"attack_chains": ["armbar_from_mount", "cross_collar_choke_mount"]
+	},
+	{
+		"id": "dlr_to_worm_guard",
+		"name": "DLR to Worm Guard Transition",
+		"description": "From DLR guard, extract opponent's near-side lapel and thread it under their leg and around your shin to establish worm guard.",
+		"from_position": "de_la_riva",
+		"to_position": "worm_guard",
+		"type": "transition",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["toreando_pass"],
+		"famous_for": "Keenan Cornelius",
+		"video_keywords": "DLR to worm guard Keenan Cornelius",
+		"attack_chains": ["worm_guard_sweep", "lapeloplata"]
+	},
+	{
+		"id": "collar_sleeve_to_dlr",
+		"name": "Collar-Sleeve to DLR Transition",
+		"description": "From collar-sleeve guard, when opponent steps forward to pass, insert the DLR hook behind their lead leg while maintaining collar-sleeve grips.",
+		"from_position": "open_guard",
+		"to_position": "de_la_riva",
+		"type": "transition",
+		"gi_nogi": "gi_only",
+		"difficulty": "beginner",
+		"style": "transitional",
+		"counters": ["leg_drag_pass"],
+		"famous_for": "Mendes Brothers",
+		"video_keywords": "collar sleeve to DLR guard transition",
+		"attack_chains": ["berimbolo", "balloon_sweep_dlr"]
+	},
+	{
+		"id": "spider_to_lo_guard",
+		"name": "Spider to Lo Guard (Spider-X) Transition",
+		"description": "From spider guard, insert an X-guard hook with the free leg while maintaining the spider bicep hook on the other side. Creates the hybrid Lo Guard sweeping platform.",
+		"from_position": "spider_guard",
+		"to_position": "x_guard",
+		"type": "transition",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["toreando_pass"],
+		"famous_for": "Leandro Lo",
+		"video_keywords": "spider guard Lo guard spider X transition",
+		"attack_chains": ["lumberjack_sweep"]
+	},
+	{
+		"id": "spider_to_lasso",
+		"name": "Spider to Lasso Guard Transition",
+		"description": "From spider guard, thread one leg around opponent's arm to establish the lasso position while maintaining sleeve grip.",
+		"from_position": "spider_guard",
+		"to_position": "lasso_guard",
+		"type": "transition",
+		"gi_nogi": "gi_only",
+		"difficulty": "beginner",
+		"style": "transitional",
+		"counters": ["toreando_pass"],
+		"famous_for": "General",
+		"video_keywords": "spider to lasso guard transition BJJ",
+		"attack_chains": ["lasso_guard_sweep", "lasso_guard_triangle"]
+	},
+	{
+		"id": "dlr_sweep",
+		"name": "DLR Sweep (Simple Pull-Forward)",
+		"description": "From DLR guard with deep hook and collar plus ankle control, pull opponent forward to off-balance them and come up on top. Simple and highly effective.",
+		"from_position": "de_la_riva",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["toreando_pass", "leg_drag_pass"],
+		"famous_for": "Leandro Lo",
+		"video_keywords": "DLR sweep BJJ competition Leandro Lo",
+		"attack_chains": ["berimbolo", "caio_terra_ankle_lock", "cross_collar_choke_mount"]
+	},
+	{
+		"id": "tornado_sweep",
+		"name": "Tornado Sweep",
+		"description": "From inverted or deep half position, spin underneath the opponent using rotational momentum to unbalance them. Come up on top as they fall.",
+		"from_position": "deep_half",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["knee_cut_pass_gi"],
+		"famous_for": "Caio Terra",
+		"video_keywords": "tornado sweep deep half Caio Terra",
+		"attack_chains": ["cross_collar_choke_mount", "homer_simpson_sweep"]
+	},
+	{
+		"id": "electric_chair_sweep",
+		"name": "Electric Chair Sweep",
+		"description": "From lockdown half guard, use the calf slicer motion on the trapped leg while underhooking the far leg to sweep the opponent. Can also finish as a submission.",
+		"from_position": "half_guard",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["knee_cut_pass_gi", "half_guard_to_deep_half"],
+		"famous_for": "Caio Terra",
+		"video_keywords": "electric chair sweep lockdown half guard",
+		"attack_chains": ["cross_collar_choke_mount", "half_guard_sweep_underhook"]
+	},
+	{
+		"id": "berimbolo_to_leg_drag",
+		"name": "Berimbolo to Leg Drag",
+		"description": "When berimbolo inversion fails to reach the back, use the momentum to drag the opponent's legs and pass to side control. Key chain from the Mendes system.",
+		"from_position": "de_la_riva",
+		"to_position": "side_control",
+		"type": "pass",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["side_control_shrimp_to_guard"],
+		"famous_for": "Mendes Brothers",
+		"video_keywords": "berimbolo to leg drag Mendes Brothers",
+		"attack_chains": ["mount_transition_from_side"]
+	},
+	{
+		"id": "dlr_arm_drag_back_take",
+		"name": "Arm Drag to Back Take from DLR",
+		"description": "From DLR guard, control the sleeve and pull the arm across the body while circling behind the opponent for a direct back take without inversion.",
+		"from_position": "de_la_riva",
+		"to_position": "back_control_hooks",
+		"type": "transition",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["toreando_pass"],
+		"famous_for": "Mendes Brothers",
+		"video_keywords": "arm drag back take DLR guard gi",
+		"attack_chains": ["rnc", "bow_and_arrow_choke"]
+	},
+	{
+		"id": "fifty_fifty_sweep_gi",
+		"name": "50/50 Sweep (Gi)",
+		"description": "From the 50/50 guard entanglement, use collar and sleeve grips to off-balance and come up on top for the sweep.",
+		"from_position": "fifty_fifty",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["fifty_fifty_sweep"],
+		"famous_for": "Caio Terra",
+		"video_keywords": "50/50 sweep gi BJJ Caio Terra",
+		"attack_chains": ["cross_collar_choke_mount", "straight_ankle_lock"]
+	},
+	{
+		"id": "bread_cutter_choke",
+		"name": "Bread Cutter Choke",
+		"description": "From side control, grip the far collar deep and use the forearm across the neck while applying shoulder pressure to create a grinding choke.",
+		"from_position": "side_control",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["side_control_shrimp_to_guard"],
+		"famous_for": "General",
+		"video_keywords": "bread cutter choke side control gi",
+		"attack_chains": ["americana_side_control", "kimura_side_control"]
+	},
+	{
+		"id": "bicep_slicer_spider",
+		"name": "Bicep Slicer from Spider Guard",
+		"description": "From spider guard, when opponent tries to posture, trap the arm and apply a bicep slicer by driving the shin bone into the crook of the elbow.",
+		"from_position": "spider_guard",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["toreando_pass"],
+		"famous_for": "General",
+		"video_keywords": "bicep slicer spider guard BJJ gi",
+		"attack_chains": ["spider_guard_triangle"]
+	},
+	{
+		"id": "collar_choke_kob",
+		"name": "Collar Choke from Knee on Belly",
+		"description": "From knee on belly, use gi collar grips to apply a cross choke. The KOB pressure forces reactions that expose the neck.",
+		"from_position": "knee_on_belly",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["kob_push_knee_escape"],
+		"famous_for": "General",
+		"video_keywords": "collar choke knee on belly gi BJJ",
+		"attack_chains": ["baseball_bat_choke", "armbar_from_kob"]
+	},
+	{
+		"id": "gubber_guard_entry",
+		"name": "Gubber Guard Entry (Gi Rubber Guard)",
+		"description": "From closed guard, extract opponent's lapel and wrap it to create rubber guard-like control without requiring flexibility. One grip makes closed guard extremely dangerous.",
+		"from_position": "closed_guard",
+		"to_position": "closed_guard",
+		"type": "transition",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["toreando_pass"],
+		"famous_for": "Keenan Cornelius",
+		"video_keywords": "gubber guard Keenan Cornelius gi rubber guard",
+		"attack_chains": ["armbar_from_guard", "triangle_from_guard", "omoplata"]
+	},
+	{
+		"id": "crab_ride_back_take",
+		"name": "Crab Ride to Back Take",
+		"description": "When opponent turtles during a back take attempt, use feet on hips and hands controlling the waist (crab ride) to follow them and re-establish hooks for back control.",
+		"from_position": "top_turtle",
+		"to_position": "back_control_hooks",
+		"type": "transition",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["turtle_granby_roll"],
+		"famous_for": "Mendes Brothers",
+		"video_keywords": "crab ride back take Mendes Brothers turtle",
+		"attack_chains": ["rnc", "bow_and_arrow_choke"]
+	},
+	{
+		"id": "squid_guard_sweep",
+		"name": "Squid Guard Sweep",
+		"description": "From squid guard (near-leg lapel entanglement), use the lapel control to off-balance the opponent and sweep to top position. Created when opponents defended worm guard by hiding the far leg.",
+		"from_position": "worm_guard",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["toreando_pass"],
+		"famous_for": "Keenan Cornelius",
+		"video_keywords": "squid guard sweep Keenan Cornelius near leg",
+		"attack_chains": ["cross_collar_choke_mount", "lapeloplata"]
+	},
+	{
+		"id": "worm_guard_triangle",
+		"name": "Triangle from Worm Guard",
+		"description": "From worm guard, when opponent postures, the lapel controls the arm creating an opening for the triangle by shooting the free leg over the shoulder.",
+		"from_position": "worm_guard",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["toreando_pass"],
+		"famous_for": "Keenan Cornelius",
+		"video_keywords": "worm guard triangle Keenan Cornelius",
+		"attack_chains": ["lapeloplata", "worm_guard_omoplata"]
+	},
+	{
+		"id": "worm_guard_armbar",
+		"name": "Armbar from Worm Guard",
+		"description": "From worm guard, the lapel anchor controls opponent's posture and exposes the arm for an armbar by pivoting the hips and throwing the leg over.",
+		"from_position": "worm_guard",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["toreando_pass"],
+		"famous_for": "Keenan Cornelius",
+		"video_keywords": "worm guard armbar Keenan Cornelius",
+		"attack_chains": ["worm_guard_triangle", "lapeloplata"]
+	},
+	{
+		"id": "reverse_worm_guard_sweep",
+		"name": "Reverse Worm Guard Sweep",
+		"description": "Hybrid combining RDLR with worm guard lapel control. Different angles from standard worm guard for sweeping and back-taking.",
+		"from_position": "reverse_de_la_riva",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["leg_drag_pass"],
+		"famous_for": "Keenan Cornelius",
+		"video_keywords": "reverse worm guard RDLR lapel sweep",
+		"attack_chains": ["cross_collar_choke_mount"]
+	},
+	{
+		"id": "toe_hold_fifty_fifty_gi",
+		"name": "Toe Hold from 50/50 (Gi)",
+		"description": "From the 50/50 entanglement in gi, apply a kimura grip on the foot and twist the ankle. Legal at brown/black belt. Part of Caio Terra's 50/50 attack system.",
+		"from_position": "fifty_fifty",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["fifty_fifty_sweep_gi"],
+		"famous_for": "Caio Terra",
+		"video_keywords": "toe hold 50/50 gi Caio Terra",
+		"attack_chains": ["fifty_fifty_sweep_gi", "straight_ankle_lock"]
+	},
+	{
+		"id": "darce_choke_passing",
+		"name": "D'Arce Choke During Passing",
+		"description": "During guard passing sequences, when opponent attempts to underhook, thread the arm through for a d'arce choke. Buchecha's transitional finishing weapon.",
+		"from_position": "top_half_guard",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["half_guard_sweep_underhook"],
+		"famous_for": "Buchecha",
+		"video_keywords": "darce choke passing Buchecha gi",
+		"attack_chains": ["knee_cut_pass_gi", "buchecha_folding_pass"]
+	},
+	{
+		"id": "anaconda_choke_passing",
+		"name": "Anaconda Choke During Passing",
+		"description": "During guard passing, thread arm under opponent's neck and over their arm for the anaconda choke. Part of Buchecha's transitional submission game.",
+		"from_position": "top_half_guard",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["half_guard_sweep_underhook"],
+		"famous_for": "Buchecha",
+		"video_keywords": "anaconda choke passing Buchecha gi",
+		"attack_chains": ["darce_choke_passing", "knee_cut_pass_gi"]
+	},
+	{
+		"id": "arm_triangle_gi",
+		"name": "Arm Triangle from Side Control (Gi)",
+		"description": "From side control in gi, isolate opponent's arm across their face with crossface pressure. Lock the head-and-arm triangle and squeeze. Part of Buchecha's top pressure system.",
+		"from_position": "side_control",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["side_control_shrimp_to_guard"],
+		"famous_for": "Buchecha",
+		"video_keywords": "arm triangle side control gi Buchecha",
+		"attack_chains": ["mount_transition_from_side", "kimura_side_control"]
+	},
+	{
+		"id": "lapel_half_guard_sweep",
+		"name": "Lapel Half Guard Sweep",
+		"description": "From bottom half guard, extract opponent's lapel and thread it to create lapel entanglement. The lapel prevents crossface and enables sweeps and back takes from half guard.",
+		"from_position": "half_guard",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["knee_cut_pass_gi"],
+		"famous_for": "Keenan Cornelius",
+		"video_keywords": "lapel half guard sweep Keenan Cornelius",
+		"attack_chains": ["cross_collar_choke_mount"]
+	}
 ]
