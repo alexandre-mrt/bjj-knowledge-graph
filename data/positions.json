@@ -318,5 +318,69 @@
 		"category": "transitional",
 		"gi_nogi": "universal",
 		"dominance": "neutral"
+	},
+	{
+		"id": "over_under_clinch",
+		"name": "Over-Under Clinch",
+		"description": "One arm has an underhook, the other has an overhook (whizzer). The neutral 50/50 pummeling position where both fighters actively try to advance to double underhooks. The process of fighting for inside position is called pummeling.",
+		"category": "standing",
+		"gi_nogi": "universal",
+		"dominance": "neutral"
+	},
+	{
+		"id": "double_underhooks",
+		"name": "Double Underhooks",
+		"description": "Both arms under the opponent's armpits with hands locked behind their back. One of the most dominant clinch positions giving excellent control for body lock takedowns, back takes, and trips.",
+		"category": "standing",
+		"gi_nogi": "universal",
+		"dominance": "dominant"
+	},
+	{
+		"id": "collar_tie",
+		"name": "Single Collar Tie",
+		"description": "One hand grips behind the opponent's neck with forearm blocking upper body, other hand controls wrist or bicep. The most versatile setup position in standing grappling enabling snap downs, ankle picks, shots, and duck unders.",
+		"category": "standing",
+		"gi_nogi": "universal",
+		"dominance": "neutral"
+	},
+	{
+		"id": "russian_tie",
+		"name": "Russian Tie (2-on-1)",
+		"description": "Control one arm with both hands: wrist grip plus shoulder/elbow control. Standing side-by-side, slightly behind opponent. Creates asymmetric control that enables ankle picks, go-behinds, snap downs, and single leg entries.",
+		"category": "standing",
+		"gi_nogi": "nogi_only",
+		"dominance": "dominant"
+	},
+	{
+		"id": "body_lock_standing",
+		"name": "Body Lock Standing",
+		"description": "Arms locked around opponent's torso from the front with hips lower than opponent's. The body lock offers direct hip control and eliminates most scramble opportunities. Gateway to trips, lifts, and drive-through takedowns.",
+		"category": "standing",
+		"gi_nogi": "universal",
+		"dominance": "dominant"
+	},
+	{
+		"id": "front_headlock_standing",
+		"name": "Front Headlock Standing",
+		"description": "Control opponent's head with chin strap grip while shoulder presses on the back of their neck. Creates the choke vs go-behind dilemma. Gateway to guillotines, darce, anaconda, and back takes.",
+		"category": "standing",
+		"gi_nogi": "universal",
+		"dominance": "dominant"
+	},
+	{
+		"id": "back_clinch",
+		"name": "Rear Body Lock Standing",
+		"description": "Control opponent from behind with arms locked around their waist. Achieved through arm drags, duck unders, or go-behinds. One of the most advantageous standing positions enabling mat returns, suplexes, and direct back takes.",
+		"category": "standing",
+		"gi_nogi": "universal",
+		"dominance": "dominant"
+	},
+	{
+		"id": "guard_pull_transition",
+		"name": "Guard Pull",
+		"description": "Transitional state between standing and guard where the practitioner actively sits to establish a guard position. The most common BJJ-specific way to initiate ground fighting, bypassing the takedown exchange entirely.",
+		"category": "transitional",
+		"gi_nogi": "universal",
+		"dominance": "neutral"
 	}
 ]
