@@ -7,6 +7,8 @@ import {
 	resetHighlights,
 	switchLayout,
 } from "./graph";
+import { initSyncManager } from "./supabase/sync-manager";
+import { initAuthUI } from "./ui/auth-ui";
 import { getActiveFilters, initFilters } from "./ui/filters";
 import { activateChainFromTechnique, initFlowMode } from "./ui/flow-mode";
 import { initLearningPanel } from "./ui/learning-panel";
@@ -117,6 +119,10 @@ async function init(): Promise<void> {
 	// Init legend and minimap
 	initLegend();
 	initMinimap();
+
+	// Init cloud sync and auth UI (no-op if Supabase not configured)
+	initSyncManager();
+	initAuthUI();
 
 	console.log("BJJ Knowledge Graph initialized");
 }
