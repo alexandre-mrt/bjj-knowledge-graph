@@ -11,9 +11,9 @@ NIGHT_SHIFT_ENRICHED_SPEC.md
 Execution
 
 ### Tasks
-- [ ] T1: Deep research — Gi techniques (Mendes Bros, Roger Gracie, Marcelo Garcia, Leandro Lo, Buchecha, Caio Terra, Keenan Cornelius) | agent: research | parallel: yes | has_ui: no | contract: no
-- [ ] T2: Deep research — No-Gi techniques (Danaher system, Gordon Ryan, Craig Jones, Lachlan Giles, Nicky Ryan) | agent: research | parallel: yes | has_ui: no | contract: no
-- [ ] T3: Deep research — Positions taxonomy & transitions map | agent: research | parallel: yes | has_ui: no | contract: no
+- [x] T1: Deep research — Gi techniques (7/7 files complete, 1650 lines total) | agent: research | parallel: yes | has_ui: no | contract: no
+- [x] T2: Deep research — No-Gi techniques (5/5 files complete, 1539 lines total) | agent: research | parallel: yes | has_ui: no | contract: no
+- [x] T3: Deep research — Positions taxonomy & transitions map (55 positions, 100+ transitions) | agent: research | parallel: yes | has_ui: no | contract: no
 - [ ] T4: Build JSON data files (positions.json, techniques-gi.json, techniques-nogi.json, techniques-common.json, transitions.json) | agent: code | parallel: no (depends: T1, T2, T3) | has_ui: no | contract: no
 - [x] T5: Project scaffolding — Vite + TypeScript + D3.js + Biome setup | agent: code | parallel: yes | has_ui: no | contract: no
 - [ ] T6: Graph engine — D3.js force-directed layout + hierarchical layout with toggle | agent: code | parallel: no (depends: T4, T5) | has_ui: yes | contract: yes
@@ -29,13 +29,15 @@ Execution
 - [ ] T16: GitHub repo creation + PR | agent: config | parallel: no (depends: T15) | has_ui: no | contract: no
 
 ### Last Checkpoint
-<none>
+45c44e7 — chore: scaffold project
 
 ### Last Validation
-Build: N/A | Tests: N/A | Lint: N/A
+Build: PASS | Tests: N/A | Lint: PASS
 
 ### Last QA
 Feature: N/A | Score: N/A | Verdict: N/A | Iterations: 0
 
 ### Completed This Session
 - T5: Project scaffolding (Vite + TS + D3.js + Biome) — build passes
+- T2: No-Gi research complete (Danaher, Gordon Ryan, Craig Jones, Lachlan Giles, Nicky Ryan)
+- T3: Positions taxonomy complete (55 positions, 100+ transitions)
