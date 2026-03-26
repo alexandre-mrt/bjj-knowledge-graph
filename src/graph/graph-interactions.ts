@@ -236,12 +236,25 @@ export function setupContextMenu(state: GraphState): void {
 			{
 				label: "Show techniques",
 				action: () => {
-					if (state.onNodeClick) state.onNodeClick(d.id);
+					setTimeout(() => {
+						if (state.onNodeClick) state.onNodeClick(d.id);
+					}, 50);
 				},
 			},
 			{
 				label: "Show connections",
 				action: () => highlightNeighborhood(state, d),
+			},
+			{
+				label: "Start flow from here",
+				action: () => {
+					const firstTech = state.data.techniques.find(
+						(t) => t.fromPosition === d.id && t.attackChains && t.attackChains.length > 0,
+					);
+					if (firstTech && state.onNodeClick) {
+						state.onNodeClick(firstTech.id);
+					}
+				},
 			},
 			{
 				label: "Focus neighborhood",
