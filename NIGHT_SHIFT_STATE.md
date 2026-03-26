@@ -14,7 +14,7 @@ Execution
 - [x] T1: Deep research — Gi techniques (7/7 files complete, 1650 lines total) | agent: research | parallel: yes | has_ui: no | contract: no
 - [x] T2: Deep research — No-Gi techniques (5/5 files complete, 1539 lines total) | agent: research | parallel: yes | has_ui: no | contract: no
 - [x] T3: Deep research — Positions taxonomy & transitions map (55 positions, 100+ transitions) | agent: research | parallel: yes | has_ui: no | contract: no
-- [ ] T4: Build JSON data files (positions.json, techniques-gi.json, techniques-nogi.json, techniques-common.json, transitions.json) | agent: code | parallel: no (depends: T1, T2, T3) | has_ui: no | contract: no
+- [x] T4: Build JSON data files (40 positions, 155 techniques, 121 transitions, 0 ref errors) | agent: code | parallel: no (depends: T1, T2, T3) | has_ui: no | contract: no
 - [x] T5: Project scaffolding — Vite + TypeScript + D3.js + Biome setup | agent: code | parallel: yes | has_ui: no | contract: no
 - [ ] T6: Graph engine — D3.js force-directed layout + hierarchical layout with toggle | agent: code | parallel: no (depends: T4, T5) | has_ui: yes | contract: yes
 - [ ] T7: Sidebar — technique detail panel with full info | agent: code | parallel: no (depends: T6) | has_ui: yes | contract: yes
@@ -41,3 +41,5 @@ Feature: N/A | Score: N/A | Verdict: N/A | Iterations: 0
 - T5: Project scaffolding (Vite + TS + D3.js + Biome) — build passes
 - T2: No-Gi research complete (Danaher, Gordon Ryan, Craig Jones, Lachlan Giles, Nicky Ryan)
 - T3: Positions taxonomy complete (55 positions, 100+ transitions)
+- T1: Gi research complete (7 legends, 1650 lines)
+- T4: JSON data built (40 positions, 155 techniques, 121 transitions)

@@ -1,0 +1,938 @@
+[
+  {
+    "id": "inside_heel_hook",
+    "name": "Inside Heel Hook",
+    "description": "Grip the heel with blade of wrist behind the Achilles, rotate the foot inward toward opponent's other leg while controlling the knee line. Hip extension amplifies breaking pressure on MCL/LCL.",
+    "from_position": "inside_sankaku",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "straight_ankle_lock",
+      "fifty_fifty_sweep"
+    ],
+    "famous_for": "Gordon Ryan",
+    "video_keywords": "inside heel hook Danaher inside sankaku 411",
+    "attack_chains": [
+      "kneebar",
+      "toe_hold"
+    ]
+  },
+  {
+    "id": "outside_heel_hook",
+    "name": "Outside Heel Hook",
+    "description": "Grip the heel and rotate outward from outside ashi or standard ashi control. Gordon Ryan finished Roosevelt Sousa in 11 seconds at ADCC 2022 with this technique.",
+    "from_position": "outside_ashi",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "straight_ankle_lock",
+      "fifty_fifty_sweep"
+    ],
+    "famous_for": "Gordon Ryan",
+    "video_keywords": "outside heel hook Gordon Ryan ADCC",
+    "attack_chains": [
+      "inside_heel_hook",
+      "kneebar"
+    ]
+  },
+  {
+    "id": "inside_heel_hook_fifty_fifty",
+    "name": "Inside Heel Hook from 50/50",
+    "description": "From 50/50 entanglement, secure the heel grip and rotate inward. Lachlan Giles' signature finish — used to submit three much larger opponents at ADCC 2019.",
+    "from_position": "fifty_fifty",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "straight_ankle_lock",
+      "fifty_fifty_sweep"
+    ],
+    "famous_for": "Lachlan Giles",
+    "video_keywords": "Lachlan Giles heel hook 50/50 ADCC 2019",
+    "attack_chains": [
+      "kneebar",
+      "toe_hold"
+    ]
+  },
+  {
+    "id": "inside_heel_hook_saddle",
+    "name": "Inside Heel Hook from Saddle",
+    "description": "From cross ashi / saddle position with second leg bound, attack the inside heel hook. The binding negates defensive options. Highest percentage leg lock position.",
+    "from_position": "saddle",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "straight_ankle_lock"
+    ],
+    "famous_for": "Craig Jones",
+    "video_keywords": "inside heel hook cross ashi saddle Danaher",
+    "attack_chains": [
+      "kneebar"
+    ]
+  },
+  {
+    "id": "kneebar",
+    "name": "Kneebar",
+    "description": "From cross ashi, inside sankaku, or various ashi positions, extend hips into the back of opponent's knee while controlling the ankle against the chest.",
+    "from_position": "inside_sankaku",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "straight_ankle_lock"
+    ],
+    "famous_for": "Danaher System",
+    "video_keywords": "kneebar Danaher leg lock system",
+    "attack_chains": [
+      "inside_heel_hook",
+      "toe_hold"
+    ]
+  },
+  {
+    "id": "toe_hold",
+    "name": "Toe Hold",
+    "description": "Kimura-grip on the foot, twisting the ankle. Available from most ashi positions as a secondary attack or counter when opponent defends the heel hook.",
+    "from_position": "standard_ashi",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "straight_ankle_lock"
+    ],
+    "famous_for": "Danaher System",
+    "video_keywords": "toe hold leg lock ashi garami",
+    "attack_chains": [
+      "inside_heel_hook",
+      "kneebar"
+    ]
+  },
+  {
+    "id": "calf_slicer",
+    "name": "Calf Slicer",
+    "description": "From truck or standard ashi, drive the shin bone into the back of opponent's calf while controlling their foot, creating a painful compression lock.",
+    "from_position": "truck",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "straight_ankle_lock"
+    ],
+    "famous_for": "10th Planet System",
+    "video_keywords": "calf slicer truck position BJJ",
+    "attack_chains": [
+      "twister",
+      "back_take_from_truck"
+    ]
+  },
+  {
+    "id": "twister",
+    "name": "Twister",
+    "description": "From truck position, control opponent's far leg and apply a spinal lock by rotating their head and shoulders in opposite direction from their hips.",
+    "from_position": "truck",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "turtle_granby_roll"
+    ],
+    "famous_for": "10th Planet System",
+    "video_keywords": "twister submission 10th Planet Eddie Bravo",
+    "attack_chains": [
+      "calf_slicer",
+      "back_take_from_truck"
+    ]
+  },
+  {
+    "id": "banana_split",
+    "name": "Banana Split",
+    "description": "From truck position, grab opponent's far leg and split their legs apart in opposite directions, creating a groin stretch submission.",
+    "from_position": "truck",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "turtle_granby_roll"
+    ],
+    "famous_for": "10th Planet System",
+    "video_keywords": "banana split truck position submission",
+    "attack_chains": [
+      "twister",
+      "calf_slicer"
+    ]
+  },
+  {
+    "id": "high_elbow_guillotine",
+    "name": "High Elbow Guillotine (Marcelotine)",
+    "description": "Wrap arm around neck, position forearm under chin, raise choking elbow high. Danaher innovation: centerline shift to opposing shoulder creates space for the elbow.",
+    "from_position": "top_turtle",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "posture_in_closed_guard",
+      "rnc"
+    ],
+    "famous_for": "Marcelo Garcia",
+    "video_keywords": "high elbow guillotine Marcelotine Danaher",
+    "attack_chains": [
+      "darce_choke",
+      "anaconda_choke"
+    ]
+  },
+  {
+    "id": "arm_in_guillotine",
+    "name": "Arm-In Guillotine",
+    "description": "Guillotine variation trapping opponent's head and one arm together. Less aggressive than high elbow but excellent for control. Works when opponent drives forward.",
+    "from_position": "top_turtle",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "posture_in_closed_guard"
+    ],
+    "famous_for": "Danaher System",
+    "video_keywords": "arm in guillotine Danaher front headlock",
+    "attack_chains": [
+      "darce_choke",
+      "high_elbow_guillotine"
+    ]
+  },
+  {
+    "id": "darce_choke",
+    "name": "D'Arce / Brabo Choke",
+    "description": "Thread arm through opponent's armpit and around the neck from front headlock. Available when opponent's elbow extends forward during defense. Tighter than anaconda due to arm position.",
+    "from_position": "top_turtle",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "posture_in_closed_guard",
+      "back_escape_to_guard"
+    ],
+    "famous_for": "Nicky Ryan",
+    "video_keywords": "darce choke Danaher front headlock system",
+    "attack_chains": [
+      "anaconda_choke",
+      "high_elbow_guillotine"
+    ]
+  },
+  {
+    "id": "anaconda_choke",
+    "name": "Anaconda Choke",
+    "description": "Arm threads under opponent's neck and over their arm from front headlock. Olympic roll motion tightens the choke. Available when opponent's elbow is to the side.",
+    "from_position": "top_turtle",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "posture_in_closed_guard",
+      "back_escape_to_guard"
+    ],
+    "famous_for": "Danaher System",
+    "video_keywords": "anaconda choke front headlock Danaher",
+    "attack_chains": [
+      "darce_choke",
+      "high_elbow_guillotine"
+    ]
+  },
+  {
+    "id": "peruvian_necktie",
+    "name": "Peruvian Necktie",
+    "description": "Head and arm control with legs from front headlock position. Apply cranking motion with body weight using leg over opponent's back for the strangle.",
+    "from_position": "top_turtle",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "posture_in_closed_guard"
+    ],
+    "famous_for": "General",
+    "video_keywords": "peruvian necktie front headlock submission",
+    "attack_chains": [
+      "darce_choke"
+    ]
+  },
+  {
+    "id": "north_south_choke",
+    "name": "North-South Choke",
+    "description": "From north-south position, wrap arms around opponent's neck with forearm across throat. Settle body weight forward and walk hips to the choking side for the finish.",
+    "from_position": "north_south",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "side_control_shrimp_to_guard"
+    ],
+    "famous_for": "Marcelo Garcia",
+    "video_keywords": "north south choke Marcelo Garcia",
+    "attack_chains": [
+      "kimura_north_south"
+    ]
+  },
+  {
+    "id": "arm_triangle_mount",
+    "name": "Arm Triangle from Mount",
+    "description": "From mount, cross-face forces opponent's arm across their face. Lock the triangle grip (head and arm) and squeeze. Gordon Ryan's highest-percentage mount finish.",
+    "from_position": "mount",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "mount_elbow_knee_escape"
+    ],
+    "famous_for": "Gordon Ryan",
+    "video_keywords": "arm triangle mount Gordon Ryan",
+    "attack_chains": [
+      "armbar_from_mount",
+      "mounted_triangle"
+    ]
+  },
+  {
+    "id": "arm_triangle_side_control",
+    "name": "Arm Triangle from Side Control",
+    "description": "From side control, isolate opponent's arm across their face with crossface pressure. Lock the head-and-arm triangle and transition to mount or squeeze from side.",
+    "from_position": "side_control",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "side_control_shrimp_to_guard"
+    ],
+    "famous_for": "Gordon Ryan",
+    "video_keywords": "arm triangle side control nogi BJJ",
+    "attack_chains": [
+      "kimura_side_control",
+      "mount_transition_from_side"
+    ]
+  },
+  {
+    "id": "mounted_triangle",
+    "name": "Mounted Triangle",
+    "description": "From mount, step over opponent's head with one leg and lock a triangle from the mounted position. Finish by squeezing knees and extending.",
+    "from_position": "mount",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "mount_trap_and_roll"
+    ],
+    "famous_for": "Gordon Ryan",
+    "video_keywords": "mounted triangle Gordon Ryan nogi",
+    "attack_chains": [
+      "armbar_from_mount",
+      "arm_triangle_mount"
+    ]
+  },
+  {
+    "id": "mandible_strangle",
+    "name": "Mandible Strangle",
+    "description": "From back control, target the jaw/chin when opponent tucks chin to defend RNC. Part of the Straight Jacket 2.0 triple threat system.",
+    "from_position": "back_control_hooks",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "back_escape_to_guard"
+    ],
+    "famous_for": "Gordon Ryan",
+    "video_keywords": "mandible strangle back control Gordon Ryan",
+    "attack_chains": [
+      "rnc",
+      "rear_triangle"
+    ]
+  },
+  {
+    "id": "rear_triangle",
+    "name": "Rear Triangle (Ushiro Sankaku)",
+    "description": "From back control, thread legs around opponent's neck and arm when they defend chokes with both hands. Powerful strangle from behind.",
+    "from_position": "back_control_hooks",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "back_escape_to_guard"
+    ],
+    "famous_for": "Danaher System",
+    "video_keywords": "rear triangle ushiro sankaku Danaher back attack",
+    "attack_chains": [
+      "rnc",
+      "armbar_from_back"
+    ]
+  },
+  {
+    "id": "short_choke",
+    "name": "Short Choke",
+    "description": "One-arm RNC variation from back control when the full RNC grip is not available. Uses the forearm directly against the neck with body weight.",
+    "from_position": "back_control_hooks",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "back_escape_to_guard"
+    ],
+    "famous_for": "Danaher System",
+    "video_keywords": "short choke back control nogi Danaher",
+    "attack_chains": [
+      "rnc",
+      "armbar_from_back"
+    ]
+  },
+  {
+    "id": "body_lock_pass",
+    "name": "Body Lock Pass",
+    "description": "Lock both arms around opponent's waist/hips to immobilize their guard. Three completions: stuff legs down, shelf legs on hip, or split legs apart. Gordon Ryan's primary weapon.",
+    "from_position": "headquarters",
+    "to_position": "side_control",
+    "type": "pass",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "side_control_shrimp_to_guard",
+      "inside_heel_hook"
+    ],
+    "famous_for": "Gordon Ryan",
+    "video_keywords": "body lock pass Gordon Ryan nogi",
+    "attack_chains": [
+      "mount_transition_from_side",
+      "kimura_side_control"
+    ]
+  },
+  {
+    "id": "body_lock_pass_to_mount",
+    "name": "Body Lock Pass Direct to Mount",
+    "description": "From body lock position, stuff or shelf opponent's legs and transition directly to mount without stopping at side control. Continuous pressure passing.",
+    "from_position": "headquarters",
+    "to_position": "mount",
+    "type": "pass",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "side_control_shrimp_to_guard"
+    ],
+    "famous_for": "Gordon Ryan",
+    "video_keywords": "body lock pass mount Gordon Ryan",
+    "attack_chains": [
+      "arm_triangle_mount",
+      "armbar_from_mount"
+    ]
+  },
+  {
+    "id": "knee_cut_pass_nogi",
+    "name": "Knee Slice Pass (No-Gi)",
+    "description": "From half guard, control opponent's head with crossface while sliding knee across their thigh. Danaher prefers half guard passing because it allows head control.",
+    "from_position": "top_half_guard",
+    "to_position": "side_control",
+    "type": "pass",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "half_guard_sweep_underhook",
+      "kimura_side_control"
+    ],
+    "famous_for": "Danaher System",
+    "video_keywords": "knee cut pass nogi half guard Danaher",
+    "attack_chains": [
+      "kimura_side_control",
+      "arm_triangle_side_control"
+    ]
+  },
+  {
+    "id": "leg_weave_pass",
+    "name": "Leg Weave Pass",
+    "description": "Thread legs through opponent's guard structure, creating angles to circumvent guard retention. Danaher's inside foot passing methodology.",
+    "from_position": "headquarters",
+    "to_position": "side_control",
+    "type": "pass",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "side_control_shrimp_to_guard"
+    ],
+    "famous_for": "Danaher System",
+    "video_keywords": "leg weave pass nogi Danaher guard passing",
+    "attack_chains": [
+      "mount_transition_from_side"
+    ]
+  },
+  {
+    "id": "flying_triangle",
+    "name": "Flying Triangle",
+    "description": "From standing, control the wrist with palm pressure, jump and thread legs around head and arm mid-air. Craig Jones' signature move that submitted Murilo Santana at ADCC 2017.",
+    "from_position": "standing_neutral",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "posture_in_closed_guard",
+      "triangle_from_guard"
+    ],
+    "famous_for": "Craig Jones",
+    "video_keywords": "flying triangle Craig Jones ADCC",
+    "attack_chains": [
+      "armbar_from_guard",
+      "omoplata"
+    ]
+  },
+  {
+    "id": "reverse_triangle",
+    "name": "Reverse Triangle",
+    "description": "Triangle choke applied from an inverted angle, legs lock around opponent's head and arm from behind or from an unusual angle. Craig Jones defeated Adam Wardzinski with this.",
+    "from_position": "closed_guard",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "posture_in_closed_guard"
+    ],
+    "famous_for": "Craig Jones",
+    "video_keywords": "reverse triangle Craig Jones nogi",
+    "attack_chains": [
+      "armbar_from_guard"
+    ]
+  },
+  {
+    "id": "snap_down_to_front_headlock",
+    "name": "Snap Down to Front Headlock",
+    "description": "From standing collar tie, sharp downward pull to break opponent's posture. Immediately secure head and arm for front headlock control. Primary entry to Nicky Ryan's game.",
+    "from_position": "clinch",
+    "to_position": "top_turtle",
+    "type": "takedown",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "posture_in_closed_guard",
+      "back_escape_to_guard"
+    ],
+    "famous_for": "Nicky Ryan",
+    "video_keywords": "snap down front headlock Nicky Ryan",
+    "attack_chains": [
+      "high_elbow_guillotine",
+      "darce_choke",
+      "anaconda_choke"
+    ]
+  },
+  {
+    "id": "imanari_roll",
+    "name": "Imanari Roll Entry",
+    "description": "Diving roll from standing directly into leg entanglement. Named after Masakazu Imanari. Explosive entry that catches opponents off guard.",
+    "from_position": "standing_neutral",
+    "to_position": "inside_sankaku",
+    "type": "takedown",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "guillotine_standing"
+    ],
+    "famous_for": "Danaher System",
+    "video_keywords": "Imanari roll leg lock entry nogi",
+    "attack_chains": [
+      "inside_heel_hook"
+    ]
+  },
+  {
+    "id": "guard_pull_to_slx",
+    "name": "Guard Pull to Single Leg X",
+    "description": "From standing, pull directly to SLX guard using overtie and wrist control. Gordon Ryan's specific entry: neutralize opponent, force square stance, pull to SLX.",
+    "from_position": "standing_neutral",
+    "to_position": "single_leg_x",
+    "type": "transition",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "guillotine_standing"
+    ],
+    "famous_for": "Gordon Ryan",
+    "video_keywords": "guard pull single leg X Gordon Ryan",
+    "attack_chains": [
+      "inside_heel_hook",
+      "slx_sweep"
+    ]
+  },
+  {
+    "id": "k_guard_to_fifty_fifty",
+    "name": "K-Guard to 50/50 Entry",
+    "description": "From K-guard, thread legs to enter the 50/50 position for inside heel hook attacks. Lachlan Giles' primary pathway used at ADCC 2019.",
+    "from_position": "k_guard",
+    "to_position": "fifty_fifty",
+    "type": "transition",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "toreando_pass"
+    ],
+    "famous_for": "Lachlan Giles",
+    "video_keywords": "K guard 50/50 entry Lachlan Giles",
+    "attack_chains": [
+      "inside_heel_hook_fifty_fifty"
+    ]
+  },
+  {
+    "id": "k_guard_to_backside_fifty_fifty",
+    "name": "K-Guard to Backside 50/50",
+    "description": "From K-guard, thread into outside sankaku / backside 50/50 for superior leg lock control. Provides more control than standard 50/50.",
+    "from_position": "k_guard",
+    "to_position": "outside_ashi",
+    "type": "transition",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "toreando_pass"
+    ],
+    "famous_for": "Lachlan Giles",
+    "video_keywords": "K guard backside 50/50 outside sankaku Lachlan Giles",
+    "attack_chains": [
+      "inside_heel_hook"
+    ]
+  },
+  {
+    "id": "k_guard_back_take",
+    "name": "K-Guard Back Take",
+    "description": "From K-guard position, use the leg configuration to create an angle and take the opponent's back instead of entering leg entanglements.",
+    "from_position": "k_guard",
+    "to_position": "back_control_hooks",
+    "type": "transition",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "toreando_pass"
+    ],
+    "famous_for": "Lachlan Giles",
+    "video_keywords": "K guard back take Lachlan Giles",
+    "attack_chains": [
+      "rnc"
+    ]
+  },
+  {
+    "id": "z_guard_to_slx",
+    "name": "Z-Guard to Single Leg X Entry",
+    "description": "From Z-guard, underhook transitions to SLX when opponent resists the sweep. SLX provides entry to ashi garami positions for leg locks.",
+    "from_position": "z_guard",
+    "to_position": "single_leg_x",
+    "type": "transition",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "half_guard_to_deep_half"
+    ],
+    "famous_for": "Craig Jones",
+    "video_keywords": "Z guard to single leg X Craig Jones",
+    "attack_chains": [
+      "inside_heel_hook"
+    ]
+  },
+  {
+    "id": "z_guard_to_dogfight",
+    "name": "Z-Guard to Dogfight",
+    "description": "From Z-guard, secure the underhook and come up to the knees into a wrestling position (dogfight). From here: single leg, back take, or front headlock.",
+    "from_position": "z_guard",
+    "to_position": "scramble",
+    "type": "sweep",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "half_guard_to_deep_half"
+    ],
+    "famous_for": "Craig Jones",
+    "video_keywords": "Z guard dogfight sweep Craig Jones",
+    "attack_chains": [
+      "snap_down_to_front_headlock",
+      "back_take_from_turtle"
+    ]
+  },
+  {
+    "id": "z_guard_to_cross_ashi",
+    "name": "Z-Guard to Cross Ashi Entry",
+    "description": "From Z-guard, use the knee shield to create space, invert or shoot legs through to cross ashi position, bind the second leg and attack inside heel hook.",
+    "from_position": "z_guard",
+    "to_position": "saddle",
+    "type": "transition",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "half_guard_to_deep_half"
+    ],
+    "famous_for": "Craig Jones",
+    "video_keywords": "Z guard cross ashi heel hook Craig Jones",
+    "attack_chains": [
+      "inside_heel_hook_saddle"
+    ]
+  },
+  {
+    "id": "sumi_gaeshi",
+    "name": "Sumi Gaeshi (Sacrifice Throw)",
+    "description": "From butterfly guard, sacrifice throw using the butterfly hook to elevate opponent overhead while falling backward. High percentage sweep in no-gi.",
+    "from_position": "butterfly_guard",
+    "to_position": "mount",
+    "type": "sweep",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "guillotine_standing"
+    ],
+    "famous_for": "Nicky Ryan",
+    "video_keywords": "sumi gaeshi butterfly guard nogi",
+    "attack_chains": [
+      "arm_triangle_mount"
+    ]
+  },
+  {
+    "id": "wrestle_up",
+    "name": "Wrestle Up Series",
+    "description": "From bottom, create frames for space, post on one hand, hip escape to angle, come to wrestling stance. Then either complete a takedown or snap down to front headlock.",
+    "from_position": "half_guard",
+    "to_position": "standing_neutral",
+    "type": "escape",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "defensive",
+    "counters": [
+      "body_lock_pass"
+    ],
+    "famous_for": "Nicky Ryan",
+    "video_keywords": "wrestle up series Nicky Ryan B-Team",
+    "attack_chains": [
+      "snap_down_to_front_headlock"
+    ]
+  },
+  {
+    "id": "body_triangle_squeeze",
+    "name": "Body Triangle Squeeze",
+    "description": "From back control with body triangle locked, apply rib pressure by squeezing the triangle. Can be a submission in itself or setup for other attacks.",
+    "from_position": "back_control_body_triangle",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "back_escape_to_guard"
+    ],
+    "famous_for": "Gordon Ryan",
+    "video_keywords": "body triangle squeeze submission nogi",
+    "attack_chains": [
+      "rnc"
+    ]
+  },
+  {
+    "id": "straight_jacket_system",
+    "name": "Straight Jacket Back Attack Sequence",
+    "description": "7-step system: fall to underhook side, establish control, attack neck to provoke hand response, feed top arm to bottom hand, hunt bottom arm, trap with foot. Creates total control.",
+    "from_position": "back_control_hooks",
+    "to_position": "back_control_hooks",
+    "type": "transition",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "back_escape_to_guard"
+    ],
+    "famous_for": "Danaher System",
+    "video_keywords": "straight jacket system Danaher back attack",
+    "attack_chains": [
+      "rnc",
+      "armbar_from_back",
+      "rear_triangle"
+    ]
+  },
+  {
+    "id": "half_guard_to_k_guard",
+    "name": "Half Guard to K-Guard Entry",
+    "description": "When opponent stands in half guard, transition bottom leg to DLR hook and thread legs into K-guard configuration for leg lock entries.",
+    "from_position": "half_guard",
+    "to_position": "k_guard",
+    "type": "transition",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "toreando_pass"
+    ],
+    "famous_for": "Lachlan Giles",
+    "video_keywords": "half guard to K guard Lachlan Giles",
+    "attack_chains": [
+      "k_guard_to_fifty_fifty",
+      "inside_heel_hook_fifty_fifty"
+    ]
+  },
+  {
+    "id": "ezekiel_choke_nogi",
+    "name": "Ezekiel Choke (No-Gi)",
+    "description": "From mount, use the fist/wrist as a wedge inside the neck. No-gi variation using forearm and fist pressure instead of the gi sleeve grip.",
+    "from_position": "mount",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "mount_trap_and_roll"
+    ],
+    "famous_for": "Gordon Ryan",
+    "video_keywords": "Ezekiel choke nogi mount Gordon Ryan",
+    "attack_chains": [
+      "arm_triangle_mount",
+      "armbar_from_mount"
+    ]
+  },
+  {
+    "id": "kimura_trap_system",
+    "name": "Kimura Trap System",
+    "description": "Establish kimura grip from half guard or Z-guard as a control position. If opponent defends high, attack legs. If they defend low, attack neck with triangle or guillotine.",
+    "from_position": "z_guard",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "triangle_from_guard"
+    ],
+    "famous_for": "Craig Jones",
+    "video_keywords": "kimura trap system Craig Jones half guard",
+    "attack_chains": [
+      "inside_heel_hook",
+      "triangle_from_guard"
+    ]
+  },
+  {
+    "id": "darce_choke_half_guard",
+    "name": "D'Arce Choke from Half Guard Top",
+    "description": "From top half guard, when opponent attempts to underhook, thread the arm through for the D'arce choke. Common during passing sequences.",
+    "from_position": "top_half_guard",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "kimura_side_control"
+    ],
+    "famous_for": "Buchecha",
+    "video_keywords": "darce choke half guard top nogi",
+    "attack_chains": [
+      "knee_cut_pass_nogi"
+    ]
+  },
+  {
+    "id": "slx_to_ashi_hierarchy",
+    "name": "SLX to Ashi Garami Hierarchy",
+    "description": "From single leg X, transition through the ashi garami hierarchy: standard ashi, outside ashi, cross ashi/saddle, and inside sankaku for progressive leg lock control.",
+    "from_position": "single_leg_x",
+    "to_position": "inside_sankaku",
+    "type": "transition",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "straight_ankle_lock"
+    ],
+    "famous_for": "Danaher System",
+    "video_keywords": "SLX ashi garami hierarchy Danaher leg locks",
+    "attack_chains": [
+      "inside_heel_hook"
+    ]
+  },
+  {
+    "id": "gogoplata",
+    "name": "Gogoplata",
+    "description": "From rubber guard or closed guard, place the shin bone across opponent's throat and pull their head down onto it using both hands. Rare but devastating.",
+    "from_position": "rubber_guard",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "posture_in_closed_guard"
+    ],
+    "famous_for": "10th Planet System",
+    "video_keywords": "gogoplata rubber guard 10th Planet",
+    "attack_chains": [
+      "omoplata",
+      "triangle_from_guard"
+    ]
+  },
+  {
+    "id": "invisible_collar_choke",
+    "name": "Invisible Collar Choke",
+    "description": "From rubber guard, apply a choke using the wrist and forearm against the opponent's neck from the rubber guard mission control position.",
+    "from_position": "rubber_guard",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "posture_in_closed_guard"
+    ],
+    "famous_for": "10th Planet System",
+    "video_keywords": "invisible collar choke rubber guard 10th Planet",
+    "attack_chains": [
+      "gogoplata",
+      "triangle_from_guard"
+    ]
+  }
+]
