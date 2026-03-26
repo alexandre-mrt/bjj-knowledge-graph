@@ -134,10 +134,19 @@ function buildSidebarHTML(position: Position, techniques: Technique[]): string {
 		</div>
 		<hr class="sidebar-divider" />
 		<h3 class="sidebar-section-title">Techniques (${techniques.length})</h3>
+		<div class="sidebar-type-filters" data-sidebar-filters>
+			<button class="sidebar-filter-btn active" data-filter-type="all">All</button>
 	`;
 
-	// Group by type
+	// Group by type and build filter buttons
 	const grouped = groupByType(techniques);
+	for (const type of TYPE_ORDER) {
+		const group = grouped.get(type);
+		if (!group || group.length === 0) continue;
+		const color = TYPE_COLORS[type] ?? THEME.textMuted;
+		html += `<button class="sidebar-filter-btn" data-filter-type="${type}" style="--filter-color:${color}">${pluralize(type)}</button>`;
+	}
+	html += "</div>";
 
 	for (const type of TYPE_ORDER) {
 		const group = grouped.get(type);
@@ -145,7 +154,7 @@ function buildSidebarHTML(position: Position, techniques: Technique[]): string {
 
 		const color = TYPE_COLORS[type] ?? THEME.textMuted;
 		html += `
-			<div class="technique-group">
+			<div class="technique-group" data-group-type="${type}">
 				<h4 class="technique-group-title" style="color:${color}">
 					${pluralize(type)} (${group.length})
 				</h4>
@@ -237,6 +246,27 @@ function attachTechniqueHandlers(container: HTMLElement, techniques: Technique[]
 		card.addEventListener("click", (e) => {
 			e.stopPropagation();
 			toggleTechniqueDetails(card, tech);
+		});
+	}
+
+	// Sidebar type filter buttons
+	const filterBtns = container.querySelectorAll<HTMLElement>("[data-filter-type]");
+	for (const btn of filterBtns) {
+		btn.addEventListener("click", (e) => {
+			e.stopPropagation();
+			const filterType = btn.dataset.filterType;
+			if (!filterType) return;
+
+			// Update active state
+			for (const b of filterBtns) b.classList.remove("active");
+			btn.classList.add("active");
+
+			// Show/hide technique groups
+			const groups = container.querySelectorAll<HTMLElement>("[data-group-type]");
+			for (const group of groups) {
+				group.style.display =
+					filterType === "all" || group.dataset.groupType === filterType ? "" : "none";
+			}
 		});
 	}
 }

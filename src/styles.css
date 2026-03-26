@@ -350,6 +350,37 @@ body {
 	color: var(--text);
 }
 
+/* === Sidebar Type Filters === */
+.sidebar-type-filters {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	margin-bottom: 12px;
+}
+
+.sidebar-filter-btn {
+	background: transparent;
+	border: 1px solid var(--primary);
+	color: var(--text-muted);
+	padding: 3px 8px;
+	border-radius: 12px;
+	font-size: 0.7rem;
+	cursor: pointer;
+	transition: background-color 0.1s, border-color 0.1s;
+}
+
+.sidebar-filter-btn:hover {
+	border-color: var(--filter-color, var(--text-muted));
+	color: var(--text);
+}
+
+.sidebar-filter-btn.active {
+	background: var(--filter-color, var(--primary));
+	border-color: var(--filter-color, var(--primary));
+	color: var(--bg);
+	font-weight: 600;
+}
+
 /* === Technique Groups === */
 .technique-group {
 	margin-bottom: 14px;
