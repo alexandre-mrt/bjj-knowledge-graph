@@ -43,10 +43,14 @@ export function setupNodeHover(state: GraphState): void {
 				n.id === d.id || neighbors.has(n.id) ? 1 : 0.03,
 			);
 
-			// Highlight only edges starting FROM this node, dim others
-			linkElements.attr("stroke-opacity", (l: GraphLink) =>
-				(l.source as GraphNode).id === d.id ? 1 : 0.03,
-			);
+			// Highlight only edges starting FROM this node, dim others + hide their arrows
+			linkElements
+				.attr("stroke-opacity", (l: GraphLink) => ((l.source as GraphNode).id === d.id ? 1 : 0.03))
+				.attr("marker-end", (l: GraphLink) => {
+					const isHighlighted = (l.source as GraphNode).id === d.id;
+					if (!isHighlighted) return "";
+					return l.bidirectional ? "" : `url(#arrow-${l.primaryType ?? "transition"})`;
+				});
 
 			// Show tooltip
 			state.tooltip
@@ -76,7 +80,11 @@ export function setupNodeHover(state: GraphState): void {
 			if (state.highlightedNodeId === null && state.selectedNodes.size === 0) {
 				nodeElements.select("circle").attr("fill-opacity", 0.85);
 				nodeLabels.attr("opacity", 1);
-				linkElements.attr("stroke-opacity", LINK_OPACITY);
+				linkElements
+					.attr("stroke-opacity", LINK_OPACITY)
+					.attr("marker-end", (l: GraphLink) =>
+						l.bidirectional ? "" : `url(#arrow-${l.primaryType ?? "transition"})`,
+					);
 			}
 
 			state.tooltip.style("opacity", 0);

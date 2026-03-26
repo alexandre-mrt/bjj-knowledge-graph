@@ -93,8 +93,13 @@ export function highlightNodeInState(state: GraphState, nodeId: string): void {
 		.transition()
 		.duration(TRANSITION_DURATION)
 		.attr("stroke-opacity", (d: GraphLink) =>
-			d.sourceId === nodeId || d.targetId === nodeId ? 1 : DIM_OPACITY,
-		);
+			d.sourceId === nodeId || d.targetId === nodeId ? 1 : 0.03,
+		)
+		.attr("marker-end", (d: GraphLink) => {
+			const isConnected = d.sourceId === nodeId || d.targetId === nodeId;
+			if (!isConnected || d.bidirectional) return "";
+			return `url(#arrow-${d.primaryType ?? "transition"})`;
+		});
 
 	zoomToNode(state, targetNode, 1.5);
 }
@@ -128,9 +133,13 @@ export function highlightChainInState(
 	linkElements
 		.transition()
 		.duration(TRANSITION_DURATION)
-		.attr("stroke-opacity", (d: GraphLink) => (linkSet.has(d.id) ? 1 : DIM_OPACITY))
+		.attr("stroke-opacity", (d: GraphLink) => (linkSet.has(d.id) ? 1 : 0.03))
 		.attr("stroke-dasharray", (d: GraphLink) => (linkSet.has(d.id) ? "8 4" : ""))
-		.attr("stroke-width", (d: GraphLink) => (linkSet.has(d.id) ? 3 : edgeStrokeWidth(d)));
+		.attr("stroke-width", (d: GraphLink) => (linkSet.has(d.id) ? 3 : edgeStrokeWidth(d)))
+		.attr("marker-end", (d: GraphLink) => {
+			if (!linkSet.has(d.id) || d.bidirectional) return "";
+			return `url(#arrow-${d.primaryType ?? "transition"})`;
+		});
 }
 
 // === Reset all highlights ===
@@ -156,5 +165,8 @@ export function resetHighlightsInState(state: GraphState): void {
 		.duration(TRANSITION_DURATION)
 		.attr("stroke-opacity", LINK_OPACITY)
 		.attr("stroke-dasharray", "")
-		.attr("stroke-width", (d: GraphLink) => edgeStrokeWidth(d));
+		.attr("stroke-width", (d: GraphLink) => edgeStrokeWidth(d))
+		.attr("marker-end", (d: GraphLink) =>
+			d.bidirectional ? "" : `url(#arrow-${d.primaryType ?? "transition"})`,
+		);
 }
