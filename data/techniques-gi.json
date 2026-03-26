@@ -1380,5 +1380,53 @@
 		"video_keywords": "tsuri goshi lifting hip throw BJJ gi",
 		"attack_chains": ["harai_goshi", "osoto_gari", "ouchi_gari"],
 		"video_url": null
+	},
+	{
+		"id": "collar_sleeve_guard_pull",
+		"name": "Collar Sleeve Guard Pull",
+		"description": "Grip the collar with one hand and the sleeve with the other, place foot on the hip of the sleeve-side arm, sit down while extending the leg to off-balance opponent. Establishes open guard with dominant grips already in place.",
+		"from_position": "standing_neutral",
+		"to_position": "open_guard",
+		"type": "takedown",
+		"gi_nogi": "gi_only",
+		"difficulty": "beginner",
+		"style": "offensive",
+		"counters": ["toreando_pass", "body_lock_pass"],
+		"famous_for": "Miyao Brothers",
+		"video_keywords": "collar sleeve guard pull Miyao gi BJJ",
+		"attack_chains": ["triangle_from_guard", "omoplata", "armbar_from_guard"],
+		"video_url": null
+	},
+	{
+		"id": "dlr_guard_pull",
+		"name": "De La Riva Guard Pull",
+		"description": "From standing with collar and pants grips, sit down while immediately hooking the outside of opponent's lead leg with the DLR hook. Foot on far hip controls distance. Skips open guard and lands directly in De La Riva.",
+		"from_position": "standing_neutral",
+		"to_position": "de_la_riva",
+		"type": "takedown",
+		"gi_nogi": "gi_only",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["knee_cut_pass", "toreando_pass"],
+		"famous_for": "Paulo Miyao",
+		"video_keywords": "De La Riva guard pull gi BJJ Paulo Miyao",
+		"attack_chains": ["berimbolo", "dlr_sweep_basic", "kiss_of_the_dragon"],
+		"video_url": null
+	},
+	{
+		"id": "guard_pull_to_collar_choke",
+		"name": "Guard Pull to Cross Collar Choke",
+		"description": "Establish a deep cross collar grip while standing, then pull guard with the grip already set. Immediately attack the cross collar choke as opponent lands in closed guard before they can establish posture. Roger Gracie's trademark ambush.",
+		"from_position": "guard_pull_transition",
+		"to_position": "closed_guard",
+		"type": "takedown",
+		"gi_nogi": "gi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["posture_in_closed_guard", "stack_pass_gi"],
+		"famous_for": "Roger Gracie",
+		"video_keywords": "guard pull cross collar choke Roger Gracie gi",
+		"attack_chains": ["cross_collar_choke_guard", "armbar_from_guard", "hip_bump_sweep"],
+		"video_url": null
 	}
 ]

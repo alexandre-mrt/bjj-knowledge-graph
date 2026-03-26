@@ -1410,5 +1410,73 @@
 		"video_keywords": "pummeling double underhooks clinch wrestling BJJ",
 		"attack_chains": ["body_lock_takedown", "body_lock_inside_trip"],
 		"video_url": null
+	},
+	{
+		"id": "jump_guard_pull",
+		"name": "Jump Guard Pull",
+		"description": "From standing with grips established, jump and wrap legs around opponent's waist to land directly in closed guard. High commitment entry that bypasses all standing exchanges. Banned in some competitions at lower belt levels due to injury risk.",
+		"from_position": "standing_neutral",
+		"to_position": "closed_guard",
+		"type": "takedown",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["guard_pull_counter_pass"],
+		"famous_for": "Miyao Brothers",
+		"video_keywords": "jump guard pull BJJ closed guard entry",
+		"attack_chains": ["armbar_from_guard", "triangle_from_guard", "hip_bump_sweep"],
+		"video_url": null
+	},
+	{
+		"id": "butterfly_guard_pull",
+		"name": "Butterfly Guard Pull",
+		"description": "Establish grips (collar and sleeve in gi, or wrist and collar tie in no-gi), sit to the mat while inserting both butterfly hooks under opponent's thighs. Marcelo Garcia's signature entry into his world-class butterfly guard game.",
+		"from_position": "standing_neutral",
+		"to_position": "butterfly_guard",
+		"type": "takedown",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "offensive",
+		"counters": ["body_lock_pass", "toreando_pass"],
+		"famous_for": "Marcelo Garcia",
+		"video_keywords": "butterfly guard pull Marcelo Garcia sit down BJJ",
+		"attack_chains": ["butterfly_hook_sweep", "arm_drag_to_back", "sumi_gaeshi"],
+		"video_url": null
+	},
+	{
+		"id": "guard_pull_to_sweep",
+		"name": "Guard Pull to Immediate Sweep",
+		"description": "Pull guard and immediately execute a sweep in a single continuous motion before opponent can establish base or passing grips. Converts the guard pull momentum directly into a reversal. Miyao Brothers use this to score sweep points within seconds.",
+		"from_position": "guard_pull_transition",
+		"to_position": "mount",
+		"type": "takedown",
+		"gi_nogi": "universal",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["base_recovery", "guard_pull_counter_pass"],
+		"famous_for": "Miyao Brothers",
+		"video_keywords": "guard pull immediate sweep BJJ competition Miyao",
+		"attack_chains": ["armbar_from_mount", "cross_collar_choke_mount", "arm_triangle_mount"],
+		"video_url": null
+	},
+	{
+		"id": "guard_pull_counter_pass",
+		"name": "Guard Pull Counter: Immediate Pass",
+		"description": "As opponent pulls guard, immediately sprawl hips back and circle to pass before they can establish hooks or grips. Andre Galvao's signature response — punishes sloppy guard pulls by converting them into immediate side control.",
+		"from_position": "guard_pull_transition",
+		"to_position": "side_control",
+		"type": "pass",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "defensive",
+		"counters": ["guard_pull_standard", "butterfly_hook_sweep"],
+		"famous_for": "Andre Galvao",
+		"video_keywords": "guard pull counter pass Andre Galvao BJJ defense",
+		"attack_chains": [
+			"knee_on_belly_transition",
+			"mount_from_side_control",
+			"north_south_transition"
+		],
+		"video_url": null
 	}
 ]
