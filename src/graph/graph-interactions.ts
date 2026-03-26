@@ -57,7 +57,9 @@ export function setupNodeHover(state: GraphState): void {
 			// Show tooltip
 			state.tooltip
 				.style("opacity", 1)
-				.html(`<strong>${escapeHtml(d.name)}</strong><br/>${d.techniqueCount} techniques`);
+				.html(
+					`<strong>${escapeHtml(d.name)}</strong><br/>${d.techniqueCount} technique${d.techniqueCount === 1 ? "" : "s"}`,
+				);
 		})
 		.on("mousemove.hover", (event) => {
 			state.tooltip.style("left", `${event.pageX + 12}px`).style("top", `${event.pageY - 28}px`);
