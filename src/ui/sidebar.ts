@@ -32,7 +32,7 @@ export function initSidebar(
 		closeBtn.addEventListener("click", closeSidebar);
 	}
 
-	// Click outside to close
+	// Click outside to close (including SVG background)
 	document.addEventListener("click", (event) => {
 		const sidebar = document.getElementById("sidebar");
 		const target = event.target as HTMLElement;
@@ -41,7 +41,8 @@ export function initSidebar(
 			!sidebar.classList.contains("hidden") &&
 			!sidebar.contains(target) &&
 			!target.closest(".node-group") &&
-			!target.closest("#toolbar")
+			!target.closest("#toolbar") &&
+			!target.closest("#flow-panel")
 		) {
 			closeSidebar();
 		}
@@ -100,7 +101,7 @@ function buildSidebarHTML(position: Position, techniques: Technique[]): string {
 		html += `
 			<div class="technique-group">
 				<h4 class="technique-group-title" style="color:${color}">
-					${capitalize(type)}s (${group.length})
+					${pluralize(type)} (${group.length})
 				</h4>
 		`;
 
@@ -230,6 +231,11 @@ function groupByType(techniques: Technique[]): Map<TechniqueType, Technique[]> {
 
 function capitalize(s: string): string {
 	return s.charAt(0).toUpperCase() + s.slice(1);
+}
+
+function pluralize(type: string): string {
+	const irregulars: Record<string, string> = { pass: "Passes", escape: "Escapes" };
+	return irregulars[type] ?? `${capitalize(type)}s`;
 }
 
 function getCategoryBg(category: string): string {
