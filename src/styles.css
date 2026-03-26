@@ -752,6 +752,56 @@ body {
 	transition: opacity 0.15s;
 }
 
+/* === Context Menu === */
+.context-menu {
+	position: fixed;
+	background: var(--surface);
+	border: 1px solid var(--primary);
+	border-radius: 6px;
+	padding: 4px 0;
+	z-index: 50;
+	min-width: 180px;
+	box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+.context-menu-item {
+	padding: 8px 16px;
+	font-size: 13px;
+	color: var(--text);
+	cursor: pointer;
+	transition: background 0.15s;
+}
+
+.context-menu-item:hover {
+	background: var(--primary);
+}
+
+/* === Node Pulse Animation === */
+@keyframes node-pulse {
+	0%,
+	100% {
+		transform: scale(1);
+	}
+	50% {
+		transform: scale(1.1);
+	}
+}
+
+.node-group:hover circle {
+	animation: node-pulse 1s ease-in-out infinite;
+	transform-origin: center;
+}
+
+/* === Selection Ring === */
+.selection-ring {
+	pointer-events: none;
+}
+
+/* === Cluster Hulls === */
+.cluster-hull {
+	pointer-events: none;
+}
+
 /* === Scrollbar === */
 #sidebar::-webkit-scrollbar {
 	width: 6px;

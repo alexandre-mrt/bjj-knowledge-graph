@@ -11,10 +11,10 @@ NIGHT_SHIFT_ENRICHED_SPEC.md
 Execution
 
 ### Tasks
-- [ ] T1: Research D3 force simulation best practices + beautiful graph examples | agent: research | parallel: yes | has_ui: no | contract: no
-- [ ] T2: Research YouTube videos for Gi techniques (~60 techniques) | agent: research | parallel: yes | has_ui: no | contract: no
-- [ ] T3: Research YouTube videos for No-Gi techniques (~50 techniques) | agent: research | parallel: yes | has_ui: no | contract: no
-- [ ] T4: Research YouTube videos for Common techniques (~70 techniques) | agent: research | parallel: yes | has_ui: no | contract: no
+- [x] T1: Research D3 force simulation best practices (charge, cluster, curves, particles, interactions) | agent: research | parallel: yes | has_ui: no | contract: no
+- [x] T2: Research YouTube videos for Gi techniques (63/63 covered, 20 weak matches) | agent: research | parallel: yes | has_ui: no | contract: no
+- [x] T3: Research YouTube videos for No-Gi techniques (56/56 covered, 15 weak matches) | agent: research | parallel: yes | has_ui: no | contract: no
+- [x] T4: Research YouTube videos for Common techniques (62/62 covered) | agent: research | parallel: yes | has_ui: no | contract: no
 - [ ] T5: Refactor graph.ts — split into modules, improve physics (cluster forces, collision, alpha decay, velocity) | agent: code | parallel: no (depends: T1) | has_ui: yes | contract: yes
 - [ ] T6: Add interaction improvements (hover glow, edge hover, click zoom, double-click neighborhood, drag, selection, multi-select) | agent: code | parallel: no (depends: T5) | has_ui: yes | contract: yes
 - [ ] T7: Add visual improvements (curved edges, edge thickness, subtle particles, node pulse, cluster backgrounds, labels) | agent: code | parallel: no (depends: T5) | has_ui: yes | contract: yes
