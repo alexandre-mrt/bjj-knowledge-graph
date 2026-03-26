@@ -3,21 +3,44 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https://img.youtube.com; frame-src https://www.youtube.com;" />
     <title>BJJ Knowledge Graph</title>
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
     <div id="toolbar">
-      <input id="search" type="text" placeholder="Search techniques..." />
+      <div id="search-wrapper">
+        <input id="search-input" type="text" placeholder="Search techniques or positions..." />
+        <button id="search-clear" type="button" title="Clear search">&times;</button>
+        <div id="search-dropdown" class="hidden"></div>
+      </div>
+
       <div id="filters"></div>
-      <button id="layout-toggle" type="button">Toggle Layout</button>
+
+      <div class="toolbar-actions">
+        <button id="layout-toggle" type="button" title="Toggle layout">Force Layout</button>
+        <button id="flow-toggle" type="button" title="Toggle flow mode">Flow Mode</button>
+      </div>
     </div>
 
     <div id="graph-container"></div>
 
     <div id="sidebar" class="hidden">
-      <button id="sidebar-close" type="button">&times;</button>
+      <button id="sidebar-close" type="button" title="Close sidebar">&times;</button>
       <div id="sidebar-content"></div>
+    </div>
+
+    <div id="legend"></div>
+
+    <div id="minimap"></div>
+
+    <div id="flow-panel" class="hidden">
+      <div id="flow-info"></div>
+      <div class="flow-controls">
+        <button id="flow-prev" type="button">Previous</button>
+        <button id="flow-next" type="button">Next</button>
+        <button id="flow-exit" type="button">Exit Flow</button>
+      </div>
     </div>
 
     <script type="module" src="./main.ts"></script>
