@@ -9,6 +9,7 @@ import {
 } from "./graph";
 import { getActiveFilters, initFilters } from "./ui/filters";
 import { activateChainFromTechnique, initFlowMode } from "./ui/flow-mode";
+import { initLearningPanel } from "./ui/learning-panel";
 import { initLegend } from "./ui/legend";
 import { initMinimap } from "./ui/minimap";
 import { initSearch } from "./ui/search";
@@ -106,6 +107,12 @@ async function init(): Promise<void> {
 			layoutBtn.textContent = next === "force" ? "Force Layout" : "Hierarchy Layout";
 		});
 	}
+
+	// Init learning panel
+	initLearningPanel(data, (positionId) => {
+		highlightNode(positionId);
+		openSidebar(positionId);
+	});
 
 	// Init legend and minimap
 	initLegend();
