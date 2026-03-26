@@ -1136,5 +1136,53 @@
 		"video_keywords": "flying triangle entry BJJ no-gi submission",
 		"attack_chains": ["armbar_from_guard", "omoplata"],
 		"video_url": null
+	},
+	{
+		"id": "seated_guard_pull",
+		"name": "Seated Guard Pull (Butt Scoot)",
+		"description": "From standing, sit directly to the mat and scoot toward opponent to establish butterfly hooks. Eliminates takedown risk entirely. Gordon Ryan's preferred method to initiate ground fighting in no-gi competition.",
+		"from_position": "standing_neutral",
+		"to_position": "butterfly_guard",
+		"type": "takedown",
+		"gi_nogi": "nogi_only",
+		"difficulty": "beginner",
+		"style": "offensive",
+		"counters": ["body_lock_pass", "toreando_pass"],
+		"famous_for": "Gordon Ryan",
+		"video_keywords": "seated guard pull butt scoot nogi Gordon Ryan",
+		"attack_chains": ["butterfly_hook_sweep", "arm_drag_to_back", "slx_sweep"],
+		"video_url": null
+	},
+	{
+		"id": "guard_pull_to_leg_entangle",
+		"name": "Guard Pull to Leg Entanglement",
+		"description": "Pull guard and immediately thread legs into single leg X or ashi garami before opponent can establish passing grips. Craig Jones' signature entry — converts the guard pull into an immediate leg lock threat.",
+		"from_position": "guard_pull_transition",
+		"to_position": "single_leg_x",
+		"type": "takedown",
+		"gi_nogi": "nogi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["body_lock_pass", "guard_pull_counter_pass"],
+		"famous_for": "Craig Jones",
+		"video_keywords": "guard pull leg entanglement ashi garami Craig Jones nogi",
+		"attack_chains": ["inside_heel_hook", "slx_sweep", "slx_to_ashi_hierarchy"],
+		"video_url": null
+	},
+	{
+		"id": "guard_pull_to_k_guard",
+		"name": "Guard Pull to K-Guard",
+		"description": "Pull guard and immediately establish K-guard by placing foot on opponent's hip with knee threading inside their thigh. Lachlan Giles' system for entering leg entanglements directly from the guard pull.",
+		"from_position": "guard_pull_transition",
+		"to_position": "k_guard",
+		"type": "takedown",
+		"gi_nogi": "nogi_only",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["body_lock_pass", "guard_pull_counter_pass"],
+		"famous_for": "Lachlan Giles",
+		"video_keywords": "guard pull K guard Lachlan Giles nogi entry",
+		"attack_chains": ["k_guard_to_fifty_fifty", "inside_heel_hook", "slx_sweep"],
+		"video_url": null
 	}
 ]

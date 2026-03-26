@@ -30,7 +30,7 @@
 		"id": "t_standing_to_closed_guard",
 		"from_position": "standing_neutral",
 		"to_position": "closed_guard",
-		"technique_ids": [],
+		"technique_ids": ["jump_guard_pull"],
 		"primary_type": "transition",
 		"gi_nogi": "universal",
 		"bidirectional": false
@@ -39,7 +39,7 @@
 		"id": "t_standing_to_butterfly",
 		"from_position": "standing_neutral",
 		"to_position": "butterfly_guard",
-		"technique_ids": [],
+		"technique_ids": ["butterfly_guard_pull", "seated_guard_pull"],
 		"primary_type": "transition",
 		"gi_nogi": "universal",
 		"bidirectional": false
@@ -1520,5 +1520,68 @@
 		"primary_type": "transition",
 		"gi_nogi": "universal",
 		"bidirectional": true
+	},
+	{
+		"id": "t_standing_to_open_guard_collar_sleeve",
+		"from_position": "standing_neutral",
+		"to_position": "open_guard",
+		"technique_ids": ["collar_sleeve_guard_pull"],
+		"primary_type": "takedown",
+		"gi_nogi": "gi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_standing_to_dlr",
+		"from_position": "standing_neutral",
+		"to_position": "de_la_riva",
+		"technique_ids": ["dlr_guard_pull"],
+		"primary_type": "takedown",
+		"gi_nogi": "gi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_guard_pull_to_single_leg_x",
+		"from_position": "guard_pull_transition",
+		"to_position": "single_leg_x",
+		"technique_ids": ["guard_pull_to_leg_entangle"],
+		"primary_type": "takedown",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_guard_pull_to_k_guard",
+		"from_position": "guard_pull_transition",
+		"to_position": "k_guard",
+		"technique_ids": ["guard_pull_to_k_guard"],
+		"primary_type": "takedown",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_guard_pull_to_mount",
+		"from_position": "guard_pull_transition",
+		"to_position": "mount",
+		"technique_ids": ["guard_pull_to_sweep"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_guard_pull_to_side_control",
+		"from_position": "guard_pull_transition",
+		"to_position": "side_control",
+		"technique_ids": ["guard_pull_counter_pass"],
+		"primary_type": "pass",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_guard_pull_to_closed_guard",
+		"from_position": "guard_pull_transition",
+		"to_position": "closed_guard",
+		"technique_ids": ["guard_pull_to_collar_choke", "jump_guard_pull"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
 	}
 ]
