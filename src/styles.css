@@ -988,3 +988,136 @@ body {
 		font-size: 11px;
 	}
 }
+
+/* === Card View === */
+.card-view {
+	padding: 60px 24px 24px;
+	overflow-y: auto;
+	height: 100vh;
+}
+
+.card-position-group {
+	margin-bottom: 24px;
+}
+
+.card-position-header {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 12px;
+}
+
+.card-position-name {
+	font-size: 1.2rem;
+	font-weight: 700;
+	color: var(--text);
+}
+
+.card-tech-count {
+	font-size: 0.75rem;
+	color: var(--text-muted);
+	margin-left: 4px;
+}
+
+.card-grid {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 12px;
+}
+
+.technique-card-item {
+	background: rgba(26, 26, 46, 0.6);
+	border: 1px solid var(--primary);
+	border-radius: 6px;
+	padding: 12px;
+	cursor: pointer;
+	transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.technique-card-item:hover {
+	border-color: var(--accent);
+	box-shadow: 0 0 12px rgba(233, 69, 96, 0.25);
+}
+
+.card-tech-name {
+	font-size: 0.95rem;
+	font-weight: 600;
+	color: var(--text);
+	margin-bottom: 6px;
+}
+
+.card-tech-badges {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	margin-bottom: 6px;
+}
+
+.card-type-badge {
+	font-size: 0.7rem;
+	padding: 1px 6px;
+	border-radius: 3px;
+	font-weight: 600;
+	text-transform: capitalize;
+}
+
+.card-diff-badge {
+	font-size: 0.7rem;
+	padding: 1px 5px;
+	border: 1px solid;
+	border-radius: 3px;
+	text-transform: capitalize;
+}
+
+.card-tech-tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+}
+
+.card-gi-tag {
+	font-size: 0.65rem;
+	padding: 1px 5px;
+	border-radius: 3px;
+	background: rgba(15, 52, 96, 0.5);
+	color: var(--text-muted);
+}
+
+.card-famous-tag {
+	font-size: 0.65rem;
+	padding: 1px 5px;
+	border-radius: 3px;
+	background: rgba(233, 69, 96, 0.15);
+	color: var(--accent);
+	font-style: italic;
+}
+
+.card-empty-state {
+	text-align: center;
+	color: var(--text-muted);
+	font-size: 1rem;
+	padding: 48px 0;
+}
+
+/* Card View Responsive */
+@media (max-width: 1400px) {
+	.card-grid {
+		grid-template-columns: repeat(3, 1fr);
+	}
+}
+
+@media (max-width: 1024px) {
+	.card-grid {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+
+@media (max-width: 640px) {
+	.card-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.card-view {
+		padding: 60px 12px 12px;
+	}
+}
