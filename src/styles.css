@@ -860,21 +860,7 @@ body {
 	background: var(--primary);
 }
 
-/* === Node Pulse Animation === */
-@keyframes node-pulse {
-	0%,
-	100% {
-		transform: scale(1);
-	}
-	50% {
-		transform: scale(1.1);
-	}
-}
-
-.node-group:hover circle {
-	animation: node-pulse 1s ease-in-out infinite;
-	transform-origin: center;
-}
+/* Node hover: glow only, no size change (avoids bounce) */
 
 /* === Selection Ring === */
 .selection-ring {
