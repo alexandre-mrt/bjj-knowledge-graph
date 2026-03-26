@@ -1039,7 +1039,7 @@
 		"famous_for": "Buchecha",
 		"video_keywords": "morote seoi nage BJJ gi",
 		"attack_chains": ["kouchi_gari", "ouchi_gari", "sumi_gaeshi"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=h_YEQcmhuGo"
 	},
 	{
 		"id": "ippon_seoi_nage",
@@ -1071,7 +1071,7 @@
 		"famous_for": "Ronda Rousey",
 		"video_keywords": "drop seoi nage BJJ competition",
 		"attack_chains": ["kouchi_gari", "sumi_gaeshi", "guard_pull_standard"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=lLCclqPQ5L8"
 	},
 	{
 		"id": "o_goshi",
@@ -1087,7 +1087,7 @@
 		"famous_for": "Travis Stevens",
 		"video_keywords": "o goshi BJJ hip throw",
 		"attack_chains": ["harai_goshi", "ouchi_gari", "osoto_gari"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=XGAIodAr6VQ"
 	},
 	{
 		"id": "harai_goshi",
@@ -1103,7 +1103,7 @@
 		"famous_for": "Travis Stevens",
 		"video_keywords": "harai goshi BJJ sweeping hip throw",
 		"attack_chains": ["osoto_gari", "uchi_mata", "kouchi_gari"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=hDhLjnI1l44"
 	},
 	{
 		"id": "uchi_mata",
@@ -1119,7 +1119,7 @@
 		"famous_for": "Travis Stevens",
 		"video_keywords": "uchi mata BJJ inner thigh throw",
 		"attack_chains": ["ouchi_gari", "osoto_gari", "tai_otoshi"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=XBYFsesDNm4"
 	},
 	{
 		"id": "koshi_guruma",
@@ -1135,7 +1135,7 @@
 		"famous_for": "General",
 		"video_keywords": "koshi guruma hip wheel BJJ",
 		"attack_chains": ["osoto_gari", "harai_goshi", "guillotine_standing"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=7KyOO-3kgHQ"
 	},
 	{
 		"id": "osoto_gari",
@@ -1151,7 +1151,7 @@
 		"famous_for": "Travis Stevens",
 		"video_keywords": "osoto gari BJJ major outer reap",
 		"attack_chains": ["kouchi_gari", "ouchi_gari", "harai_goshi"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=FId-hEf-4vM"
 	},
 	{
 		"id": "ouchi_gari",
@@ -1167,7 +1167,7 @@
 		"famous_for": "Travis Stevens",
 		"video_keywords": "ouchi gari BJJ inner reap",
 		"attack_chains": ["osoto_gari", "kouchi_gari", "morote_seoi_nage"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=mo-3UbB6jdc"
 	},
 	{
 		"id": "kouchi_gari",
@@ -1183,7 +1183,7 @@
 		"famous_for": "Shintaro Higashi",
 		"video_keywords": "kouchi gari BJJ minor inner reap",
 		"attack_chains": ["osoto_gari", "ouchi_gari", "double_leg_finish", "morote_seoi_nage"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=igBN0Ef-FNE"
 	},
 	{
 		"id": "de_ashi_barai_gi",
@@ -1215,7 +1215,7 @@
 		"famous_for": "Travis Stevens",
 		"video_keywords": "sasae tsurikomi ashi BJJ foot block throw",
 		"attack_chains": ["ouchi_gari", "morote_seoi_nage", "kouchi_gari"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=gyaGsrq1Pt0"
 	},
 	{
 		"id": "kosoto_gari",
@@ -1231,7 +1231,7 @@
 		"famous_for": "General",
 		"video_keywords": "kosoto gari BJJ minor outer reap",
 		"attack_chains": ["osoto_gari", "ouchi_gari", "double_leg_finish"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=a0uRf5nj1gg"
 	},
 	{
 		"id": "hiza_guruma",
@@ -1263,7 +1263,7 @@
 		"famous_for": "Travis Stevens",
 		"video_keywords": "tomoe nage BJJ circle throw sacrifice",
 		"attack_chains": ["sumi_gaeshi", "armbar_from_guard"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=fSrLM4eA1Yo"
 	},
 	{
 		"id": "tani_otoshi",
@@ -1279,7 +1279,7 @@
 		"famous_for": "Roberto Cyborg Abreu",
 		"video_keywords": "tani otoshi BJJ valley drop counter throw",
 		"attack_chains": ["back_take_from_side"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=UNBFtZS0IEA"
 	},
 	{
 		"id": "tai_otoshi",
@@ -1295,7 +1295,7 @@
 		"famous_for": "Jimmy Pedro",
 		"video_keywords": "tai otoshi body drop BJJ judo",
 		"attack_chains": ["ouchi_gari", "kouchi_gari", "morote_seoi_nage"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=GKf9DqysO0k"
 	},
 	{
 		"id": "collar_drag",
@@ -1315,7 +1315,7 @@
 			"back_take_from_turtle",
 			"arm_drag_standing"
 		],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=aO_A3Tq22m8"
 	},
 	{
 		"id": "kata_guruma_gi",

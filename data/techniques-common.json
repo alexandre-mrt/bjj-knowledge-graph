@@ -1032,7 +1032,7 @@
 			"single_leg_finish_to_side_control",
 			"arm_drag_standing"
 		],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=b_9lp1ivs20"
 	},
 	{
 		"id": "low_single_leg",
@@ -1048,7 +1048,7 @@
 		"famous_for": "Kyle Dake",
 		"video_keywords": "low single leg takedown John Smith Kyle Dake",
 		"attack_chains": ["single_leg_finish_to_side_control", "double_leg_finish"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=dl_SvwPfpDc"
 	},
 	{
 		"id": "outside_single_leg",
@@ -1068,7 +1068,7 @@
 			"high_crotch_single_leg",
 			"double_leg_finish"
 		],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=s3Mm2PcqwpE"
 	},
 	{
 		"id": "blast_double_leg",
@@ -1084,7 +1084,7 @@
 		"famous_for": "Jordan Burroughs",
 		"video_keywords": "blast double leg Burroughs takedown wrestling BJJ",
 		"attack_chains": ["single_leg_finish_to_side_control", "body_lock_pass"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=tm_TQ3_gTnA"
 	},
 	{
 		"id": "snatch_double_leg",
@@ -1116,7 +1116,7 @@
 		"famous_for": "Andre Galvao",
 		"video_keywords": "penetration step double leg fundamental takedown BJJ",
 		"attack_chains": ["single_leg_finish_to_side_control", "high_crotch_single_leg"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=NbyPO2WMH98"
 	},
 	{
 		"id": "fireman_carry",
@@ -1180,7 +1180,7 @@
 		"famous_for": "Marcelo Garcia",
 		"video_keywords": "sumi gaeshi sacrifice throw BJJ butterfly",
 		"attack_chains": ["armbar_from_mount", "cross_collar_choke_mount", "butterfly_hook_sweep"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=gJy-Gw4cJto"
 	},
 	{
 		"id": "arm_drag_to_back_standing",
@@ -1212,7 +1212,7 @@
 		"famous_for": "Roger Gracie",
 		"video_keywords": "de ashi barai foot sweep no-gi BJJ ADCC",
 		"attack_chains": ["osoto_gari", "ouchi_gari", "single_leg_finish_to_side_control"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=hrzZDEWFsws"
 	},
 	{
 		"id": "knee_tap",
