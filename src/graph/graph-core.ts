@@ -116,6 +116,12 @@ export function initGraph(
 	const zoomBehavior = d3
 		.zoom<SVGSVGElement, unknown>()
 		.scaleExtent([0.2, 5])
+		.filter((event) => {
+			// Allow pinch zoom (touch with 2+ fingers) and programmatic zoom
+			// Block mouse wheel scroll zoom
+			if (event.type === "wheel") return event.ctrlKey;
+			return !event.button;
+		})
 		.on("zoom", (event: d3.D3ZoomEvent<SVGSVGElement, unknown>) => {
 			g.attr("transform", event.transform.toString());
 		});
