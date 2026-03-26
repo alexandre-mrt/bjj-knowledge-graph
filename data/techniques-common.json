@@ -10,12 +10,12 @@
     "difficulty": "beginner",
     "style": "offensive",
     "counters": [
-      "back_escape_to_guard",
       "back_escape_to_guard"
     ],
     "famous_for": "Marcelo Garcia",
     "video_keywords": "rear naked choke back control RNC",
     "attack_chains": [
+      "mandible_strangle",
       "armbar_from_back"
     ]
   },
@@ -30,14 +30,16 @@
     "difficulty": "beginner",
     "style": "offensive",
     "counters": [
+      "mount_elbow_knee_escape",
       "posture_in_closed_guard",
-      "mount_elbow_knee_escape"
+      "mount_trap_and_roll"
     ],
     "famous_for": "Roger Gracie",
     "video_keywords": "armbar from mount BJJ",
     "attack_chains": [
-      "mounted_triangle",
-      "arm_triangle_mount"
+      "arm_triangle_mount",
+      "cross_collar_choke_mount",
+      "mounted_triangle"
     ]
   },
   {
@@ -52,13 +54,14 @@
     "style": "offensive",
     "counters": [
       "posture_in_closed_guard",
-      "posture_in_closed_guard"
+      "stack_pass_gi"
     ],
     "famous_for": "Roger Gracie",
     "video_keywords": "armbar closed guard BJJ fundamental",
     "attack_chains": [
       "triangle_from_guard",
-      "omoplata"
+      "omoplata",
+      "hip_bump_sweep"
     ]
   },
   {
@@ -96,6 +99,7 @@
     "famous_for": "General",
     "video_keywords": "armbar knee on belly BJJ",
     "attack_chains": [
+      "collar_choke_kob",
       "baseball_bat_choke"
     ]
   },
@@ -111,7 +115,7 @@
     "style": "offensive",
     "counters": [
       "posture_in_closed_guard",
-      "posture_in_closed_guard"
+      "stack_pass_gi"
     ],
     "famous_for": "Craig Jones",
     "video_keywords": "triangle choke closed guard BJJ",
@@ -131,14 +135,14 @@
     "difficulty": "beginner",
     "style": "offensive",
     "counters": [
-      "side_control_shrimp_to_guard",
       "side_control_shrimp_to_guard"
     ],
     "famous_for": "Roger Gracie",
     "video_keywords": "kimura side control BJJ fundamental",
     "attack_chains": [
-      "americana_side_control",
-      "mount_transition_from_side"
+      "mount_transition_from_side",
+      "arm_triangle_side_control",
+      "americana_side_control"
     ]
   },
   {
@@ -190,14 +194,13 @@
     "difficulty": "beginner",
     "style": "offensive",
     "counters": [
-      "side_control_shrimp_to_guard",
       "side_control_shrimp_to_guard"
     ],
     "famous_for": "Roger Gracie",
     "video_keywords": "americana side control BJJ fundamental",
     "attack_chains": [
-      "kimura_side_control",
-      "mount_transition_from_side"
+      "mount_transition_from_side",
+      "kimura_side_control"
     ]
   },
   {
@@ -212,13 +215,15 @@
     "style": "offensive",
     "counters": [
       "posture_in_closed_guard",
-      "mount_transition_from_side"
+      "mount_transition_from_side",
+      "body_lock_pass"
     ],
     "famous_for": "Marcelo Garcia",
     "video_keywords": "guillotine choke standing takedown defense",
     "attack_chains": [
-      "darce_choke",
-      "anaconda_choke"
+      "anaconda_choke",
+      "arm_drag_to_back",
+      "darce_choke"
     ]
   },
   {
@@ -233,7 +238,8 @@
     "style": "offensive",
     "counters": [
       "posture_in_closed_guard",
-      "mount_transition_from_side"
+      "mount_transition_from_side",
+      "body_lock_pass"
     ],
     "famous_for": "Marcelo Garcia",
     "video_keywords": "guillotine butterfly guard Marcelo Garcia",
@@ -253,13 +259,15 @@
     "difficulty": "intermediate",
     "style": "offensive",
     "counters": [
+      "posture_in_closed_guard",
+      "stack_pass_gi",
       "hip_bump_sweep"
     ],
     "famous_for": "General",
     "video_keywords": "omoplata closed guard BJJ",
     "attack_chains": [
-      "triangle_from_guard",
-      "armbar_from_guard"
+      "armbar_from_guard",
+      "triangle_from_guard"
     ]
   },
   {
@@ -273,13 +281,14 @@
     "difficulty": "beginner",
     "style": "offensive",
     "counters": [
+      "inside_heel_hook",
       "straight_ankle_lock"
     ],
     "famous_for": "Caio Terra",
     "video_keywords": "straight ankle lock ashi garami BJJ",
     "attack_chains": [
-      "toe_hold",
-      "inside_heel_hook"
+      "inside_heel_hook",
+      "toe_hold"
     ]
   },
   {
@@ -299,8 +308,10 @@
     "famous_for": "Roger Gracie",
     "video_keywords": "hip bump sweep closed guard mount",
     "attack_chains": [
+      "guillotine_closed_guard",
+      "armbar_from_mount",
       "cross_collar_choke_mount",
-      "armbar_from_mount"
+      "kimura_closed_guard"
     ]
   },
   {
@@ -319,8 +330,8 @@
     "famous_for": "Roger Gracie",
     "video_keywords": "scissor sweep closed guard BJJ fundamental",
     "attack_chains": [
-      "cross_collar_choke_mount",
-      "armbar_from_mount"
+      "armbar_from_mount",
+      "cross_collar_choke_mount"
     ]
   },
   {
@@ -339,8 +350,8 @@
     "famous_for": "Roger Gracie",
     "video_keywords": "pendulum sweep flower sweep closed guard",
     "attack_chains": [
-      "cross_collar_choke_mount",
-      "armbar_from_mount"
+      "armbar_from_mount",
+      "cross_collar_choke_mount"
     ]
   },
   {
@@ -355,13 +366,16 @@
     "style": "offensive",
     "counters": [
       "over_under_pass_gi",
-      "kimura_half_guard"
+      "kimura_half_guard",
+      "body_lock_pass"
     ],
     "famous_for": "Marcelo Garcia",
     "video_keywords": "butterfly hook sweep Marcelo Garcia BJJ",
     "attack_chains": [
       "arm_triangle_mount",
-      "cross_collar_choke_mount"
+      "guillotine_butterfly",
+      "cross_collar_choke_mount",
+      "arm_drag_to_back"
     ]
   },
   {
@@ -375,12 +389,14 @@
     "difficulty": "beginner",
     "style": "offensive",
     "counters": [
-      "posture_in_closed_guard"
+      "posture_in_closed_guard",
+      "body_lock_pass"
     ],
     "famous_for": "Marcelo Garcia",
     "video_keywords": "elevator sweep butterfly guard BJJ",
     "attack_chains": [
-      "cross_collar_choke_mount"
+      "cross_collar_choke_mount",
+      "arm_drag_to_back"
     ]
   },
   {
@@ -394,11 +410,13 @@
     "difficulty": "intermediate",
     "style": "offensive",
     "counters": [
-      "toreando_pass"
+      "toreando_pass",
+      "body_lock_pass"
     ],
     "famous_for": "Marcelo Garcia",
     "video_keywords": "arm drag back take Marcelo Garcia",
     "attack_chains": [
+      "butterfly_hook_sweep",
       "rnc"
     ]
   },
@@ -413,12 +431,14 @@
     "difficulty": "intermediate",
     "style": "offensive",
     "counters": [
-      "toreando_pass"
+      "toreando_pass",
+      "body_lock_pass"
     ],
     "famous_for": "Marcelo Garcia",
     "video_keywords": "X guard technical standup sweep",
     "attack_chains": [
-      "cross_collar_choke_mount"
+      "cross_collar_choke_mount",
+      "north_south_choke"
     ]
   },
   {
@@ -432,11 +452,13 @@
     "difficulty": "intermediate",
     "style": "offensive",
     "counters": [
-      "toreando_pass"
+      "toreando_pass",
+      "body_lock_pass"
     ],
     "famous_for": "Marcelo Garcia",
     "video_keywords": "X guard overhead sweep Marcelo Garcia",
     "attack_chains": [
+      "arm_triangle_mount",
       "north_south_choke"
     ]
   },
@@ -470,11 +492,13 @@
     "difficulty": "intermediate",
     "style": "offensive",
     "counters": [
-      "toreando_pass"
+      "toreando_pass",
+      "body_lock_pass"
     ],
     "famous_for": "Marcelo Garcia",
     "video_keywords": "single leg X sweep BJJ",
     "attack_chains": [
+      "arm_triangle_mount",
       "body_lock_pass"
     ]
   },
@@ -489,13 +513,16 @@
     "difficulty": "beginner",
     "style": "offensive",
     "counters": [
+      "knee_cut_pass_gi",
       "half_guard_to_deep_half",
-      "kimura_half_guard"
+      "kimura_half_guard",
+      "body_lock_pass"
     ],
     "famous_for": "Lachlan Giles",
     "video_keywords": "half guard underhook sweep BJJ fundamental",
     "attack_chains": [
-      "cross_collar_choke_mount"
+      "cross_collar_choke_mount",
+      "half_guard_back_take"
     ]
   },
   {
@@ -509,6 +536,7 @@
     "difficulty": "intermediate",
     "style": "offensive",
     "counters": [
+      "knee_cut_pass_gi",
       "half_guard_to_deep_half",
       "kimura_half_guard"
     ],
@@ -530,12 +558,14 @@
     "style": "offensive",
     "counters": [
       "knee_cut_pass_gi",
-      "posture_in_closed_guard"
+      "posture_in_closed_guard",
+      "body_lock_pass"
     ],
     "famous_for": "Caio Terra",
     "video_keywords": "waiter sweep deep half guard BJJ",
     "attack_chains": [
-      "cross_collar_choke_mount"
+      "cross_collar_choke_mount",
+      "homer_simpson_sweep"
     ]
   },
   {
@@ -554,7 +584,8 @@
     "famous_for": "Caio Terra",
     "video_keywords": "Homer Simpson sweep deep half guard",
     "attack_chains": [
-      "cross_collar_choke_mount"
+      "cross_collar_choke_mount",
+      "waiter_sweep"
     ]
   },
   {
@@ -573,7 +604,8 @@
     "famous_for": "General",
     "video_keywords": "mount escape trap and roll upa BJJ",
     "attack_chains": [
-      "half_guard_sweep_underhook"
+      "half_guard_sweep_underhook",
+      "half_guard_back_take"
     ]
   },
   {
@@ -592,7 +624,8 @@
     "famous_for": "General",
     "video_keywords": "mount escape elbow knee shrimp BJJ",
     "attack_chains": [
-      "half_guard_sweep_underhook"
+      "half_guard_sweep_underhook",
+      "z_guard_sweep"
     ]
   },
   {
@@ -611,6 +644,7 @@
     "famous_for": "General",
     "video_keywords": "side control escape shrimp guard recovery BJJ",
     "attack_chains": [
+      "triangle_from_guard",
       "half_guard_sweep_underhook"
     ]
   },
@@ -630,6 +664,7 @@
     "famous_for": "General",
     "video_keywords": "back escape guard recovery BJJ",
     "attack_chains": [
+      "armbar_from_guard",
       "triangle_from_guard"
     ]
   },
@@ -649,7 +684,8 @@
     "famous_for": "General",
     "video_keywords": "granby roll turtle escape BJJ",
     "attack_chains": [
-      "triangle_from_guard"
+      "triangle_from_guard",
+      "half_guard_sweep_underhook"
     ]
   },
   {
@@ -668,8 +704,8 @@
     "famous_for": "Roger Gracie",
     "video_keywords": "side control to mount transition BJJ",
     "attack_chains": [
-      "cross_collar_choke_mount",
-      "armbar_from_mount"
+      "armbar_from_mount",
+      "cross_collar_choke_mount"
     ]
   },
   {
@@ -727,6 +763,7 @@
     "famous_for": "10th Planet System",
     "video_keywords": "truck to back take 10th Planet",
     "attack_chains": [
+      "calf_slicer",
       "rnc"
     ]
   },
@@ -747,6 +784,7 @@
     "famous_for": "General",
     "video_keywords": "single leg takedown finish BJJ",
     "attack_chains": [
+      "mount_transition_from_side",
       "americana_side_control",
       "kimura_side_control"
     ]
@@ -768,7 +806,8 @@
     "famous_for": "Buchecha",
     "video_keywords": "double leg takedown BJJ wrestling",
     "attack_chains": [
-      "mount_transition_from_side"
+      "mount_transition_from_side",
+      "kimura_side_control"
     ]
   },
   {
@@ -788,7 +827,8 @@
     "famous_for": "Buchecha",
     "video_keywords": "body lock takedown clinch BJJ",
     "attack_chains": [
-      "mount_transition_from_side"
+      "mount_transition_from_side",
+      "kimura_side_control"
     ]
   },
   {
@@ -807,7 +847,8 @@
     "famous_for": "General",
     "video_keywords": "inside trip takedown clinch BJJ",
     "attack_chains": [
-      "mount_transition_from_side"
+      "mount_transition_from_side",
+      "americana_side_control"
     ]
   },
   {
@@ -864,6 +905,7 @@
     "famous_for": "Roger Gracie",
     "video_keywords": "mount to high mount knee walk Roger Gracie",
     "attack_chains": [
+      "arm_triangle_mount",
       "armbar_from_mount",
       "cross_collar_choke_mount"
     ]
@@ -904,6 +946,7 @@
     "video_keywords": "butterfly to single leg X guard transition",
     "attack_chains": [
       "slx_sweep",
+      "slx_to_x_guard",
       "straight_ankle_lock"
     ]
   },
@@ -924,7 +967,8 @@
     "video_keywords": "single leg X to X guard transition",
     "attack_chains": [
       "x_guard_technical_standup",
-      "x_guard_overhead_sweep"
+      "x_guard_overhead_sweep",
+      "x_guard_back_take"
     ]
   },
   {
@@ -944,8 +988,8 @@
     "famous_for": "Caio Terra",
     "video_keywords": "half guard to deep half entry BJJ",
     "attack_chains": [
-      "waiter_sweep",
-      "homer_simpson_sweep"
+      "homer_simpson_sweep",
+      "waiter_sweep"
     ]
   },
   {
@@ -964,6 +1008,7 @@
     "famous_for": "Caio Terra",
     "video_keywords": "50/50 sweep BJJ competition",
     "attack_chains": [
+      "straight_ankle_lock",
       "body_lock_pass"
     ]
   },
@@ -984,6 +1029,7 @@
     "famous_for": "General",
     "video_keywords": "posture closed guard break open BJJ",
     "attack_chains": [
+      "knee_cut_pass_gi",
       "toreando_pass",
       "body_lock_pass"
     ]
@@ -1044,7 +1090,8 @@
     "famous_for": "General",
     "video_keywords": "old school sweep half guard underhook BJJ",
     "attack_chains": [
-      "cross_collar_choke_mount"
+      "cross_collar_choke_mount",
+      "half_guard_back_take"
     ]
   },
   {
@@ -1058,12 +1105,15 @@
     "difficulty": "intermediate",
     "style": "offensive",
     "counters": [
-      "half_guard_to_deep_half"
+      "knee_cut_pass_gi",
+      "half_guard_to_deep_half",
+      "body_lock_pass"
     ],
     "famous_for": "Craig Jones",
     "video_keywords": "Z guard knee shield sweep BJJ",
     "attack_chains": [
-      "cross_collar_choke_mount"
+      "cross_collar_choke_mount",
+      "z_guard_back_take"
     ]
   },
   {
@@ -1083,6 +1133,144 @@
     "video_keywords": "Z guard back take dogfight Craig Jones",
     "attack_chains": [
       "rnc"
+    ]
+  },
+  {
+    "id": "kimura_closed_guard",
+    "name": "Kimura from Closed Guard",
+    "description": "When opponent posts hand to defend the hip bump sweep, immediately attack the posted arm with a kimura figure-four grip. Key part of Roger Gracie's hip bump attack chain.",
+    "from_position": "closed_guard",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "universal",
+    "difficulty": "beginner",
+    "style": "offensive",
+    "counters": [
+      "posture_in_closed_guard"
+    ],
+    "famous_for": "Roger Gracie",
+    "video_keywords": "kimura closed guard hip bump defense BJJ",
+    "attack_chains": [
+      "hip_bump_sweep",
+      "guillotine_butterfly"
+    ]
+  },
+  {
+    "id": "guillotine_closed_guard",
+    "name": "Guillotine from Closed Guard",
+    "description": "When opponent posts hand to defend hip bump sweep, wrap the arm around their neck for a guillotine. Part of the hip bump sweep attack chain.",
+    "from_position": "closed_guard",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "universal",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "posture_in_closed_guard"
+    ],
+    "famous_for": "Roger Gracie",
+    "video_keywords": "guillotine closed guard hip bump BJJ",
+    "attack_chains": [
+      "hip_bump_sweep",
+      "kimura_closed_guard"
+    ]
+  },
+  {
+    "id": "overhook_sweep",
+    "name": "Overhook Sweep from Closed Guard",
+    "description": "From closed guard with an overhook on opponent's arm, off-balance them using the overhook leverage to sweep when they over-commit to posturing up.",
+    "from_position": "closed_guard",
+    "to_position": "mount",
+    "type": "sweep",
+    "gi_nogi": "universal",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "posture_in_closed_guard"
+    ],
+    "famous_for": "Roger Gracie",
+    "video_keywords": "overhook sweep closed guard BJJ",
+    "attack_chains": [
+      "cross_collar_choke_mount",
+      "armbar_from_mount"
+    ]
+  },
+  {
+    "id": "slx_back_take",
+    "name": "Back Take from Single Leg X",
+    "description": "From single leg X guard, climb behind the opponent using the SLX hooks as a platform to take the back. Buchecha's specialty from bottom position.",
+    "from_position": "single_leg_x",
+    "to_position": "back_control_hooks",
+    "type": "transition",
+    "gi_nogi": "universal",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "body_lock_pass"
+    ],
+    "famous_for": "Buchecha",
+    "video_keywords": "single leg X back take Buchecha BJJ",
+    "attack_chains": [
+      "rnc"
+    ]
+  },
+  {
+    "id": "north_south_transition",
+    "name": "Side Control to North-South Transition",
+    "description": "From side control, spin to north-south position. Natural progression after passing guard, sets up the north-south choke.",
+    "from_position": "side_control",
+    "to_position": "north_south",
+    "type": "transition",
+    "gi_nogi": "universal",
+    "difficulty": "beginner",
+    "style": "offensive",
+    "counters": [
+      "side_control_shrimp_to_guard"
+    ],
+    "famous_for": "Marcelo Garcia",
+    "video_keywords": "side control to north south transition BJJ",
+    "attack_chains": [
+      "north_south_choke",
+      "kimura_north_south"
+    ]
+  },
+  {
+    "id": "ankle_pick",
+    "name": "Ankle Pick Takedown",
+    "description": "Quick level change to grab opponent's ankle while controlling their head/collar. Fast takedown requiring minimal commitment. Part of Buchecha's standing game.",
+    "from_position": "clinch",
+    "to_position": "side_control",
+    "type": "takedown",
+    "gi_nogi": "universal",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "guillotine_standing"
+    ],
+    "famous_for": "Buchecha",
+    "video_keywords": "ankle pick takedown BJJ wrestling",
+    "attack_chains": [
+      "mount_transition_from_side",
+      "kimura_side_control"
+    ]
+  },
+  {
+    "id": "x_guard_ankle_pick_sweep",
+    "name": "X-Guard Ankle Pick Sweep",
+    "description": "From X-guard, control the far ankle, pull it while extending legs to topple the opponent. One of Marcelo Garcia's primary X-guard sweeps.",
+    "from_position": "x_guard",
+    "to_position": "mount",
+    "type": "sweep",
+    "gi_nogi": "universal",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "toreando_pass"
+    ],
+    "famous_for": "Marcelo Garcia",
+    "video_keywords": "X guard ankle pick sweep Marcelo Garcia",
+    "attack_chains": [
+      "mount_transition_from_side"
     ]
   }
 ]
