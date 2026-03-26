@@ -47,6 +47,7 @@ const MAX_NODE_RADIUS = 40;
 // === Module state ===
 
 let state: GraphState | null = null;
+let resizeObserver: ResizeObserver | null = null;
 
 // === Build graph data structures ===
 
@@ -161,7 +162,9 @@ export function initGraph(
 
 	renderGraph(linkNums);
 
-	const observer = new ResizeObserver(() => {
+	// Clean up previous observer if re-initializing
+	if (resizeObserver) resizeObserver.disconnect();
+	resizeObserver = new ResizeObserver(() => {
 		if (!state) return;
 		state.width = container.clientWidth;
 		state.height = container.clientHeight;
@@ -169,7 +172,7 @@ export function initGraph(
 		state.simulation.force("center", d3.forceCenter(state.width / 2, state.height / 2));
 		state.simulation.alpha(0.3).restart();
 	});
-	observer.observe(container);
+	resizeObserver.observe(container);
 }
 
 // === Render ===
