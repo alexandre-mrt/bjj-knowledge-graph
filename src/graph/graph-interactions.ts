@@ -16,13 +16,26 @@ export function setupNodeHover(state: GraphState): void {
 	const { nodeElements, linkElements, nodeLabels, adjacencyMap } = state;
 	if (!nodeElements || !linkElements || !nodeLabels) return;
 
+	let pinnedNodes: GraphNode[] = [];
+	let savedAlpha = 0;
+
 	nodeElements
 		.on("mouseenter.hover", function (_event, d) {
 			const neighbors = adjacencyMap.get(d.id) ?? new Set<string>();
 
-			// Pin hovered node so simulation doesn't move it under cursor
+			// Freeze simulation and pin hovered node + all neighbors
+			savedAlpha = state.simulation.alpha();
+			state.simulation.stop();
 			d.fx = d.x;
 			d.fy = d.y;
+			pinnedNodes = [d];
+			for (const node of state.nodes) {
+				if (neighbors.has(node.id)) {
+					node.fx = node.x;
+					node.fy = node.y;
+					pinnedNodes.push(node);
+				}
+			}
 
 			// Glow on hovered node
 			d3.select(this).select("circle").style("filter", "url(#glow-hover)");
@@ -30,28 +43,20 @@ export function setupNodeHover(state: GraphState): void {
 			// Dim non-connected nodes
 			nodeElements
 				.select("circle")
-				.transition()
-				.duration(200)
 				.attr("fill-opacity", (n: GraphNode) =>
 					n.id === d.id || neighbors.has(n.id) ? 0.95 : DIM_OPACITY,
 				);
 
-			nodeLabels
-				.transition()
-				.duration(200)
-				.attr("opacity", (n: GraphNode) =>
-					n.id === d.id || neighbors.has(n.id) ? 1 : DIM_OPACITY,
-				);
+			nodeLabels.attr("opacity", (n: GraphNode) =>
+				n.id === d.id || neighbors.has(n.id) ? 1 : DIM_OPACITY,
+			);
 
 			// Highlight connected edges, dim others
-			linkElements
-				.transition()
-				.duration(200)
-				.attr("stroke-opacity", (l: GraphLink) =>
-					(l.source as GraphNode).id === d.id || (l.target as GraphNode).id === d.id
-						? 1
-						: DIM_OPACITY,
-				);
+			linkElements.attr("stroke-opacity", (l: GraphLink) =>
+				(l.source as GraphNode).id === d.id || (l.target as GraphNode).id === d.id
+					? 1
+					: DIM_OPACITY,
+			);
 
 			// Show tooltip
 			state.tooltip
@@ -63,19 +68,25 @@ export function setupNodeHover(state: GraphState): void {
 		.on("mousemove.hover", (event) => {
 			state.tooltip.style("left", `${event.pageX + 12}px`).style("top", `${event.pageY - 28}px`);
 		})
-		.on("mouseleave.hover", function (_event, d) {
-			// Unpin node
-			d.fx = null;
-			d.fy = null;
+		.on("mouseleave.hover", function () {
+			// Unpin all nodes and resume simulation
+			for (const node of pinnedNodes) {
+				node.fx = null;
+				node.fy = null;
+			}
+			pinnedNodes = [];
+			if (savedAlpha > 0.005) {
+				state.simulation.alpha(savedAlpha).restart();
+			}
 
 			// Reset filter
 			d3.select(this).select("circle").style("filter", "url(#glow)");
 
 			// Reset all opacities (unless we have a selection active)
 			if (state.highlightedNodeId === null && state.selectedNodes.size === 0) {
-				nodeElements.select("circle").transition().duration(200).attr("fill-opacity", 0.85);
-				nodeLabels.transition().duration(200).attr("opacity", 1);
-				linkElements.transition().duration(200).attr("stroke-opacity", LINK_OPACITY);
+				nodeElements.select("circle").attr("fill-opacity", 0.85);
+				nodeLabels.attr("opacity", 1);
+				linkElements.attr("stroke-opacity", LINK_OPACITY);
 			}
 
 			state.tooltip.style("opacity", 0);
