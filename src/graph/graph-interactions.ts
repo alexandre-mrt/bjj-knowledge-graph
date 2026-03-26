@@ -76,8 +76,35 @@ export function setupNodeHover(state: GraphState): void {
 			// Reset filter
 			d3.select(this).select("circle").style("filter", "url(#glow)");
 
-			// Reset all opacities (unless we have a selection active)
-			if (state.highlightedNodeId === null && state.selectedNodes.size === 0) {
+			if (state.highlightedNodeId !== null || state.selectedNodes.size > 0) {
+				// Restore selection highlight instead of leaving hover state frozen
+				const selectedId = state.highlightedNodeId ?? [...state.selectedNodes][0];
+				if (selectedId) {
+					const neighbors = adjacencyMap.get(selectedId) ?? new Set<string>();
+					nodeElements
+						.select("circle")
+						.attr("fill-opacity", (n: GraphNode) =>
+							n.id === selectedId || neighbors.has(n.id) ? 1 : DIM_OPACITY,
+						);
+					nodeLabels.attr("opacity", (n: GraphNode) =>
+						n.id === selectedId || neighbors.has(n.id) ? 1 : DIM_OPACITY,
+					);
+					linkElements
+						.attr("stroke-opacity", (l: GraphLink) =>
+							(l.source as GraphNode).id === selectedId ||
+							(l.target as GraphNode).id === selectedId
+								? 1
+								: 0.03,
+						)
+						.attr("marker-end", (l: GraphLink) => {
+							const isConnected =
+								(l.source as GraphNode).id === selectedId ||
+								(l.target as GraphNode).id === selectedId;
+							if (!isConnected || l.bidirectional) return "";
+							return `url(#arrow-${l.primaryType ?? "transition"})`;
+						});
+				}
+			} else {
 				nodeElements.select("circle").attr("fill-opacity", 0.85);
 				nodeLabels.attr("opacity", 1);
 				linkElements
