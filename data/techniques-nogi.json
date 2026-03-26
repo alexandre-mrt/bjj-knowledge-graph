@@ -12,7 +12,8 @@
 		"counters": ["fifty_fifty_sweep", "back_escape_to_guard", "straight_ankle_lock"],
 		"famous_for": "Gordon Ryan",
 		"video_keywords": "inside heel hook Danaher inside sankaku 411",
-		"attack_chains": ["toe_hold", "kneebar", "outside_heel_hook"]
+		"attack_chains": ["toe_hold", "kneebar", "outside_heel_hook"],
+		"video_url": "https://www.youtube.com/watch?v=w-W0ug7Edag"
 	},
 	{
 		"id": "outside_heel_hook",
@@ -27,12 +28,13 @@
 		"counters": ["fifty_fifty_sweep", "inside_heel_hook", "straight_ankle_lock"],
 		"famous_for": "Gordon Ryan",
 		"video_keywords": "outside heel hook Gordon Ryan ADCC",
-		"attack_chains": ["toe_hold", "inside_heel_hook", "kneebar"]
+		"attack_chains": ["toe_hold", "inside_heel_hook", "kneebar"],
+		"video_url": "https://www.youtube.com/watch?v=2WGoiVMGvrQ"
 	},
 	{
 		"id": "inside_heel_hook_fifty_fifty",
 		"name": "Inside Heel Hook from 50/50",
-		"description": "From 50/50 entanglement, secure the heel grip and rotate inward. Lachlan Giles' signature finish \u2014 used to submit three much larger opponents at ADCC 2019.",
+		"description": "From 50/50 entanglement, secure the heel grip and rotate inward. Lachlan Giles' signature finish — used to submit three much larger opponents at ADCC 2019.",
 		"from_position": "fifty_fifty",
 		"to_position": null,
 		"type": "submission",
@@ -42,7 +44,8 @@
 		"counters": ["fifty_fifty_sweep", "straight_ankle_lock"],
 		"famous_for": "Lachlan Giles",
 		"video_keywords": "Lachlan Giles heel hook 50/50 ADCC 2019",
-		"attack_chains": ["toe_hold", "kneebar", "outside_heel_hook"]
+		"attack_chains": ["toe_hold", "kneebar", "outside_heel_hook"],
+		"video_url": "https://www.youtube.com/watch?v=aHQozQc-feU"
 	},
 	{
 		"id": "inside_heel_hook_saddle",
@@ -57,7 +60,8 @@
 		"counters": ["straight_ankle_lock", "kneebar"],
 		"famous_for": "Craig Jones",
 		"video_keywords": "inside heel hook cross ashi saddle Danaher",
-		"attack_chains": ["toe_hold", "kneebar"]
+		"attack_chains": ["toe_hold", "kneebar"],
+		"video_url": "https://www.youtube.com/watch?v=K5XhO7o5QN0"
 	},
 	{
 		"id": "kneebar",
@@ -72,7 +76,8 @@
 		"counters": ["inside_heel_hook", "straight_ankle_lock"],
 		"famous_for": "Danaher System",
 		"video_keywords": "kneebar Danaher leg lock system",
-		"attack_chains": ["inside_heel_hook", "toe_hold"]
+		"attack_chains": ["inside_heel_hook", "toe_hold"],
+		"video_url": "https://www.youtube.com/watch?v=dIt0EnHvHJA"
 	},
 	{
 		"id": "toe_hold",
@@ -87,7 +92,8 @@
 		"counters": ["straight_ankle_lock", "kneebar"],
 		"famous_for": "Danaher System",
 		"video_keywords": "toe hold leg lock ashi garami",
-		"attack_chains": ["inside_heel_hook", "kneebar"]
+		"attack_chains": ["inside_heel_hook", "kneebar"],
+		"video_url": "https://www.youtube.com/watch?v=iByvUzTk4Ko"
 	},
 	{
 		"id": "calf_slicer",
@@ -102,7 +108,8 @@
 		"counters": ["straight_ankle_lock"],
 		"famous_for": "10th Planet System",
 		"video_keywords": "calf slicer truck position BJJ",
-		"attack_chains": ["twister", "back_take_from_truck"]
+		"attack_chains": ["twister", "back_take_from_truck"],
+		"video_url": "https://www.youtube.com/watch?v=iByvUzTk4Ko"
 	},
 	{
 		"id": "twister",
@@ -117,7 +124,8 @@
 		"counters": ["turtle_granby_roll"],
 		"famous_for": "10th Planet System",
 		"video_keywords": "twister submission 10th Planet Eddie Bravo",
-		"attack_chains": ["calf_slicer", "back_take_from_truck"]
+		"attack_chains": ["calf_slicer", "back_take_from_truck"],
+		"video_url": "https://www.youtube.com/watch?v=3H7f-tV_OEM"
 	},
 	{
 		"id": "banana_split",
@@ -132,7 +140,8 @@
 		"counters": ["turtle_granby_roll"],
 		"famous_for": "10th Planet System",
 		"video_keywords": "banana split truck position submission",
-		"attack_chains": ["twister", "calf_slicer"]
+		"attack_chains": ["twister", "calf_slicer"],
+		"video_url": "https://www.youtube.com/watch?v=3H7f-tV_OEM"
 	},
 	{
 		"id": "high_elbow_guillotine",
@@ -147,7 +156,8 @@
 		"counters": ["posture_in_closed_guard", "rnc", "back_take_from_turtle"],
 		"famous_for": "Marcelo Garcia",
 		"video_keywords": "high elbow guillotine Marcelotine Danaher",
-		"attack_chains": ["anaconda_choke", "darce_choke", "arm_in_guillotine"]
+		"attack_chains": ["anaconda_choke", "darce_choke", "arm_in_guillotine"],
+		"video_url": "https://www.youtube.com/watch?v=XCiRr7TW2bk"
 	},
 	{
 		"id": "arm_in_guillotine",
@@ -162,7 +172,8 @@
 		"counters": ["posture_in_closed_guard", "back_take_from_turtle"],
 		"famous_for": "Danaher System",
 		"video_keywords": "arm in guillotine Danaher front headlock",
-		"attack_chains": ["high_elbow_guillotine", "anaconda_choke", "darce_choke"]
+		"attack_chains": ["high_elbow_guillotine", "anaconda_choke", "darce_choke"],
+		"video_url": "https://www.youtube.com/watch?v=AC1pf5pB76Y"
 	},
 	{
 		"id": "darce_choke",
@@ -177,7 +188,8 @@
 		"counters": ["side_control_shrimp_to_guard", "posture_in_closed_guard", "back_escape_to_guard"],
 		"famous_for": "Nicky Ryan",
 		"video_keywords": "darce choke Danaher front headlock system",
-		"attack_chains": ["high_elbow_guillotine", "anaconda_choke", "arm_in_guillotine"]
+		"attack_chains": ["high_elbow_guillotine", "anaconda_choke", "arm_in_guillotine"],
+		"video_url": "https://www.youtube.com/watch?v=MWMNq8DGHyo"
 	},
 	{
 		"id": "anaconda_choke",
@@ -192,7 +204,8 @@
 		"counters": ["posture_in_closed_guard", "back_escape_to_guard", "turtle_granby_roll"],
 		"famous_for": "Danaher System",
 		"video_keywords": "anaconda choke front headlock Danaher",
-		"attack_chains": ["high_elbow_guillotine", "darce_choke", "arm_in_guillotine"]
+		"attack_chains": ["high_elbow_guillotine", "darce_choke", "arm_in_guillotine"],
+		"video_url": "https://www.youtube.com/watch?v=wtgggEGnMOo"
 	},
 	{
 		"id": "peruvian_necktie",
@@ -207,7 +220,8 @@
 		"counters": ["posture_in_closed_guard"],
 		"famous_for": "General",
 		"video_keywords": "peruvian necktie front headlock submission",
-		"attack_chains": ["anaconda_choke", "darce_choke"]
+		"attack_chains": ["anaconda_choke", "darce_choke"],
+		"video_url": "https://www.youtube.com/watch?v=d4ob19v3s_8"
 	},
 	{
 		"id": "north_south_choke",
@@ -222,7 +236,8 @@
 		"counters": ["side_control_shrimp_to_guard"],
 		"famous_for": "Marcelo Garcia",
 		"video_keywords": "north south choke Marcelo Garcia",
-		"attack_chains": ["kimura_north_south", "arm_triangle_side_control"]
+		"attack_chains": ["kimura_north_south", "arm_triangle_side_control"],
+		"video_url": "https://www.youtube.com/watch?v=Izvp9TAmAxs"
 	},
 	{
 		"id": "arm_triangle_mount",
@@ -237,7 +252,8 @@
 		"counters": ["mount_elbow_knee_escape", "mount_trap_and_roll"],
 		"famous_for": "Gordon Ryan",
 		"video_keywords": "arm triangle mount Gordon Ryan",
-		"attack_chains": ["armbar_from_mount", "ezekiel_choke_nogi", "mounted_triangle"]
+		"attack_chains": ["armbar_from_mount", "ezekiel_choke_nogi", "mounted_triangle"],
+		"video_url": "https://www.youtube.com/watch?v=X3X6PAexmn8"
 	},
 	{
 		"id": "arm_triangle_side_control",
@@ -252,7 +268,8 @@
 		"counters": ["side_control_shrimp_to_guard"],
 		"famous_for": "Gordon Ryan",
 		"video_keywords": "arm triangle side control nogi BJJ",
-		"attack_chains": ["mount_transition_from_side", "north_south_choke", "kimura_side_control"]
+		"attack_chains": ["mount_transition_from_side", "north_south_choke", "kimura_side_control"],
+		"video_url": "https://www.youtube.com/watch?v=Ehd846vFUfQ"
 	},
 	{
 		"id": "mounted_triangle",
@@ -267,7 +284,8 @@
 		"counters": ["mount_elbow_knee_escape", "mount_trap_and_roll"],
 		"famous_for": "Gordon Ryan",
 		"video_keywords": "mounted triangle Gordon Ryan nogi",
-		"attack_chains": ["arm_triangle_mount", "armbar_from_mount"]
+		"attack_chains": ["arm_triangle_mount", "armbar_from_mount"],
+		"video_url": "https://www.youtube.com/watch?v=Q0hYV74kWvU"
 	},
 	{
 		"id": "mandible_strangle",
@@ -282,7 +300,8 @@
 		"counters": ["back_escape_to_guard"],
 		"famous_for": "Gordon Ryan",
 		"video_keywords": "mandible strangle back control Gordon Ryan",
-		"attack_chains": ["rnc", "rear_triangle", "armbar_from_back"]
+		"attack_chains": ["rnc", "rear_triangle", "armbar_from_back"],
+		"video_url": "https://www.youtube.com/watch?v=FpJTnOEkqYI"
 	},
 	{
 		"id": "rear_triangle",
@@ -297,7 +316,8 @@
 		"counters": ["back_escape_to_guard"],
 		"famous_for": "Danaher System",
 		"video_keywords": "rear triangle ushiro sankaku Danaher back attack",
-		"attack_chains": ["rnc", "mandible_strangle", "armbar_from_back"]
+		"attack_chains": ["rnc", "mandible_strangle", "armbar_from_back"],
+		"video_url": "https://www.youtube.com/watch?v=-lMabjvtaLk"
 	},
 	{
 		"id": "short_choke",
@@ -312,7 +332,8 @@
 		"counters": ["back_escape_to_guard"],
 		"famous_for": "Danaher System",
 		"video_keywords": "short choke back control nogi Danaher",
-		"attack_chains": ["rnc", "rear_triangle", "armbar_from_back"]
+		"attack_chains": ["rnc", "rear_triangle", "armbar_from_back"],
+		"video_url": "https://www.youtube.com/watch?v=l8-JI7NND3E"
 	},
 	{
 		"id": "body_lock_pass",
@@ -331,7 +352,8 @@
 			"mount_transition_from_side",
 			"arm_triangle_side_control",
 			"kimura_side_control"
-		]
+		],
+		"video_url": "https://www.youtube.com/watch?v=r-FNcolHsg4"
 	},
 	{
 		"id": "body_lock_pass_to_mount",
@@ -346,7 +368,8 @@
 		"counters": ["side_control_shrimp_to_guard", "mount_elbow_knee_escape"],
 		"famous_for": "Gordon Ryan",
 		"video_keywords": "body lock pass mount Gordon Ryan",
-		"attack_chains": ["arm_triangle_mount", "armbar_from_mount", "mounted_triangle"]
+		"attack_chains": ["arm_triangle_mount", "armbar_from_mount", "mounted_triangle"],
+		"video_url": "https://www.youtube.com/watch?v=aAd6OIq94X0"
 	},
 	{
 		"id": "knee_cut_pass_nogi",
@@ -361,7 +384,8 @@
 		"counters": ["half_guard_sweep_underhook", "z_guard_sweep", "kimura_side_control"],
 		"famous_for": "Danaher System",
 		"video_keywords": "knee cut pass nogi half guard Danaher",
-		"attack_chains": ["arm_triangle_side_control", "darce_choke_half_guard", "kimura_side_control"]
+		"attack_chains": ["arm_triangle_side_control", "darce_choke_half_guard", "kimura_side_control"],
+		"video_url": "https://www.youtube.com/watch?v=Jz4oLDOHxLM"
 	},
 	{
 		"id": "leg_weave_pass",
@@ -376,7 +400,8 @@
 		"counters": ["side_control_shrimp_to_guard"],
 		"famous_for": "Danaher System",
 		"video_keywords": "leg weave pass nogi Danaher guard passing",
-		"attack_chains": ["mount_transition_from_side", "kimura_side_control"]
+		"attack_chains": ["mount_transition_from_side", "kimura_side_control"],
+		"video_url": "https://www.youtube.com/watch?v=EPWFP_jHoZk"
 	},
 	{
 		"id": "flying_triangle",
@@ -391,7 +416,8 @@
 		"counters": ["posture_in_closed_guard", "triangle_from_guard"],
 		"famous_for": "Craig Jones",
 		"video_keywords": "flying triangle Craig Jones ADCC",
-		"attack_chains": ["armbar_from_guard", "omoplata"]
+		"attack_chains": ["armbar_from_guard", "omoplata"],
+		"video_url": "https://www.youtube.com/watch?v=Ftc76MrOkfw"
 	},
 	{
 		"id": "reverse_triangle",
@@ -406,7 +432,8 @@
 		"counters": ["posture_in_closed_guard"],
 		"famous_for": "Craig Jones",
 		"video_keywords": "reverse triangle Craig Jones nogi",
-		"attack_chains": ["armbar_from_guard", "triangle_from_guard"]
+		"attack_chains": ["armbar_from_guard", "triangle_from_guard"],
+		"video_url": "https://www.youtube.com/watch?v=StwNmYW7DJY"
 	},
 	{
 		"id": "snap_down_to_front_headlock",
@@ -426,7 +453,8 @@
 			"darce_choke",
 			"back_take_from_turtle",
 			"high_elbow_guillotine"
-		]
+		],
+		"video_url": "https://www.youtube.com/watch?v=8hzRbpUfawY"
 	},
 	{
 		"id": "imanari_roll",
@@ -441,7 +469,8 @@
 		"counters": ["guillotine_standing"],
 		"famous_for": "Danaher System",
 		"video_keywords": "Imanari roll leg lock entry nogi",
-		"attack_chains": ["inside_heel_hook", "kneebar"]
+		"attack_chains": ["inside_heel_hook", "kneebar"],
+		"video_url": "https://www.youtube.com/watch?v=iByvUzTk4Ko"
 	},
 	{
 		"id": "guard_pull_to_slx",
@@ -456,7 +485,8 @@
 		"counters": ["guillotine_standing"],
 		"famous_for": "Gordon Ryan",
 		"video_keywords": "guard pull single leg X Gordon Ryan",
-		"attack_chains": ["slx_sweep", "inside_heel_hook", "slx_to_ashi_hierarchy"]
+		"attack_chains": ["slx_sweep", "inside_heel_hook", "slx_to_ashi_hierarchy"],
+		"video_url": "https://www.youtube.com/watch?v=SIe3OnvXGz4"
 	},
 	{
 		"id": "k_guard_to_fifty_fifty",
@@ -471,7 +501,8 @@
 		"counters": ["toreando_pass", "body_lock_pass"],
 		"famous_for": "Lachlan Giles",
 		"video_keywords": "K guard 50/50 entry Lachlan Giles",
-		"attack_chains": ["inside_heel_hook_fifty_fifty", "kneebar"]
+		"attack_chains": ["inside_heel_hook_fifty_fifty", "kneebar"],
+		"video_url": "https://www.youtube.com/watch?v=GZAHBcvE3Ds"
 	},
 	{
 		"id": "k_guard_to_backside_fifty_fifty",
@@ -486,7 +517,8 @@
 		"counters": ["toreando_pass"],
 		"famous_for": "Lachlan Giles",
 		"video_keywords": "K guard backside 50/50 outside sankaku Lachlan Giles",
-		"attack_chains": ["inside_heel_hook", "outside_heel_hook"]
+		"attack_chains": ["inside_heel_hook", "outside_heel_hook"],
+		"video_url": "https://www.youtube.com/watch?v=oEhfzrLlRT4"
 	},
 	{
 		"id": "k_guard_back_take",
@@ -501,7 +533,8 @@
 		"counters": ["toreando_pass", "body_lock_pass"],
 		"famous_for": "Lachlan Giles",
 		"video_keywords": "K guard back take Lachlan Giles",
-		"attack_chains": ["rnc", "straight_jacket_system"]
+		"attack_chains": ["rnc", "straight_jacket_system"],
+		"video_url": "https://www.youtube.com/watch?v=Ae5UYTTXE_Y"
 	},
 	{
 		"id": "z_guard_to_slx",
@@ -516,7 +549,8 @@
 		"counters": ["half_guard_to_deep_half", "knee_cut_pass_nogi", "body_lock_pass"],
 		"famous_for": "Craig Jones",
 		"video_keywords": "Z guard to single leg X Craig Jones",
-		"attack_chains": ["inside_heel_hook", "slx_to_ashi_hierarchy"]
+		"attack_chains": ["inside_heel_hook", "slx_to_ashi_hierarchy"],
+		"video_url": "https://www.youtube.com/watch?v=N-1lLSPZ-Uc"
 	},
 	{
 		"id": "z_guard_to_dogfight",
@@ -531,7 +565,8 @@
 		"counters": ["half_guard_to_deep_half"],
 		"famous_for": "Craig Jones",
 		"video_keywords": "Z guard dogfight sweep Craig Jones",
-		"attack_chains": ["snap_down_to_front_headlock", "back_take_from_turtle"]
+		"attack_chains": ["snap_down_to_front_headlock", "back_take_from_turtle"],
+		"video_url": "https://www.youtube.com/watch?v=fajU7LdM1V4"
 	},
 	{
 		"id": "z_guard_to_cross_ashi",
@@ -546,7 +581,8 @@
 		"counters": ["half_guard_to_deep_half", "body_lock_pass"],
 		"famous_for": "Craig Jones",
 		"video_keywords": "Z guard cross ashi heel hook Craig Jones",
-		"attack_chains": ["kneebar", "inside_heel_hook_saddle"]
+		"attack_chains": ["kneebar", "inside_heel_hook_saddle"],
+		"video_url": "https://www.youtube.com/watch?v=N-1lLSPZ-Uc"
 	},
 	{
 		"id": "sumi_gaeshi",
@@ -561,7 +597,8 @@
 		"counters": ["guillotine_standing", "body_lock_pass"],
 		"famous_for": "Nicky Ryan",
 		"video_keywords": "sumi gaeshi butterfly guard nogi",
-		"attack_chains": ["arm_triangle_mount", "snap_down_to_front_headlock"]
+		"attack_chains": ["arm_triangle_mount", "snap_down_to_front_headlock"],
+		"video_url": "https://www.youtube.com/watch?v=VFbUih8C-Lk"
 	},
 	{
 		"id": "wrestle_up",
@@ -576,7 +613,8 @@
 		"counters": ["body_lock_pass"],
 		"famous_for": "Nicky Ryan",
 		"video_keywords": "wrestle up series Nicky Ryan B-Team",
-		"attack_chains": ["single_leg_finish_to_side_control", "snap_down_to_front_headlock"]
+		"attack_chains": ["single_leg_finish_to_side_control", "snap_down_to_front_headlock"],
+		"video_url": "https://www.youtube.com/watch?v=JX0HL0WpYPs"
 	},
 	{
 		"id": "body_triangle_squeeze",
@@ -591,7 +629,8 @@
 		"counters": ["back_escape_to_guard"],
 		"famous_for": "Gordon Ryan",
 		"video_keywords": "body triangle squeeze submission nogi",
-		"attack_chains": ["rnc", "mandible_strangle"]
+		"attack_chains": ["rnc", "mandible_strangle"],
+		"video_url": "https://www.youtube.com/watch?v=RscLPT0F-DE"
 	},
 	{
 		"id": "straight_jacket_system",
@@ -606,7 +645,8 @@
 		"counters": ["back_escape_to_guard"],
 		"famous_for": "Danaher System",
 		"video_keywords": "straight jacket system Danaher back attack",
-		"attack_chains": ["rnc", "mandible_strangle", "rear_triangle", "armbar_from_back"]
+		"attack_chains": ["rnc", "mandible_strangle", "rear_triangle", "armbar_from_back"],
+		"video_url": "https://www.youtube.com/watch?v=l8-JI7NND3E"
 	},
 	{
 		"id": "half_guard_to_k_guard",
@@ -621,7 +661,12 @@
 		"counters": ["toreando_pass"],
 		"famous_for": "Lachlan Giles",
 		"video_keywords": "half guard to K guard Lachlan Giles",
-		"attack_chains": ["k_guard_back_take", "inside_heel_hook_fifty_fifty", "k_guard_to_fifty_fifty"]
+		"attack_chains": [
+			"k_guard_back_take",
+			"inside_heel_hook_fifty_fifty",
+			"k_guard_to_fifty_fifty"
+		],
+		"video_url": "https://www.youtube.com/watch?v=2b7bqY7iZBs"
 	},
 	{
 		"id": "ezekiel_choke_nogi",
@@ -636,7 +681,8 @@
 		"counters": ["mount_elbow_knee_escape", "mount_trap_and_roll"],
 		"famous_for": "Gordon Ryan",
 		"video_keywords": "Ezekiel choke nogi mount Gordon Ryan",
-		"attack_chains": ["arm_triangle_mount", "armbar_from_mount", "mounted_triangle"]
+		"attack_chains": ["arm_triangle_mount", "armbar_from_mount", "mounted_triangle"],
+		"video_url": "https://www.youtube.com/watch?v=8FbGenSia08"
 	},
 	{
 		"id": "kimura_trap_system",
@@ -651,7 +697,8 @@
 		"counters": ["posture_in_closed_guard", "triangle_from_guard"],
 		"famous_for": "Craig Jones",
 		"video_keywords": "kimura trap system Craig Jones half guard",
-		"attack_chains": ["triangle_from_guard", "inside_heel_hook", "z_guard_to_slx"]
+		"attack_chains": ["triangle_from_guard", "inside_heel_hook", "z_guard_to_slx"],
+		"video_url": "https://www.youtube.com/watch?v=S-QIxkM4GB8"
 	},
 	{
 		"id": "darce_choke_half_guard",
@@ -666,7 +713,8 @@
 		"counters": ["half_guard_sweep_underhook", "kimura_side_control"],
 		"famous_for": "Buchecha",
 		"video_keywords": "darce choke half guard top nogi",
-		"attack_chains": ["knee_cut_pass_nogi", "body_lock_pass"]
+		"attack_chains": ["knee_cut_pass_nogi", "body_lock_pass"],
+		"video_url": "https://www.youtube.com/watch?v=DysNy_u7Yxo"
 	},
 	{
 		"id": "slx_to_ashi_hierarchy",
@@ -681,7 +729,8 @@
 		"counters": ["straight_ankle_lock"],
 		"famous_for": "Danaher System",
 		"video_keywords": "SLX ashi garami hierarchy Danaher leg locks",
-		"attack_chains": ["toe_hold", "inside_heel_hook", "kneebar"]
+		"attack_chains": ["toe_hold", "inside_heel_hook", "kneebar"],
+		"video_url": "https://www.youtube.com/watch?v=_IxtobCktAQ"
 	},
 	{
 		"id": "gogoplata",
@@ -696,7 +745,8 @@
 		"counters": ["posture_in_closed_guard"],
 		"famous_for": "10th Planet System",
 		"video_keywords": "gogoplata rubber guard 10th Planet",
-		"attack_chains": ["omoplata", "triangle_from_guard"]
+		"attack_chains": ["omoplata", "triangle_from_guard"],
+		"video_url": "https://www.youtube.com/watch?v=jhUFkkF-t94"
 	},
 	{
 		"id": "invisible_collar_choke",
@@ -711,7 +761,8 @@
 		"counters": ["posture_in_closed_guard"],
 		"famous_for": "10th Planet System",
 		"video_keywords": "invisible collar choke rubber guard 10th Planet",
-		"attack_chains": ["gogoplata", "triangle_from_guard"]
+		"attack_chains": ["gogoplata", "triangle_from_guard"],
+		"video_url": "https://www.youtube.com/watch?v=jhUFkkF-t94"
 	},
 	{
 		"id": "garrote_choke",
@@ -726,7 +777,8 @@
 		"counters": ["back_escape_to_guard"],
 		"famous_for": "Gordon Ryan",
 		"video_keywords": "garrote choke back control Gordon Ryan Straight Jacket",
-		"attack_chains": ["rnc", "mandible_strangle", "rear_triangle"]
+		"attack_chains": ["rnc", "mandible_strangle", "rear_triangle"],
+		"video_url": "https://www.youtube.com/watch?v=l8-JI7NND3E"
 	},
 	{
 		"id": "z_guard_dlr_underhook_sweep",
@@ -741,7 +793,8 @@
 		"counters": ["body_lock_pass"],
 		"famous_for": "Craig Jones",
 		"video_keywords": "Z guard DLR underhook sweep Craig Jones",
-		"attack_chains": ["z_guard_to_slx", "inside_heel_hook"]
+		"attack_chains": ["z_guard_to_slx", "inside_heel_hook"],
+		"video_url": "https://www.youtube.com/watch?v=N-1lLSPZ-Uc"
 	},
 	{
 		"id": "z_guard_to_outside_ashi",
@@ -756,7 +809,8 @@
 		"counters": ["body_lock_pass"],
 		"famous_for": "Craig Jones",
 		"video_keywords": "Z guard outside ashi backside heel hook Craig Jones",
-		"attack_chains": ["outside_heel_hook", "inside_heel_hook"]
+		"attack_chains": ["outside_heel_hook", "inside_heel_hook"],
+		"video_url": "https://www.youtube.com/watch?v=N-1lLSPZ-Uc"
 	},
 	{
 		"id": "k_guard_sweep",
@@ -771,7 +825,8 @@
 		"counters": ["body_lock_pass"],
 		"famous_for": "Lachlan Giles",
 		"video_keywords": "K guard sweep top position Lachlan Giles",
-		"attack_chains": ["body_lock_pass", "arm_triangle_mount"]
+		"attack_chains": ["body_lock_pass", "arm_triangle_mount"],
+		"video_url": "https://www.youtube.com/watch?v=GZAHBcvE3Ds"
 	},
 	{
 		"id": "body_lock_to_back",
@@ -786,7 +841,8 @@
 		"counters": ["half_guard_sweep_underhook"],
 		"famous_for": "Gordon Ryan",
 		"video_keywords": "body lock pass back take Gordon Ryan",
-		"attack_chains": ["rnc", "straight_jacket_system"]
+		"attack_chains": ["rnc", "straight_jacket_system"],
+		"video_url": "https://www.youtube.com/watch?v=r-FNcolHsg4"
 	},
 	{
 		"id": "toreando_pass_nogi",
@@ -801,7 +857,8 @@
 		"counters": ["side_control_shrimp_to_guard"],
 		"famous_for": "Danaher System",
 		"video_keywords": "toreando pass nogi Danaher floating pass",
-		"attack_chains": ["kimura_side_control", "mount_transition_from_side"]
+		"attack_chains": ["kimura_side_control", "mount_transition_from_side"],
+		"video_url": "https://www.youtube.com/watch?v=Hypqr5kL7BY"
 	},
 	{
 		"id": "leg_drag_pass_nogi",
@@ -816,7 +873,8 @@
 		"counters": ["side_control_shrimp_to_guard"],
 		"famous_for": "Danaher System",
 		"video_keywords": "leg drag pass nogi Danaher system",
-		"attack_chains": ["mount_transition_from_side", "back_take_from_side"]
+		"attack_chains": ["mount_transition_from_side", "back_take_from_side"],
+		"video_url": "https://www.youtube.com/watch?v=OdscGUlottI"
 	},
 	{
 		"id": "japanese_necktie",
@@ -831,7 +889,8 @@
 		"counters": ["turtle_granby_roll"],
 		"famous_for": "Nicky Ryan",
 		"video_keywords": "japanese necktie front headlock nogi",
-		"attack_chains": ["darce_choke", "anaconda_choke", "high_elbow_guillotine"]
+		"attack_chains": ["darce_choke", "anaconda_choke", "high_elbow_guillotine"],
+		"video_url": "https://www.youtube.com/watch?v=d4ob19v3s_8"
 	},
 	{
 		"id": "deep_half_to_slx",
@@ -846,6 +905,7 @@
 		"counters": ["body_lock_pass"],
 		"famous_for": "Lachlan Giles",
 		"video_keywords": "deep half to SLX Lachlan Giles leg locks",
-		"attack_chains": ["slx_to_ashi_hierarchy", "inside_heel_hook"]
+		"attack_chains": ["slx_to_ashi_hierarchy", "inside_heel_hook"],
+		"video_url": "https://www.youtube.com/watch?v=MLnnV8jd4LM"
 	}
 ]
