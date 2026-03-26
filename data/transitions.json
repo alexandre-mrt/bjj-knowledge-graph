@@ -1181,5 +1181,344 @@
 		"primary_type": "transition",
 		"gi_nogi": "universal",
 		"bidirectional": false
+	},
+	{
+		"id": "t_standing_to_collar_tie",
+		"from_position": "standing_neutral",
+		"to_position": "collar_tie",
+		"technique_ids": ["clinch_entry_collar_tie"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_standing_to_over_under",
+		"from_position": "standing_neutral",
+		"to_position": "over_under_clinch",
+		"technique_ids": ["clinch_entry_over_under"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_standing_to_russian_tie",
+		"from_position": "standing_neutral",
+		"to_position": "russian_tie",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "nogi_only",
+		"bidirectional": true
+	},
+	{
+		"id": "t_standing_to_double_underhooks",
+		"from_position": "standing_neutral",
+		"to_position": "double_underhooks",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_standing_to_body_lock",
+		"from_position": "standing_neutral",
+		"to_position": "body_lock_standing",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_standing_to_front_headlock",
+		"from_position": "standing_neutral",
+		"to_position": "front_headlock_standing",
+		"technique_ids": ["sprawl_to_front_headlock"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_standing_to_back_clinch",
+		"from_position": "standing_neutral",
+		"to_position": "back_clinch",
+		"technique_ids": ["arm_drag_to_back_standing"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_over_under_to_double_underhooks",
+		"from_position": "over_under_clinch",
+		"to_position": "double_underhooks",
+		"technique_ids": ["pummeling_to_double_underhooks"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_over_under_to_body_lock",
+		"from_position": "over_under_clinch",
+		"to_position": "body_lock_standing",
+		"technique_ids": ["underhook_to_body_lock"],
+		"primary_type": "transition",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_collar_tie_to_russian_tie",
+		"from_position": "collar_tie",
+		"to_position": "russian_tie",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "nogi_only",
+		"bidirectional": true
+	},
+	{
+		"id": "t_collar_tie_to_front_headlock",
+		"from_position": "collar_tie",
+		"to_position": "front_headlock_standing",
+		"technique_ids": ["snap_down_nogi", "snap_down_to_front_headlock"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_collar_tie_to_back_clinch",
+		"from_position": "collar_tie",
+		"to_position": "back_clinch",
+		"technique_ids": ["duck_under", "slide_by", "arm_drag_to_back_standing", "throw_by"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_collar_tie_to_side_control_gi",
+		"from_position": "collar_tie",
+		"to_position": "side_control",
+		"technique_ids": [
+			"osoto_gari",
+			"kouchi_gari",
+			"kosoto_gari",
+			"de_ashi_barai_gi",
+			"tai_otoshi",
+			"morote_seoi_nage",
+			"ippon_seoi_nage",
+			"drop_seoi_nage",
+			"koshi_guruma",
+			"sasae_tsurikomi_ashi",
+			"hiza_guruma",
+			"collar_drag",
+			"kata_guruma_gi",
+			"sumi_otoshi",
+			"knee_tap",
+			"de_ashi_barai",
+			"high_crotch_single_leg",
+			"snatch_double_leg",
+			"penetration_step_double",
+			"fireman_carry",
+			"high_crotch_to_double",
+			"outside_single_leg",
+			"arm_drag_to_single_leg"
+		],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_collar_tie_to_top_half_guard",
+		"from_position": "collar_tie",
+		"to_position": "top_half_guard",
+		"technique_ids": ["ouchi_gari", "ankle_pick"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_collar_tie_to_mount",
+		"from_position": "collar_tie",
+		"to_position": "mount",
+		"technique_ids": ["tomoe_nage"],
+		"primary_type": "takedown",
+		"gi_nogi": "gi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_over_under_to_side_control_throws",
+		"from_position": "over_under_clinch",
+		"to_position": "side_control",
+		"technique_ids": ["o_goshi", "harai_goshi", "uchi_mata", "tani_otoshi", "tsuri_goshi"],
+		"primary_type": "takedown",
+		"gi_nogi": "gi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_russian_tie_to_front_headlock",
+		"from_position": "russian_tie",
+		"to_position": "front_headlock_standing",
+		"technique_ids": ["russian_tie_snap_down"],
+		"primary_type": "takedown",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_russian_tie_to_back_clinch",
+		"from_position": "russian_tie",
+		"to_position": "back_clinch",
+		"technique_ids": ["russian_tie_go_behind"],
+		"primary_type": "takedown",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_russian_tie_to_side_control",
+		"from_position": "russian_tie",
+		"to_position": "side_control",
+		"technique_ids": ["russian_tie_to_single", "russian_tie_roll", "ankle_pick"],
+		"primary_type": "takedown",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_body_lock_to_side_control",
+		"from_position": "body_lock_standing",
+		"to_position": "side_control",
+		"technique_ids": ["body_lock_takedown_nogi", "body_lock_inside_trip", "body_lock_takedown"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_body_lock_to_mount",
+		"from_position": "body_lock_standing",
+		"to_position": "mount",
+		"technique_ids": ["body_lock_outside_trip", "ura_nage"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_front_headlock_to_back_clinch",
+		"from_position": "front_headlock_standing",
+		"to_position": "back_clinch",
+		"technique_ids": ["front_headlock_go_behind"],
+		"primary_type": "takedown",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_back_clinch_to_back_control",
+		"from_position": "back_clinch",
+		"to_position": "back_control_hooks",
+		"technique_ids": ["mat_return"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_back_clinch_to_side_control",
+		"from_position": "back_clinch",
+		"to_position": "side_control",
+		"technique_ids": ["body_lock_takedown"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_double_underhooks_to_side_control",
+		"from_position": "double_underhooks",
+		"to_position": "side_control",
+		"technique_ids": ["body_lock_takedown", "body_lock_inside_trip"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_double_underhooks_to_top_turtle",
+		"from_position": "double_underhooks",
+		"to_position": "top_turtle",
+		"technique_ids": ["double_underhook_snap_down"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_standing_to_guard_pull",
+		"from_position": "standing_neutral",
+		"to_position": "closed_guard",
+		"technique_ids": ["guard_pull_standard"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_standing_to_butterfly_pull",
+		"from_position": "standing_neutral",
+		"to_position": "butterfly_guard",
+		"technique_ids": ["guard_pull_to_butterfly"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_standing_to_mount_sumi",
+		"from_position": "standing_neutral",
+		"to_position": "mount",
+		"technique_ids": ["sumi_gaeshi_standing"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_standing_to_side_control_blast",
+		"from_position": "standing_neutral",
+		"to_position": "side_control",
+		"technique_ids": ["blast_double_leg", "low_single_leg", "sprawl_to_front_headlock"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_collar_tie_to_butterfly",
+		"from_position": "collar_tie",
+		"to_position": "butterfly_guard",
+		"technique_ids": ["foot_sweep_to_guard_pull"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_front_headlock_to_top_turtle",
+		"from_position": "front_headlock_standing",
+		"to_position": "top_turtle",
+		"technique_ids": ["snap_down_to_front_headlock"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_double_underhooks_to_body_lock",
+		"from_position": "double_underhooks",
+		"to_position": "body_lock_standing",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_standing_to_inside_sankaku_imanari",
+		"from_position": "standing_neutral",
+		"to_position": "inside_sankaku",
+		"technique_ids": ["imanari_roll", "imanari_roll_nogi"],
+		"primary_type": "takedown",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_collar_tie_to_over_under",
+		"from_position": "collar_tie",
+		"to_position": "over_under_clinch",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
 	}
 ]
