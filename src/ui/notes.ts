@@ -1,4 +1,5 @@
 import type { NotesStore, TechniqueNote } from "../types";
+import { escapeHtml } from "../types";
 
 const STORAGE_KEY = "bjj-kg-notes";
 
@@ -145,10 +146,4 @@ function updateNoteBadge(container: HTMLElement, techniqueId: string, hasNote: b
 	} else if (!hasNote && existing) {
 		existing.remove();
 	}
-}
-
-function escapeHtml(s: string): string {
-	const div = document.createElement("div");
-	div.textContent = s;
-	return div.innerHTML;
 }

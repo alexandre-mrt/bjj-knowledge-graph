@@ -1,4 +1,5 @@
 import type { GraphData, OnSearchSelect } from "../types";
+import { escapeHtml } from "../types";
 
 interface SearchResult {
 	id: string;
@@ -108,8 +109,8 @@ function renderDropdown(dropdown: HTMLElement, results: SearchResult[]): void {
 			(r, i) => `
 		<div class="search-result ${i === selectedIndex ? "selected" : ""}" data-result-index="${i}">
 			<span class="search-result-kind">${r.kind === "position" ? "POS" : "TECH"}</span>
-			<span class="search-result-name">${r.name}</span>
-			${r.extra ? `<span class="search-result-extra">${r.extra}</span>` : ""}
+			<span class="search-result-name">${escapeHtml(r.name)}</span>
+			${r.extra ? `<span class="search-result-extra">${escapeHtml(r.extra)}</span>` : ""}
 		</div>
 	`,
 		)

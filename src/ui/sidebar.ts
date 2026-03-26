@@ -1,5 +1,5 @@
 import type { GraphData, Position, Technique, TechniqueType } from "../types";
-import { THEME, TYPE_COLORS } from "../types";
+import { THEME, TYPE_COLORS, capitalize, escapeHtml } from "../types";
 import { getNote, renderNoteEditor } from "./notes";
 
 const DIFFICULTY_COLORS: Record<string, string> = {
@@ -78,13 +78,13 @@ function buildSidebarHTML(position: Position, techniques: Technique[]): string {
 
 	let html = `
 		<div class="sidebar-header">
-			<h2 class="sidebar-title">${position.name}</h2>
-			<span class="category-badge" style="background:${getCategoryBg(position.category)}">${position.category}</span>
+			<h2 class="sidebar-title">${escapeHtml(position.name)}</h2>
+			<span class="category-badge" style="background:${getCategoryBg(position.category)}">${escapeHtml(position.category)}</span>
 		</div>
-		<p class="sidebar-desc">${position.description ?? "No description available."}</p>
+		<p class="sidebar-desc">${escapeHtml(position.description ?? "No description available.")}</p>
 		<div class="sidebar-meta">
-			<span class="meta-tag">${giTag}</span>
-			${position.dominance ? `<span class="meta-tag dominance">${position.dominance}</span>` : ""}
+			<span class="meta-tag">${escapeHtml(giTag)}</span>
+			${position.dominance ? `<span class="meta-tag dominance">${escapeHtml(position.dominance)}</span>` : ""}
 		</div>
 		<hr class="sidebar-divider" />
 		<h3 class="sidebar-section-title">Techniques (${techniques.length})</h3>
@@ -121,20 +121,20 @@ function buildTechniqueCard(tech: Technique, hasNote: boolean): string {
 	const giTag = tech.gi && tech.noGi ? "Universal" : tech.gi ? "Gi" : "No-Gi";
 
 	return `
-		<div class="technique-card" data-technique-id="${tech.id}">
+		<div class="technique-card" data-technique-id="${escapeHtml(tech.id)}">
 			<div class="technique-header">
-				<span class="technique-name">${tech.name}</span>
+				<span class="technique-name">${escapeHtml(tech.name)}</span>
 				${hasNote ? '<span class="note-badge" title="Has notes">&#128221;</span>' : ""}
 			</div>
-			<p class="technique-desc">${tech.description ?? ""}</p>
+			<p class="technique-desc">${escapeHtml(tech.description ?? "")}</p>
 			<div class="technique-tags">
-				${tech.difficulty ? `<span class="diff-badge" style="border-color:${diffColor};color:${diffColor}">${tech.difficulty}</span>` : ""}
-				<span class="gi-tag">${giTag}</span>
-				${tech.style ? `<span class="style-tag">${tech.style}</span>` : ""}
-				${tech.famousFor ? `<span class="famous-tag">${tech.famousFor}</span>` : ""}
+				${tech.difficulty ? `<span class="diff-badge" style="border-color:${diffColor};color:${diffColor}">${escapeHtml(tech.difficulty)}</span>` : ""}
+				<span class="gi-tag">${escapeHtml(giTag)}</span>
+				${tech.style ? `<span class="style-tag">${escapeHtml(tech.style)}</span>` : ""}
+				${tech.famousFor ? `<span class="famous-tag">${escapeHtml(tech.famousFor)}</span>` : ""}
 			</div>
-			<div class="technique-details hidden" data-details-for="${tech.id}"></div>
-			<div class="technique-notes" data-notes-for="${tech.id}"></div>
+			<div class="technique-details hidden" data-details-for="${escapeHtml(tech.id)}"></div>
+			<div class="technique-notes" data-notes-for="${escapeHtml(tech.id)}"></div>
 		</div>
 	`;
 }
@@ -171,7 +171,7 @@ function toggleTechniqueDetails(card: HTMLElement, tech: Technique): void {
 			const counterNames = tech.counters
 				.map((cid) => {
 					const ct = currentData?.techniques.find((t) => t.id === cid);
-					return ct ? ct.name : cid;
+					return escapeHtml(ct ? ct.name : cid);
 				})
 				.join(", ");
 			detailsHTML += `<p class="detail-item"><strong>Counters:</strong> ${counterNames}</p>`;
@@ -181,13 +181,13 @@ function toggleTechniqueDetails(card: HTMLElement, tech: Technique): void {
 			const chainNames = tech.attackChains
 				.map((cid) => {
 					const ct = currentData?.techniques.find((t) => t.id === cid);
-					return ct ? ct.name : cid;
+					return escapeHtml(ct ? ct.name : cid);
 				})
 				.join(" → ");
 			detailsHTML += `<p class="detail-item"><strong>Attack chain:</strong> ${chainNames}</p>`;
 
 			if (onTechniqueClick) {
-				detailsHTML += `<button class="flow-chain-btn" data-chain='${JSON.stringify(tech.attackChains)}'>Show chain in flow mode</button>`;
+				detailsHTML += `<button class="flow-chain-btn">Show chain in flow mode</button>`;
 			}
 		}
 
@@ -227,10 +227,6 @@ function groupByType(techniques: Technique[]): Map<TechniqueType, Technique[]> {
 		map.set(tech.type, existing);
 	}
 	return map;
-}
-
-function capitalize(s: string): string {
-	return s.charAt(0).toUpperCase() + s.slice(1);
 }
 
 function pluralize(type: string): string {
