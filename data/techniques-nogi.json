@@ -10,14 +10,16 @@
     "difficulty": "advanced",
     "style": "offensive",
     "counters": [
-      "straight_ankle_lock",
-      "fifty_fifty_sweep"
+      "fifty_fifty_sweep",
+      "back_escape_to_guard",
+      "straight_ankle_lock"
     ],
     "famous_for": "Gordon Ryan",
     "video_keywords": "inside heel hook Danaher inside sankaku 411",
     "attack_chains": [
+      "toe_hold",
       "kneebar",
-      "toe_hold"
+      "outside_heel_hook"
     ]
   },
   {
@@ -31,12 +33,14 @@
     "difficulty": "advanced",
     "style": "offensive",
     "counters": [
-      "straight_ankle_lock",
-      "fifty_fifty_sweep"
+      "fifty_fifty_sweep",
+      "inside_heel_hook",
+      "straight_ankle_lock"
     ],
     "famous_for": "Gordon Ryan",
     "video_keywords": "outside heel hook Gordon Ryan ADCC",
     "attack_chains": [
+      "toe_hold",
       "inside_heel_hook",
       "kneebar"
     ]
@@ -44,7 +48,7 @@
   {
     "id": "inside_heel_hook_fifty_fifty",
     "name": "Inside Heel Hook from 50/50",
-    "description": "From 50/50 entanglement, secure the heel grip and rotate inward. Lachlan Giles' signature finish — used to submit three much larger opponents at ADCC 2019.",
+    "description": "From 50/50 entanglement, secure the heel grip and rotate inward. Lachlan Giles' signature finish \u2014 used to submit three much larger opponents at ADCC 2019.",
     "from_position": "fifty_fifty",
     "to_position": null,
     "type": "submission",
@@ -52,14 +56,15 @@
     "difficulty": "advanced",
     "style": "offensive",
     "counters": [
-      "straight_ankle_lock",
-      "fifty_fifty_sweep"
+      "fifty_fifty_sweep",
+      "straight_ankle_lock"
     ],
     "famous_for": "Lachlan Giles",
     "video_keywords": "Lachlan Giles heel hook 50/50 ADCC 2019",
     "attack_chains": [
+      "toe_hold",
       "kneebar",
-      "toe_hold"
+      "outside_heel_hook"
     ]
   },
   {
@@ -73,11 +78,13 @@
     "difficulty": "advanced",
     "style": "offensive",
     "counters": [
-      "straight_ankle_lock"
+      "straight_ankle_lock",
+      "kneebar"
     ],
     "famous_for": "Craig Jones",
     "video_keywords": "inside heel hook cross ashi saddle Danaher",
     "attack_chains": [
+      "toe_hold",
       "kneebar"
     ]
   },
@@ -92,6 +99,7 @@
     "difficulty": "advanced",
     "style": "offensive",
     "counters": [
+      "inside_heel_hook",
       "straight_ankle_lock"
     ],
     "famous_for": "Danaher System",
@@ -112,7 +120,8 @@
     "difficulty": "intermediate",
     "style": "offensive",
     "counters": [
-      "straight_ankle_lock"
+      "straight_ankle_lock",
+      "kneebar"
     ],
     "famous_for": "Danaher System",
     "video_keywords": "toe hold leg lock ashi garami",
@@ -193,13 +202,15 @@
     "style": "offensive",
     "counters": [
       "posture_in_closed_guard",
-      "rnc"
+      "rnc",
+      "back_take_from_turtle"
     ],
     "famous_for": "Marcelo Garcia",
     "video_keywords": "high elbow guillotine Marcelotine Danaher",
     "attack_chains": [
+      "anaconda_choke",
       "darce_choke",
-      "anaconda_choke"
+      "arm_in_guillotine"
     ]
   },
   {
@@ -213,13 +224,15 @@
     "difficulty": "intermediate",
     "style": "offensive",
     "counters": [
-      "posture_in_closed_guard"
+      "posture_in_closed_guard",
+      "back_take_from_turtle"
     ],
     "famous_for": "Danaher System",
     "video_keywords": "arm in guillotine Danaher front headlock",
     "attack_chains": [
-      "darce_choke",
-      "high_elbow_guillotine"
+      "high_elbow_guillotine",
+      "anaconda_choke",
+      "darce_choke"
     ]
   },
   {
@@ -233,14 +246,16 @@
     "difficulty": "intermediate",
     "style": "offensive",
     "counters": [
+      "side_control_shrimp_to_guard",
       "posture_in_closed_guard",
       "back_escape_to_guard"
     ],
     "famous_for": "Nicky Ryan",
     "video_keywords": "darce choke Danaher front headlock system",
     "attack_chains": [
+      "high_elbow_guillotine",
       "anaconda_choke",
-      "high_elbow_guillotine"
+      "arm_in_guillotine"
     ]
   },
   {
@@ -255,13 +270,15 @@
     "style": "offensive",
     "counters": [
       "posture_in_closed_guard",
-      "back_escape_to_guard"
+      "back_escape_to_guard",
+      "turtle_granby_roll"
     ],
     "famous_for": "Danaher System",
     "video_keywords": "anaconda choke front headlock Danaher",
     "attack_chains": [
+      "high_elbow_guillotine",
       "darce_choke",
-      "high_elbow_guillotine"
+      "arm_in_guillotine"
     ]
   },
   {
@@ -280,6 +297,7 @@
     "famous_for": "General",
     "video_keywords": "peruvian necktie front headlock submission",
     "attack_chains": [
+      "anaconda_choke",
       "darce_choke"
     ]
   },
@@ -299,7 +317,8 @@
     "famous_for": "Marcelo Garcia",
     "video_keywords": "north south choke Marcelo Garcia",
     "attack_chains": [
-      "kimura_north_south"
+      "kimura_north_south",
+      "arm_triangle_side_control"
     ]
   },
   {
@@ -313,12 +332,14 @@
     "difficulty": "intermediate",
     "style": "offensive",
     "counters": [
-      "mount_elbow_knee_escape"
+      "mount_elbow_knee_escape",
+      "mount_trap_and_roll"
     ],
     "famous_for": "Gordon Ryan",
     "video_keywords": "arm triangle mount Gordon Ryan",
     "attack_chains": [
       "armbar_from_mount",
+      "ezekiel_choke_nogi",
       "mounted_triangle"
     ]
   },
@@ -338,8 +359,9 @@
     "famous_for": "Gordon Ryan",
     "video_keywords": "arm triangle side control nogi BJJ",
     "attack_chains": [
-      "kimura_side_control",
-      "mount_transition_from_side"
+      "mount_transition_from_side",
+      "north_south_choke",
+      "kimura_side_control"
     ]
   },
   {
@@ -353,13 +375,14 @@
     "difficulty": "advanced",
     "style": "offensive",
     "counters": [
+      "mount_elbow_knee_escape",
       "mount_trap_and_roll"
     ],
     "famous_for": "Gordon Ryan",
     "video_keywords": "mounted triangle Gordon Ryan nogi",
     "attack_chains": [
-      "armbar_from_mount",
-      "arm_triangle_mount"
+      "arm_triangle_mount",
+      "armbar_from_mount"
     ]
   },
   {
@@ -379,7 +402,8 @@
     "video_keywords": "mandible strangle back control Gordon Ryan",
     "attack_chains": [
       "rnc",
-      "rear_triangle"
+      "rear_triangle",
+      "armbar_from_back"
     ]
   },
   {
@@ -399,6 +423,7 @@
     "video_keywords": "rear triangle ushiro sankaku Danaher back attack",
     "attack_chains": [
       "rnc",
+      "mandible_strangle",
       "armbar_from_back"
     ]
   },
@@ -419,6 +444,7 @@
     "video_keywords": "short choke back control nogi Danaher",
     "attack_chains": [
       "rnc",
+      "rear_triangle",
       "armbar_from_back"
     ]
   },
@@ -434,12 +460,14 @@
     "style": "offensive",
     "counters": [
       "side_control_shrimp_to_guard",
+      "half_guard_sweep_underhook",
       "inside_heel_hook"
     ],
     "famous_for": "Gordon Ryan",
     "video_keywords": "body lock pass Gordon Ryan nogi",
     "attack_chains": [
       "mount_transition_from_side",
+      "arm_triangle_side_control",
       "kimura_side_control"
     ]
   },
@@ -454,13 +482,15 @@
     "difficulty": "advanced",
     "style": "offensive",
     "counters": [
-      "side_control_shrimp_to_guard"
+      "side_control_shrimp_to_guard",
+      "mount_elbow_knee_escape"
     ],
     "famous_for": "Gordon Ryan",
     "video_keywords": "body lock pass mount Gordon Ryan",
     "attack_chains": [
       "arm_triangle_mount",
-      "armbar_from_mount"
+      "armbar_from_mount",
+      "mounted_triangle"
     ]
   },
   {
@@ -475,13 +505,15 @@
     "style": "offensive",
     "counters": [
       "half_guard_sweep_underhook",
+      "z_guard_sweep",
       "kimura_side_control"
     ],
     "famous_for": "Danaher System",
     "video_keywords": "knee cut pass nogi half guard Danaher",
     "attack_chains": [
-      "kimura_side_control",
-      "arm_triangle_side_control"
+      "arm_triangle_side_control",
+      "darce_choke_half_guard",
+      "kimura_side_control"
     ]
   },
   {
@@ -500,7 +532,8 @@
     "famous_for": "Danaher System",
     "video_keywords": "leg weave pass nogi Danaher guard passing",
     "attack_chains": [
-      "mount_transition_from_side"
+      "mount_transition_from_side",
+      "kimura_side_control"
     ]
   },
   {
@@ -540,7 +573,8 @@
     "famous_for": "Craig Jones",
     "video_keywords": "reverse triangle Craig Jones nogi",
     "attack_chains": [
-      "armbar_from_guard"
+      "armbar_from_guard",
+      "triangle_from_guard"
     ]
   },
   {
@@ -555,14 +589,16 @@
     "style": "offensive",
     "counters": [
       "posture_in_closed_guard",
-      "back_escape_to_guard"
+      "back_escape_to_guard",
+      "arm_drag_standing"
     ],
     "famous_for": "Nicky Ryan",
     "video_keywords": "snap down front headlock Nicky Ryan",
     "attack_chains": [
-      "high_elbow_guillotine",
+      "anaconda_choke",
       "darce_choke",
-      "anaconda_choke"
+      "back_take_from_turtle",
+      "high_elbow_guillotine"
     ]
   },
   {
@@ -581,7 +617,8 @@
     "famous_for": "Danaher System",
     "video_keywords": "Imanari roll leg lock entry nogi",
     "attack_chains": [
-      "inside_heel_hook"
+      "inside_heel_hook",
+      "kneebar"
     ]
   },
   {
@@ -600,8 +637,9 @@
     "famous_for": "Gordon Ryan",
     "video_keywords": "guard pull single leg X Gordon Ryan",
     "attack_chains": [
+      "slx_sweep",
       "inside_heel_hook",
-      "slx_sweep"
+      "slx_to_ashi_hierarchy"
     ]
   },
   {
@@ -615,12 +653,14 @@
     "difficulty": "advanced",
     "style": "offensive",
     "counters": [
-      "toreando_pass"
+      "toreando_pass",
+      "body_lock_pass"
     ],
     "famous_for": "Lachlan Giles",
     "video_keywords": "K guard 50/50 entry Lachlan Giles",
     "attack_chains": [
-      "inside_heel_hook_fifty_fifty"
+      "inside_heel_hook_fifty_fifty",
+      "kneebar"
     ]
   },
   {
@@ -639,7 +679,8 @@
     "famous_for": "Lachlan Giles",
     "video_keywords": "K guard backside 50/50 outside sankaku Lachlan Giles",
     "attack_chains": [
-      "inside_heel_hook"
+      "inside_heel_hook",
+      "outside_heel_hook"
     ]
   },
   {
@@ -653,12 +694,14 @@
     "difficulty": "advanced",
     "style": "offensive",
     "counters": [
-      "toreando_pass"
+      "toreando_pass",
+      "body_lock_pass"
     ],
     "famous_for": "Lachlan Giles",
     "video_keywords": "K guard back take Lachlan Giles",
     "attack_chains": [
-      "rnc"
+      "rnc",
+      "straight_jacket_system"
     ]
   },
   {
@@ -672,12 +715,15 @@
     "difficulty": "intermediate",
     "style": "offensive",
     "counters": [
-      "half_guard_to_deep_half"
+      "half_guard_to_deep_half",
+      "knee_cut_pass_nogi",
+      "body_lock_pass"
     ],
     "famous_for": "Craig Jones",
     "video_keywords": "Z guard to single leg X Craig Jones",
     "attack_chains": [
-      "inside_heel_hook"
+      "inside_heel_hook",
+      "slx_to_ashi_hierarchy"
     ]
   },
   {
@@ -711,11 +757,13 @@
     "difficulty": "advanced",
     "style": "offensive",
     "counters": [
-      "half_guard_to_deep_half"
+      "half_guard_to_deep_half",
+      "body_lock_pass"
     ],
     "famous_for": "Craig Jones",
     "video_keywords": "Z guard cross ashi heel hook Craig Jones",
     "attack_chains": [
+      "kneebar",
       "inside_heel_hook_saddle"
     ]
   },
@@ -730,12 +778,14 @@
     "difficulty": "intermediate",
     "style": "offensive",
     "counters": [
-      "guillotine_standing"
+      "guillotine_standing",
+      "body_lock_pass"
     ],
     "famous_for": "Nicky Ryan",
     "video_keywords": "sumi gaeshi butterfly guard nogi",
     "attack_chains": [
-      "arm_triangle_mount"
+      "arm_triangle_mount",
+      "snap_down_to_front_headlock"
     ]
   },
   {
@@ -754,6 +804,7 @@
     "famous_for": "Nicky Ryan",
     "video_keywords": "wrestle up series Nicky Ryan B-Team",
     "attack_chains": [
+      "single_leg_finish_to_side_control",
       "snap_down_to_front_headlock"
     ]
   },
@@ -773,7 +824,8 @@
     "famous_for": "Gordon Ryan",
     "video_keywords": "body triangle squeeze submission nogi",
     "attack_chains": [
-      "rnc"
+      "rnc",
+      "mandible_strangle"
     ]
   },
   {
@@ -793,8 +845,9 @@
     "video_keywords": "straight jacket system Danaher back attack",
     "attack_chains": [
       "rnc",
-      "armbar_from_back",
-      "rear_triangle"
+      "mandible_strangle",
+      "rear_triangle",
+      "armbar_from_back"
     ]
   },
   {
@@ -813,8 +866,9 @@
     "famous_for": "Lachlan Giles",
     "video_keywords": "half guard to K guard Lachlan Giles",
     "attack_chains": [
-      "k_guard_to_fifty_fifty",
-      "inside_heel_hook_fifty_fifty"
+      "k_guard_back_take",
+      "inside_heel_hook_fifty_fifty",
+      "k_guard_to_fifty_fifty"
     ]
   },
   {
@@ -828,13 +882,15 @@
     "difficulty": "intermediate",
     "style": "offensive",
     "counters": [
+      "mount_elbow_knee_escape",
       "mount_trap_and_roll"
     ],
     "famous_for": "Gordon Ryan",
     "video_keywords": "Ezekiel choke nogi mount Gordon Ryan",
     "attack_chains": [
       "arm_triangle_mount",
-      "armbar_from_mount"
+      "armbar_from_mount",
+      "mounted_triangle"
     ]
   },
   {
@@ -848,13 +904,15 @@
     "difficulty": "intermediate",
     "style": "offensive",
     "counters": [
+      "posture_in_closed_guard",
       "triangle_from_guard"
     ],
     "famous_for": "Craig Jones",
     "video_keywords": "kimura trap system Craig Jones half guard",
     "attack_chains": [
+      "triangle_from_guard",
       "inside_heel_hook",
-      "triangle_from_guard"
+      "z_guard_to_slx"
     ]
   },
   {
@@ -868,12 +926,14 @@
     "difficulty": "intermediate",
     "style": "offensive",
     "counters": [
+      "half_guard_sweep_underhook",
       "kimura_side_control"
     ],
     "famous_for": "Buchecha",
     "video_keywords": "darce choke half guard top nogi",
     "attack_chains": [
-      "knee_cut_pass_nogi"
+      "knee_cut_pass_nogi",
+      "body_lock_pass"
     ]
   },
   {
@@ -892,7 +952,9 @@
     "famous_for": "Danaher System",
     "video_keywords": "SLX ashi garami hierarchy Danaher leg locks",
     "attack_chains": [
-      "inside_heel_hook"
+      "toe_hold",
+      "inside_heel_hook",
+      "kneebar"
     ]
   },
   {
@@ -933,6 +995,188 @@
     "attack_chains": [
       "gogoplata",
       "triangle_from_guard"
+    ]
+  },
+  {
+    "id": "garrote_choke",
+    "name": "Garrote Choke",
+    "description": "From back control, another neck attack option in the Straight Jacket 2.0 dilemma set. Part of the triple threat with RNC and mandible strangle.",
+    "from_position": "back_control_hooks",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "back_escape_to_guard"
+    ],
+    "famous_for": "Gordon Ryan",
+    "video_keywords": "garrote choke back control Gordon Ryan Straight Jacket",
+    "attack_chains": [
+      "rnc",
+      "mandible_strangle",
+      "rear_triangle"
+    ]
+  },
+  {
+    "id": "z_guard_dlr_underhook_sweep",
+    "name": "Z-Guard DLR Underhook Sweep",
+    "description": "From Z-guard, thread the bottom hook to DLR position and use the DLR underhook to sweep. If stuffed, enter SLX for leg lock entries. Craig Jones' sweeps-first methodology.",
+    "from_position": "z_guard",
+    "to_position": "mount",
+    "type": "sweep",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "body_lock_pass"
+    ],
+    "famous_for": "Craig Jones",
+    "video_keywords": "Z guard DLR underhook sweep Craig Jones",
+    "attack_chains": [
+      "z_guard_to_slx",
+      "inside_heel_hook"
+    ]
+  },
+  {
+    "id": "z_guard_to_outside_ashi",
+    "name": "Z-Guard to Outside Ashi (Backside Heel Hook)",
+    "description": "From Z-guard, force opponent to react to sweep threat, then thread to outside ashi for the backside heel hook. Craig Jones' third major Z-guard leg lock entry.",
+    "from_position": "z_guard",
+    "to_position": "outside_ashi",
+    "type": "transition",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "body_lock_pass"
+    ],
+    "famous_for": "Craig Jones",
+    "video_keywords": "Z guard outside ashi backside heel hook Craig Jones",
+    "attack_chains": [
+      "outside_heel_hook",
+      "inside_heel_hook"
+    ]
+  },
+  {
+    "id": "k_guard_sweep",
+    "name": "K-Guard Sweep",
+    "description": "From K-guard, use the leg frame configuration to sweep the opponent to top position instead of entering leg entanglements.",
+    "from_position": "k_guard",
+    "to_position": "mount",
+    "type": "sweep",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "body_lock_pass"
+    ],
+    "famous_for": "Lachlan Giles",
+    "video_keywords": "K guard sweep top position Lachlan Giles",
+    "attack_chains": [
+      "body_lock_pass",
+      "arm_triangle_mount"
+    ]
+  },
+  {
+    "id": "body_lock_to_back",
+    "name": "Body Lock Pass to Back Take",
+    "description": "From body lock pass position, when opponent turns away to prevent the pass, follow them and take the back. Creates a pass/back take dilemma.",
+    "from_position": "headquarters",
+    "to_position": "back_control_hooks",
+    "type": "pass",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "half_guard_sweep_underhook"
+    ],
+    "famous_for": "Gordon Ryan",
+    "video_keywords": "body lock pass back take Gordon Ryan",
+    "attack_chains": [
+      "rnc",
+      "straight_jacket_system"
+    ]
+  },
+  {
+    "id": "toreando_pass_nogi",
+    "name": "Toreando Pass (No-Gi)",
+    "description": "No-gi version of the toreando using wrist/ankle control instead of pant grips. Part of Danaher's floating/dragging passing style.",
+    "from_position": "headquarters",
+    "to_position": "side_control",
+    "type": "pass",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "side_control_shrimp_to_guard"
+    ],
+    "famous_for": "Danaher System",
+    "video_keywords": "toreando pass nogi Danaher floating pass",
+    "attack_chains": [
+      "kimura_side_control",
+      "mount_transition_from_side"
+    ]
+  },
+  {
+    "id": "leg_drag_pass_nogi",
+    "name": "Leg Drag Pass (No-Gi)",
+    "description": "No-gi leg drag using ankle control to pin opponent's shin on your hamstring. Part of the Danaher floating/dragging passing system.",
+    "from_position": "headquarters",
+    "to_position": "side_control",
+    "type": "pass",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "side_control_shrimp_to_guard"
+    ],
+    "famous_for": "Danaher System",
+    "video_keywords": "leg drag pass nogi Danaher system",
+    "attack_chains": [
+      "mount_transition_from_side",
+      "back_take_from_side"
+    ]
+  },
+  {
+    "id": "japanese_necktie",
+    "name": "Japanese Necktie",
+    "description": "Head and arm control variation from front headlock using leg pressure. Part of the Danaher front headlock submission family.",
+    "from_position": "top_turtle",
+    "to_position": null,
+    "type": "submission",
+    "gi_nogi": "nogi_only",
+    "difficulty": "advanced",
+    "style": "offensive",
+    "counters": [
+      "turtle_granby_roll"
+    ],
+    "famous_for": "Nicky Ryan",
+    "video_keywords": "japanese necktie front headlock nogi",
+    "attack_chains": [
+      "darce_choke",
+      "anaconda_choke",
+      "high_elbow_guillotine"
+    ]
+  },
+  {
+    "id": "deep_half_to_slx",
+    "name": "Deep Half to Single Leg X Transition",
+    "description": "From deep half guard, transition to single leg X to enter leg entanglements. Part of Lachlan Giles' pathway from half guard to heel hooks.",
+    "from_position": "deep_half",
+    "to_position": "single_leg_x",
+    "type": "transition",
+    "gi_nogi": "nogi_only",
+    "difficulty": "intermediate",
+    "style": "offensive",
+    "counters": [
+      "body_lock_pass"
+    ],
+    "famous_for": "Lachlan Giles",
+    "video_keywords": "deep half to SLX Lachlan Giles leg locks",
+    "attack_chains": [
+      "slx_to_ashi_hierarchy",
+      "inside_heel_hook"
     ]
   }
 ]

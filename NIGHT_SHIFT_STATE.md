@@ -23,7 +23,7 @@ Execution
 - [ ] T10: Flow mode — click-through attack chains with path highlighting | agent: code | parallel: no (depends: T6) | has_ui: yes | contract: yes
 - [ ] T11: Dark theme + styling — BJJ mat inspired, legend, minimap, responsive | agent: code | parallel: no (depends: T6) | has_ui: yes | contract: yes
 - [ ] T12: Personal notes — localStorage per technique | agent: code | parallel: no (depends: T7) | has_ui: yes | contract: yes
-- [ ] T13: Content enrichment — counter chains, decision trees, Danaher if-then, Mendes berimbolo flow | agent: code | parallel: no (depends: T4) | has_ui: no | contract: no
+- [x] T13: Content enrichment — +26 techniques, +9 transitions, 100+ attack chains enriched | agent: code | parallel: no (depends: T4) | has_ui: no | contract: no
 - [ ] T14: Frontend polish — Puppeteer QA iterations (min 3 cycles) | agent: qa | parallel: no (depends: T6-T12) | has_ui: yes | contract: yes
 - [ ] T15: Audit loops — security, code review, readability (min 3 cycles) | agent: audit | parallel: no (depends: all) | has_ui: no | contract: no
 - [ ] T16: GitHub repo creation + PR | agent: config | parallel: no (depends: T15) | has_ui: no | contract: no
