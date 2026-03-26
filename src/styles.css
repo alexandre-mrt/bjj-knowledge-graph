@@ -221,6 +221,41 @@ body {
 	white-space: nowrap;
 }
 
+/* === View Switcher === */
+.view-switcher {
+	display: flex;
+	border: 1px solid var(--primary);
+	border-radius: 4px;
+	overflow: hidden;
+	margin-left: auto;
+}
+
+.view-btn {
+	background: transparent;
+	border: none;
+	color: var(--text-muted);
+	padding: 4px 12px;
+	font-size: 12px;
+	cursor: pointer;
+	transition: background-color 0.1s, color 0.1s;
+	white-space: nowrap;
+}
+
+.view-btn.active {
+	background: var(--primary);
+	color: var(--text);
+}
+
+.view-btn:hover {
+	color: var(--text);
+}
+
+/* === Graph Controls (visible only in graph view) === */
+.graph-controls {
+	display: flex;
+	gap: 6px;
+}
+
 /* === Toolbar Buttons === */
 .toolbar-actions {
 	display: flex;
@@ -951,6 +986,67 @@ body {
 
 #sidebar::-webkit-scrollbar-thumb:hover {
 	background: #1a4a8a;
+}
+
+/* === List View === */
+.list-view {
+	width: 100%;
+	height: 100%;
+	padding: 60px 24px 24px;
+	overflow-y: auto;
+}
+
+.list-view table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 13px;
+}
+
+.list-view thead {
+	position: sticky;
+	top: 0;
+	z-index: 2;
+}
+
+.list-view th {
+	background: var(--surface);
+	color: var(--text-muted);
+	font-size: 11px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+	padding: 10px 12px;
+	text-align: left;
+	cursor: pointer;
+	user-select: none;
+	border-bottom: 1px solid var(--primary);
+	white-space: nowrap;
+	transition: color 0.15s;
+}
+
+.list-view th:hover {
+	color: var(--text);
+}
+
+.sort-indicator {
+	color: var(--accent);
+	font-size: 10px;
+}
+
+.list-view td {
+	padding: 8px 12px;
+	color: var(--text);
+	border-bottom: 1px solid rgba(15, 52, 96, 0.3);
+	vertical-align: middle;
+}
+
+.list-view tbody tr {
+	cursor: pointer;
+	transition: background-color 0.1s;
+}
+
+.list-view tbody tr:hover {
+	background: rgba(15, 52, 96, 0.4);
 }
 
 /* === Responsive === */
