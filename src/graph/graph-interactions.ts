@@ -91,8 +91,7 @@ export function setupNodeHover(state: GraphState): void {
 					);
 					linkElements
 						.attr("stroke-opacity", (l: GraphLink) =>
-							(l.source as GraphNode).id === selectedId ||
-							(l.target as GraphNode).id === selectedId
+							(l.source as GraphNode).id === selectedId || (l.target as GraphNode).id === selectedId
 								? 1
 								: 0.03,
 						)
