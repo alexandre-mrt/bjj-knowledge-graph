@@ -8,7 +8,7 @@
 NIGHT_SHIFT_ENRICHED_SPEC.md
 
 ### Current Phase
-Execution
+Audit
 
 ### Tasks
 - [x] T1: Install Supabase CLI + init project | DONE
@@ -19,19 +19,18 @@ Execution
 - [x] T6: Supabase schema + client setup | DONE — migration + client + auth + sync modules
 - [x] T7: View switcher + List view | DONE — view-switcher.ts + list-view.ts + toolbar update
 - [x] T8: Tree view | DONE — 4-level collapsible hierarchy
-- [ ] T9: Card gallery view | IN PROGRESS — agent running
-- [ ] T10: Learning engine (mark learned, prerequisites, suggestions) | IN PROGRESS — agent running
-- [ ] T2-DATA: Integrate all research data into JSON files | IN PROGRESS — agent running
-- [ ] T11: Learning UI (progress panel, suggestion panel, learned toggles) | PENDING — depends: T10
-- [ ] T12: Supabase auth (optional login) + sync layer | PENDING — depends: T6
-- [ ] T13: Integration: connect learning store to Supabase sync | PENDING — depends: T10, T12
-- [ ] T14: Audit loops (security + code review + QA) | PENDING — depends: all above
+- [x] T9: Card gallery view | DONE — responsive grid grouped by position
+- [x] T10: Learning engine (mark learned, prerequisites, suggestions) | DONE — learning-store + learning-engine + prerequisites
+- [x] T11: Learning UI (progress panel, suggestion panel, learned toggles) | DONE — learning-panel.ts + sidebar toggles
+- [x] T12: Supabase auth (optional login) + sync layer | DONE — auth-ui.ts + sync-manager.ts
+- [x] T13: Integration: connect learning store to Supabase sync | DONE — included in T12
+- [ ] T14: Audit loops (security + code review + QA) | IN PROGRESS
 
 ### Last Checkpoint
-Commit after merging tree-view + supabase + list-view
+7200b46 — feat: add auth UI with optional login and cloud sync
 
 ### Last Validation
-Build: PASS (589 modules, 113 kB JS) | Tests: N/A | Lint: N/A
+Build: PASS (641 modules, 137 kB JS, 24 kB CSS) | Tests: N/A | Lint: PASS
 
 ### Last QA
 Feature: N/A | Score: N/A | Verdict: N/A | Iterations: 0
@@ -44,3 +43,8 @@ Feature: N/A | Score: N/A | Verdict: N/A | Iterations: 0
 - T6: Supabase schema + client + auth + sync created
 - T7: View switcher + list view with sortable table
 - T8: Tree view with 4-level collapsible hierarchy
+- T9: Card gallery view with responsive grid
+- T10: Learning engine (store + engine + prerequisites)
+- T11: Learning UI (progress panel + sidebar learned toggles)
+- T12: Auth UI (optional login + sync manager)
+- View switcher wired: tree and card views connected (no more placeholders)
