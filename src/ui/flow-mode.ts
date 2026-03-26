@@ -147,11 +147,16 @@ function updateFlowPanel(): void {
 				<span class="flow-type-tag">${current.type}</span>
 			</div>
 			<div class="flow-position-info">
-				From: ${current.fromPosition}
-				${current.toPosition ? ` → To: ${current.toPosition}` : ""}
+				From: ${positionName(current.fromPosition)}
+				${current.toPosition ? ` → To: ${positionName(current.toPosition)}` : ""}
 			</div>
 		`;
 	}
+}
+
+function positionName(id: string): string {
+	const pos = data?.positions.find((p) => p.id === id);
+	return pos ? pos.name : id.replace(/_/g, " ");
 }
 
 export function isFlowModeActive(): boolean {
