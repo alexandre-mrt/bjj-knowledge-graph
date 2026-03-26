@@ -74,3 +74,19 @@ The following techniques in `research/videos-gi.json` do not have a dedicated Yo
 - Counter references mapped to closest offensive techniques (no dedicated defensive entries yet)
 - Gi/No-Gi borderline cases documented (berimbolo, kiss of the dragon, etc.)
 - Edge hover tooltip and node drag not verifiable via Puppeteer automation
+
+### QA: Edge Tooltip Interaction Untestable via Automation
+- **Iteration**: QA-1
+- **File**: src/graph/graph-interactions.ts:87-121
+- **What I needed**: Verify edge hover tooltip shows full technique list visually
+- **What I did**: Code review confirms tooltip HTML is set with opacity 1 on mouseenter. Programmatic dispatch showed correct HTML content but opacity stayed 0, likely because D3 event handlers need native browser events (not synthetic MouseEvent). Code logic is correct.
+- **Confidence**: MEDIUM
+- **User action needed**: Manually hover over an edge in the browser to verify tooltip appears with technique names
+
+### QA: CSP Blocks YouTube Content (Critical Bug)
+- **Iteration**: QA-1
+- **File**: src/index.html:6
+- **What I needed**: YouTube thumbnails and iframe embeds to load
+- **What I did**: Identified CSP meta tag missing img-src and frame-src directives for YouTube domains. All 181 technique video thumbnails are broken.
+- **Confidence**: HIGH
+- **User action needed**: Fix CSP to include `img-src 'self' https://img.youtube.com; frame-src https://www.youtube.com;`
