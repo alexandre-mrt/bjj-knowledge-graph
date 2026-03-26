@@ -8,6 +8,34 @@ const DIFFICULTY_COLORS: Record<string, string> = {
 	advanced: "#ef4444",
 };
 
+function extractYouTubeVideoId(url: string): string | null {
+	try {
+		const parsed = new URL(url);
+		const vParam = parsed.searchParams.get("v");
+		if (vParam) return vParam;
+		// Handle youtu.be short links
+		if (parsed.hostname === "youtu.be") return parsed.pathname.slice(1);
+		// Handle /embed/ URLs
+		const embedMatch = parsed.pathname.match(/\/embed\/([^/?]+)/);
+		if (embedMatch) return embedMatch[1];
+	} catch {
+		return null;
+	}
+	return null;
+}
+
+function extractYouTubeTimestamp(url: string): number {
+	try {
+		const parsed = new URL(url);
+		const t = parsed.searchParams.get("t");
+		if (!t) return 0;
+		// Handle "123s" or "123" format
+		return Number.parseInt(t.replace(/s$/, ""), 10) || 0;
+	} catch {
+		return 0;
+	}
+}
+
 const TYPE_ORDER: TechniqueType[] = [
 	"submission",
 	"sweep",
@@ -116,6 +144,44 @@ function buildSidebarHTML(position: Position, techniques: Technique[]): string {
 	return html;
 }
 
+function buildVideoThumbnail(tech: Technique): string {
+	if (!tech.videoUrl) return "";
+	const videoId = extractYouTubeVideoId(tech.videoUrl);
+	if (!videoId) return "";
+
+	const thumbUrl = `https://img.youtube.com/vi/${encodeURIComponent(videoId)}/mqdefault.jpg`;
+	return `
+		<div class="video-thumbnail">
+			<img src="${escapeHtml(thumbUrl)}" alt="Video" loading="lazy" />
+			<span class="video-play-overlay">&#9654;</span>
+		</div>
+	`;
+}
+
+function buildVideoPlayer(tech: Technique): string {
+	if (!tech.videoUrl) return "";
+	const videoId = extractYouTubeVideoId(tech.videoUrl);
+	if (!videoId) return "";
+
+	const timestamp = extractYouTubeTimestamp(tech.videoUrl);
+	const embedUrl = `https://www.youtube.com/embed/${encodeURIComponent(videoId)}?start=${timestamp}&autoplay=0`;
+
+	return `
+		<div class="video-player">
+			<div class="video-player-loading">Loading video...</div>
+			<iframe
+				src="${escapeHtml(embedUrl)}"
+				allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+				allowfullscreen
+				loading="lazy"
+			></iframe>
+			<a class="video-youtube-link" href="${escapeHtml(tech.videoUrl)}" target="_blank" rel="noopener noreferrer">
+				Open in YouTube &#8599;
+			</a>
+		</div>
+	`;
+}
+
 function buildTechniqueCard(tech: Technique, hasNote: boolean): string {
 	const diffColor = DIFFICULTY_COLORS[tech.difficulty ?? ""] ?? THEME.textMuted;
 	const giTag = tech.gi && tech.noGi ? "Universal" : tech.gi ? "Gi" : "No-Gi";
@@ -125,6 +191,7 @@ function buildTechniqueCard(tech: Technique, hasNote: boolean): string {
 			<div class="technique-header">
 				<span class="technique-name">${escapeHtml(tech.name)}</span>
 				${hasNote ? '<span class="note-badge" title="Has notes">&#128221;</span>' : ""}
+				${buildVideoThumbnail(tech)}
 			</div>
 			<p class="technique-desc">${escapeHtml(tech.description ?? "")}</p>
 			<div class="technique-tags">
@@ -164,8 +231,8 @@ function toggleTechniqueDetails(card: HTMLElement, tech: Technique): void {
 	const isHidden = detailsEl.classList.contains("hidden");
 
 	if (isHidden) {
-		// Build details content
-		let detailsHTML = "";
+		// Build details content — video player first (lazy: only on expand)
+		let detailsHTML = buildVideoPlayer(tech);
 
 		if (tech.counters && tech.counters.length > 0) {
 			const counterNames = tech.counters
