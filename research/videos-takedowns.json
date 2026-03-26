@@ -1,0 +1,428 @@
+[
+	{
+		"technique_id": "seoi_nage",
+		"video_url": "https://www.youtube.com/watch?v=ey3VCTdxBYU",
+		"video_title": "Judo for BJJ: Mastering Ippon Seoi Nage while Protecting Your Back",
+		"channel": "Submission Searcher"
+	},
+	{
+		"technique_id": "drop_seoi_nage",
+		"video_url": "https://www.youtube.com/watch?v=lLCclqPQ5L8",
+		"video_title": "In-Depth Analysis of the Korean Seoi Nage Technique",
+		"channel": "Submission Searcher"
+	},
+	{
+		"technique_id": "morote_seoi_nage",
+		"video_url": "https://www.youtube.com/watch?v=h_YEQcmhuGo",
+		"video_title": "Double Lapel Shoulder Throw - Judo Technique",
+		"channel": "Submission Searcher"
+	},
+	{
+		"technique_id": "kata_guruma",
+		"video_url": "https://www.youtube.com/watch?v=HeBUhlP9S0U",
+		"video_title": "Master the Insane Single Leg Counter Technique (Harai Goshi / Kata Guruma) with Aznaur Tavaev",
+		"channel": "Submission Searcher"
+	},
+	{
+		"technique_id": "tai_otoshi",
+		"video_url": "https://www.youtube.com/watch?v=GKf9DqysO0k",
+		"video_title": "6 Styles of Tai Otoshi - Comprehensive Training Video",
+		"channel": "G. Spinks"
+	},
+	{
+		"technique_id": "o_goshi",
+		"video_url": "https://www.youtube.com/watch?v=XGAIodAr6VQ",
+		"video_title": "Getting Started with Ogoshi: Set ups and Fundamentals",
+		"channel": "Submission Searcher"
+	},
+	{
+		"technique_id": "harai_goshi",
+		"video_url": "https://www.youtube.com/watch?v=hDhLjnI1l44",
+		"video_title": "12 Essential Harai Goshi Setups taught by Matt D'Aquino",
+		"channel": "Beyond Grappling"
+	},
+	{
+		"technique_id": "uchi_mata",
+		"video_url": "https://www.youtube.com/watch?v=XBYFsesDNm4",
+		"video_title": "Uchi Mata Throw - Fundamental Technique for BJJ",
+		"channel": "BJJ World"
+	},
+	{
+		"technique_id": "uchi_mata_no_gi",
+		"video_url": "https://www.youtube.com/watch?v=XQ4IHMy0eNY",
+		"video_title": "No-Gi Uchi Mata Technique Application",
+		"channel": "BJJ World"
+	},
+	{
+		"technique_id": "koshi_guruma",
+		"video_url": "https://www.youtube.com/watch?v=7KyOO-3kgHQ",
+		"video_title": "Koshi-Guruma (Hip Wheel) Technique: Step-by-Step Guide",
+		"channel": "Submission Searcher"
+	},
+	{
+		"technique_id": "osoto_gari",
+		"video_url": "https://www.youtube.com/watch?v=FId-hEf-4vM",
+		"video_title": "Osoto Gari Takedown in Brazilian Jiu-Jitsu and Judo",
+		"channel": "Submission Searcher"
+	},
+	{
+		"technique_id": "ouchi_gari",
+		"video_url": "https://www.youtube.com/watch?v=mo-3UbB6jdc",
+		"video_title": "Ouchi Gari Technique Fundamentals for BJJ",
+		"channel": "BJJ World"
+	},
+	{
+		"technique_id": "kouchi_gari",
+		"video_url": "https://www.youtube.com/watch?v=igBN0Ef-FNE",
+		"video_title": "Mastering the Basic Footsweep in BJJ - De Ashi Harai / Kouchi Gari / Advancing Footsweep",
+		"channel": "Submission Searcher"
+	},
+	{
+		"technique_id": "de_ashi_barai",
+		"video_url": "https://www.youtube.com/watch?v=hrzZDEWFsws",
+		"video_title": "De Ashi Barai: The Ultimate Forward Foot Sweep for BJJ",
+		"channel": "Submission Searcher"
+	},
+	{
+		"technique_id": "sasae_tsurikomi_ashi",
+		"video_url": "https://www.youtube.com/watch?v=gyaGsrq1Pt0",
+		"video_title": "Mastering the Okuri Ashi Barai Foot Sweep for NoGi Judo in MMA and BJJ",
+		"channel": "Submission Searcher"
+	},
+	{
+		"technique_id": "kosoto_gari",
+		"video_url": "https://www.youtube.com/watch?v=a0uRf5nj1gg",
+		"video_title": "NoGi Judo Foot Sweep - High Percentage Low Risk Throw for BJJ MMA",
+		"channel": "Submission Searcher"
+	},
+	{
+		"technique_id": "tomoe_nage",
+		"video_url": "https://www.youtube.com/watch?v=fSrLM4eA1Yo",
+		"video_title": "Sumi Gaeshi / Tomoe Nage to Mount - BJJ Sacrifice Throw",
+		"channel": "BJJ World"
+	},
+	{
+		"technique_id": "sumi_gaeshi",
+		"video_url": "https://www.youtube.com/watch?v=VFbUih8C-Lk",
+		"video_title": "The Shoulder Crunch Sumi Gaeshi Sweep From Butterfly Guard by Gordon Ryan",
+		"channel": "BJJ Fanatics"
+	},
+	{
+		"technique_id": "tani_otoshi",
+		"video_url": "https://www.youtube.com/watch?v=UNBFtZS0IEA",
+		"video_title": "Valley Drop Judo Technique: Tani Otoshi",
+		"channel": "Submission Searcher"
+	},
+	{
+		"technique_id": "tani_otoshi_counter",
+		"video_url": "https://www.youtube.com/watch?v=z54ZNWCBTtI",
+		"video_title": "Counter to Single Leg Takedown: Modified Tani Otoshi (Valley Drop) Technique",
+		"channel": "Submission Searcher"
+	},
+	{
+		"technique_id": "high_crotch_single_leg",
+		"video_url": "https://www.youtube.com/watch?v=b_9lp1ivs20",
+		"video_title": "High Percentage Single Leg Entries by Andre Galvao",
+		"channel": "BJJ Fanatics"
+	},
+	{
+		"technique_id": "low_single_leg",
+		"video_url": "https://www.youtube.com/watch?v=dl_SvwPfpDc",
+		"video_title": "THE BEST SINGLE LEG TO LEARN! #wrestling",
+		"channel": "Keenan Cornelius"
+	},
+	{
+		"technique_id": "outside_single_leg",
+		"video_url": "https://www.youtube.com/watch?v=s3Mm2PcqwpE",
+		"video_title": "Mastering the Single Leg Takedown - Comprehensive Techniques and Effective Defenses",
+		"channel": "Talgat Ilyasov"
+	},
+	{
+		"technique_id": "single_leg_run_the_pipe",
+		"video_url": "https://www.youtube.com/watch?v=GAiil1rK5vc",
+		"video_title": "Single Leg Takedown with ANDRE GALVAO",
+		"channel": "Andre Galvao"
+	},
+	{
+		"technique_id": "single_leg_finish_dump",
+		"video_url": "https://www.youtube.com/watch?v=4HBVdF5AXc0",
+		"video_title": "The Best Single Leg Takedown For Brazilian Jiu Jitsu by Andre Galvao",
+		"channel": "BJJ Fanatics"
+	},
+	{
+		"technique_id": "blast_double_leg",
+		"video_url": "https://www.youtube.com/watch?v=tm_TQ3_gTnA",
+		"video_title": "The Ultimate Double Leg Takedown for MMA, Sambo, and BJJ",
+		"channel": "IVAN VASYLCHUK. SAMBO ACADEMY."
+	},
+	{
+		"technique_id": "penetration_step_double",
+		"video_url": "https://www.youtube.com/watch?v=NbyPO2WMH98",
+		"video_title": "Wrestling For BJJ - Single Leg Series - Double Or Single Leg - John Marsh",
+		"channel": "BJJ Fanatics"
+	},
+	{
+		"technique_id": "ankle_pick",
+		"video_url": "https://www.youtube.com/watch?v=KzEoF49h-Ic",
+		"video_title": "Ankle Pick Takedown Variations and Finishing Techniques",
+		"channel": "BJJ World"
+	},
+	{
+		"technique_id": "duck_under",
+		"video_url": "https://www.youtube.com/watch?v=iiQBThKwk2c",
+		"video_title": "3 Takedowns from Underhook",
+		"channel": "Ryan Juliano"
+	},
+	{
+		"technique_id": "slide_by",
+		"video_url": "https://www.youtube.com/watch?v=DHBGxJfla2Y",
+		"video_title": "Wrestle-Jitsu: Over Under to Single Leg TAKEDOWN!",
+		"channel": "Adam Powell"
+	},
+	{
+		"technique_id": "snap_down_front_headlock",
+		"video_url": "https://www.youtube.com/watch?v=-PHacGnUcRA",
+		"video_title": "Snap Down Technique - Basic Fundamentals",
+		"channel": "BJJ World"
+	},
+	{
+		"technique_id": "snap_down_guillotine",
+		"video_url": "https://www.youtube.com/watch?v=FMsjyc9OL_s",
+		"video_title": "Snap Down to Guillotine Choke Submission",
+		"channel": "BJJ World"
+	},
+	{
+		"technique_id": "snap_down_russian_tie",
+		"video_url": "https://www.youtube.com/watch?v=krMuiccy_dQ",
+		"video_title": "No-Gi Snap Down to Russian Tie Snap Combination",
+		"channel": "BJJ World"
+	},
+	{
+		"technique_id": "snap_down_ankle_pick",
+		"video_url": "https://www.youtube.com/watch?v=BinXUNgGTHE",
+		"video_title": "Gi Snap Down to Ankle Pick Technique",
+		"channel": "BJJ World"
+	},
+	{
+		"technique_id": "body_lock_takedown",
+		"video_url": "https://www.youtube.com/watch?v=3lKdVSdcSgU",
+		"video_title": "Front Bodylock Takedown",
+		"channel": "BJJ World"
+	},
+	{
+		"technique_id": "body_lock_back_finish",
+		"video_url": "https://www.youtube.com/watch?v=AigpFh-yDkk",
+		"video_title": "Bodylock Takedown - Back Finish",
+		"channel": "BJJ World"
+	},
+	{
+		"technique_id": "body_lock_pass",
+		"video_url": "https://www.youtube.com/watch?v=r-FNcolHsg4",
+		"video_title": "Learn How To Do The Perfect Jiu Jitsu Body Lock Pass by Gordon Ryan",
+		"channel": "BJJ Tips"
+	},
+	{
+		"technique_id": "body_lock_self_defense",
+		"video_url": "https://www.youtube.com/watch?v=xagOTpxeliE",
+		"video_title": "Body Lock Takedown by Tim Kennedy",
+		"channel": "BJJEE"
+	},
+	{
+		"technique_id": "body_lock_knee_sweep",
+		"video_url": "https://www.youtube.com/watch?v=NW4r-spF1Zs",
+		"video_title": "John Danaher Demonstrates a Body Lock Takedown Knee Sweep Variation",
+		"channel": "BJJEE"
+	},
+	{
+		"technique_id": "russian_tie_series",
+		"video_url": "https://www.youtube.com/watch?v=-BcOLgsS-lM",
+		"video_title": "2 on 1 Takedown: Russian Tie Takedown and Submission Techniques",
+		"channel": "BJJ JOE"
+	},
+	{
+		"technique_id": "russian_tie_back_take",
+		"video_url": "https://www.youtube.com/watch?v=x1CMGEhDPOE",
+		"video_title": "Russian Tie Back Take - Shovel Step",
+		"channel": "Submission Searcher"
+	},
+	{
+		"technique_id": "russian_tie_throw",
+		"video_url": "https://www.youtube.com/watch?v=P6L-vyz3QV4",
+		"video_title": "Russian Tie Throw Away Takedown Tutorial for BJJ",
+		"channel": "Submission Searcher"
+	},
+	{
+		"technique_id": "russian_tie_elite",
+		"video_url": "https://www.youtube.com/watch?v=pTbiUDyFDQE",
+		"video_title": "How Elite Wrestlers use the Russian Tie for BJJ / MMA",
+		"channel": "BJJ World"
+	},
+	{
+		"technique_id": "arm_drag_back_take",
+		"video_url": "https://www.youtube.com/watch?v=N2RX5xQ56r8",
+		"video_title": "Marcelo Garcia - Arm Drag into Double Leg Takedown",
+		"channel": "BJJ World"
+	},
+	{
+		"technique_id": "arm_drag_butterfly",
+		"video_url": "https://www.youtube.com/watch?v=sgwt7hDci3g",
+		"video_title": "Arm Drag from Butterfly Guard - Marcelo Garcia",
+		"channel": "Grapplearts"
+	},
+	{
+		"technique_id": "arm_drag_back_position",
+		"video_url": "https://www.youtube.com/watch?v=SCAMzOtbe4E",
+		"video_title": "Arm Drag to the Back Position",
+		"channel": "BJJ World"
+	},
+	{
+		"technique_id": "arm_drag_single_leg",
+		"video_url": "https://www.youtube.com/watch?v=eFRDsBeHfr4",
+		"video_title": "Gordon Ryan's Flow - Arm Drag to Single Leg Finish",
+		"channel": "BJJ University"
+	},
+	{
+		"technique_id": "high_crotch_to_double_leg",
+		"video_url": "https://www.youtube.com/watch?v=54OOjNH-uXs",
+		"video_title": "2 on 1 Trap To The Single Leg by Dan Vallimont",
+		"channel": "BJJ Fanatics"
+	},
+	{
+		"technique_id": "front_headlock_guillotine",
+		"video_url": "https://www.youtube.com/watch?v=8hzRbpUfawY",
+		"video_title": "Incredible Front Headlock Attacks by Gordon Ryan",
+		"channel": "BJJ Tips"
+	},
+	{
+		"technique_id": "front_headlock_go_behind",
+		"video_url": "https://www.youtube.com/watch?v=Cwp2Q0angjc",
+		"video_title": "Stop Getting Taken Down: Gordon Ryan's Standing Basics Every BJJ Athlete Needs",
+		"channel": "BJJ Tips"
+	},
+	{
+		"technique_id": "guard_pull",
+		"video_url": "https://www.youtube.com/watch?v=gFVW-iFfpQw",
+		"video_title": "Underhook Dilemma - Guard Pull vs Takedown",
+		"channel": "George Stokvis"
+	},
+	{
+		"technique_id": "collar_drag",
+		"video_url": "https://www.youtube.com/watch?v=aO_A3Tq22m8",
+		"video_title": "Lapel Drag Takedown (Collar Drag) - BJJ Technique",
+		"channel": "BJJ World"
+	},
+	{
+		"technique_id": "imanari_roll",
+		"video_url": "https://www.youtube.com/watch?v=22WhO6ejZtY",
+		"video_title": "The Ultimate Guide to Mastering the Flying Armbar / Imanari Roll in Nogi Jiu Jitsu BJJ",
+		"channel": "Eat Films"
+	},
+	{
+		"technique_id": "tomoe_nage_armbar",
+		"video_url": "https://www.youtube.com/watch?v=FaAheVVrg-g",
+		"video_title": "The Ultimate Guide to Mastering the Flying Arm Bar",
+		"channel": "Shintaro Higashi"
+	},
+	{
+		"technique_id": "flying_triangle",
+		"video_url": "https://www.youtube.com/watch?v=astW1NvfOzI",
+		"video_title": "The Best Flying Triangle: A Guide to the Slickest",
+		"channel": "Submission Searcher"
+	},
+	{
+		"technique_id": "flying_triangle_ortega",
+		"video_url": "https://www.youtube.com/watch?v=wZbWxIx-rHo",
+		"video_title": "Brian T-City Ortega Presents The Flying Triangle",
+		"channel": "Submission Searcher"
+	},
+	{
+		"technique_id": "marcelo_garcia_arm_drag",
+		"video_url": "https://www.youtube.com/watch?v=VreFo52HzPY",
+		"video_title": "Marcelo Garcia Arm Drag Technique Mastery",
+		"channel": "Grapplearts"
+	},
+	{
+		"technique_id": "foot_sweep_de_ashi_barai_drills",
+		"video_url": "https://www.youtube.com/watch?v=94CEb7_h2LI",
+		"video_title": "DE ASHI BARAI: JUDO Advancing Foot Sweep - Line and Circle Drill",
+		"channel": "Submission Searcher"
+	},
+	{
+		"technique_id": "foot_sweep_no_gi",
+		"video_url": "https://www.youtube.com/watch?v=e3zWavZtMBU",
+		"video_title": "No-Gi Advanced Foot Sweep: De Ashi Barai",
+		"channel": "Submission Searcher"
+	},
+	{
+		"technique_id": "harai_goshi_no_gi",
+		"video_url": "https://www.youtube.com/watch?v=NPpT8S_5lss",
+		"video_title": "How to Perform a NO Gi Judo Harai Goshi Off Duck Under",
+		"channel": "Submission Searcher"
+	},
+	{
+		"technique_id": "o_goshi_no_gi",
+		"video_url": "https://www.youtube.com/watch?v=ZcJ8Im2oFBk",
+		"video_title": "Hip Throw: No Gi O-Goshi in Brazilian Jiu-Jitsu",
+		"channel": "MRJJA"
+	},
+	{
+		"technique_id": "o_goshi_sambo",
+		"video_url": "https://www.youtube.com/watch?v=6anVc3XKcfg",
+		"video_title": "Hip Throw: O-goshi - Top 30 Takedowns from Sambo Academy",
+		"channel": "Sambo Academy"
+	},
+	{
+		"technique_id": "sumi_gaeshi_standing",
+		"video_url": "https://www.youtube.com/watch?v=gJy-Gw4cJto",
+		"video_title": "Sumi Gaeshi Single-Leg Counter",
+		"channel": "BJJ World"
+	},
+	{
+		"technique_id": "sumi_gaeshi_closed_guard",
+		"video_url": "https://www.youtube.com/watch?v=bJxTjsNeScM",
+		"video_title": "Closed Guard Sumi Gaeshi",
+		"channel": "BJJ World"
+	},
+	{
+		"technique_id": "ankle_pick_marcelo_garcia",
+		"video_url": "https://www.youtube.com/watch?v=MCt2a-mj530",
+		"video_title": "Marcelo Garcia's Ankle Pick Variation",
+		"channel": "BJJ World"
+	},
+	{
+		"technique_id": "ankle_pick_fake_guard_pull",
+		"video_url": "https://www.youtube.com/watch?v=NCVMmlxQaRw",
+		"video_title": "Fake Guard Pull to Ankle Pick Transition",
+		"channel": "BJJ World"
+	},
+	{
+		"technique_id": "snap_down_double_leg",
+		"video_url": "https://www.youtube.com/watch?v=qEOPcqmN7LI",
+		"video_title": "No-Gi Snap Down to Double Leg Takedown Transition",
+		"channel": "BJJ World"
+	},
+	{
+		"technique_id": "underhook_body_lock",
+		"video_url": "https://www.youtube.com/watch?v=mk-kJx2yLYY",
+		"video_title": "Bodylock Guard Pass",
+		"channel": "BJJ World"
+	},
+	{
+		"technique_id": "russian_tie_10_setups",
+		"video_url": "https://www.youtube.com/watch?v=f-Y_nbelYLA",
+		"video_title": "10 Russian Tie Up Set Ups, and Counters in About 2 Minutes",
+		"channel": "BJJ World"
+	},
+	{
+		"technique_id": "lapel_single_leg",
+		"video_url": "https://www.youtube.com/watch?v=aeLchgd65eM",
+		"video_title": "Lapel Single Leg - BJJ Technique",
+		"channel": "BJJ World"
+	},
+	{
+		"technique_id": "lapel_snapdown",
+		"video_url": "https://www.youtube.com/watch?v=WNVXKhMpS0k",
+		"video_title": "Gi Snap Down Train Wreck Takedown",
+		"channel": "BJJ World"
+	}
+]

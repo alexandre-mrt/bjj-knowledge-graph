@@ -1007,7 +1007,7 @@
 		"famous_for": "Gordon Ryan",
 		"video_keywords": "front headlock go behind back take no-gi",
 		"attack_chains": ["body_lock_takedown", "rnc", "mat_return"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=Cwp2Q0angjc"
 	},
 	{
 		"id": "arm_drag_to_single_leg",
@@ -1039,7 +1039,7 @@
 		"famous_for": "John Smith",
 		"video_keywords": "duck under back take no-gi BJJ wrestling",
 		"attack_chains": ["body_lock_takedown", "mat_return", "single_leg_finish_to_side_control"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=iiQBThKwk2c"
 	},
 	{
 		"id": "slide_by",
@@ -1055,7 +1055,7 @@
 		"famous_for": "General",
 		"video_keywords": "slide by pass by wrestling no-gi BJJ",
 		"attack_chains": ["body_lock_takedown", "single_leg_finish_to_side_control", "snap_down_nogi"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=DHBGxJfla2Y"
 	},
 	{
 		"id": "imanari_roll_nogi",
