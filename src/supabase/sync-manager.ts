@@ -1,8 +1,8 @@
 import type { Subscription } from "@supabase/supabase-js";
+import { getLearnedTechniques, markLearned, unmarkLearned } from "../learning/learning-store";
 import { getCurrentUser, onAuthStateChange } from "./auth";
 import { isSupabaseConfigured } from "./client";
 import {
-	type LearnedTechnique,
 	fetchLearnedTechniques,
 	markTechniqueLearned,
 	syncLearnedTechniques,
@@ -11,14 +11,7 @@ import {
 
 export type SyncStatus = "idle" | "syncing" | "error" | "offline";
 
-const LEARNED_STORAGE_KEY = "bjj-kg-learned";
 const DEBOUNCE_MS = 500;
-
-interface LocalLearnedEntry {
-	readonly techniqueId: string;
-	readonly confidenceLevel: number;
-	readonly notes?: string;
-}
 
 type StatusCallback = (status: SyncStatus) => void;
 
@@ -35,43 +28,16 @@ function setStatus(status: SyncStatus): void {
 	}
 }
 
-function loadLocalLearned(): ReadonlyArray<LocalLearnedEntry> {
-	try {
-		const raw = localStorage.getItem(LEARNED_STORAGE_KEY);
-		if (!raw) return [];
-		return JSON.parse(raw) as ReadonlyArray<LocalLearnedEntry>;
-	} catch {
-		return [];
-	}
-}
-
-function saveLocalLearned(entries: ReadonlyArray<LocalLearnedEntry>): void {
-	localStorage.setItem(LEARNED_STORAGE_KEY, JSON.stringify(entries));
-}
-
-function mergeCloudIntoLocal(
-	cloud: ReadonlyArray<LearnedTechnique>,
-): ReadonlyArray<LocalLearnedEntry> {
-	const local = loadLocalLearned();
-	const merged = new Map<string, LocalLearnedEntry>();
-
-	// Local entries first
-	for (const entry of local) {
-		merged.set(entry.techniqueId, entry);
-	}
-
-	// Cloud wins on conflicts
-	for (const ct of cloud) {
-		merged.set(ct.techniqueId, {
-			techniqueId: ct.techniqueId,
-			confidenceLevel: ct.confidenceLevel,
-			notes: ct.notes ?? undefined,
-		});
-	}
-
-	const result = Array.from(merged.values());
-	saveLocalLearned(result);
-	return result;
+function localToSyncFormat(): ReadonlyArray<{
+	readonly techniqueId: string;
+	readonly confidenceLevel?: number;
+	readonly notes?: string;
+}> {
+	const learned = getLearnedTechniques();
+	return Array.from(learned.entries()).map(([id, entry]) => ({
+		techniqueId: id,
+		confidenceLevel: entry.confidence,
+	}));
 }
 
 async function performSync(): Promise<void> {
@@ -86,11 +52,14 @@ async function performSync(): Promise<void> {
 	setStatus("syncing");
 
 	try {
-		const localData = loadLocalLearned();
+		const localData = localToSyncFormat();
 		const cloudData = await syncLearnedTechniques(localData);
 
 		if (cloudData) {
-			mergeCloudIntoLocal(cloudData);
+			// Merge cloud data back into learning-store (cloud wins)
+			for (const ct of cloudData) {
+				markLearned(ct.techniqueId, ct.confidenceLevel);
+			}
 			setStatus("idle");
 		} else {
 			setStatus("error");
@@ -107,12 +76,14 @@ async function handleLogin(): Promise<void> {
 	try {
 		const cloudData = await fetchLearnedTechniques();
 		if (cloudData) {
-			const local = loadLocalLearned();
-			mergeCloudIntoLocal(cloudData);
-
+			// Merge cloud → local (cloud wins)
+			for (const ct of cloudData) {
+				markLearned(ct.techniqueId, ct.confidenceLevel);
+			}
 			// Push local-only entries to cloud
-			if (local.length > 0) {
-				await syncLearnedTechniques(local);
+			const localData = localToSyncFormat();
+			if (localData.length > 0) {
+				await syncLearnedTechniques(localData);
 			}
 			setStatus("idle");
 		} else {
@@ -125,7 +96,6 @@ async function handleLogin(): Promise<void> {
 }
 
 function handleLogout(): void {
-	// Keep localStorage data, just reset sync status
 	setStatus("idle");
 }
 
@@ -140,12 +110,13 @@ export function initSyncManager(): void {
 		}
 	});
 
-	// Check if already logged in
-	getCurrentUser().then((user) => {
-		if (user) {
-			performSync();
-		}
-	});
+	getCurrentUser()
+		.then((user) => {
+			if (user) {
+				performSync();
+			}
+		})
+		.catch(console.error);
 }
 
 export function getSyncStatus(): SyncStatus {
@@ -164,49 +135,38 @@ export async function triggerSync(): Promise<void> {
 }
 
 export function syncAfterLearn(techniqueId: string, confidence: number): void {
-	// Update localStorage immediately
-	const local = loadLocalLearned();
-	const updated = [
-		...local.filter((e) => e.techniqueId !== techniqueId),
-		{ techniqueId, confidenceLevel: confidence },
-	];
-	saveLocalLearned(updated);
-
-	// Debounced cloud sync
 	if (!isSupabaseConfigured()) return;
 
 	if (debounceTimer) clearTimeout(debounceTimer);
 	debounceTimer = setTimeout(() => {
-		getCurrentUser().then((user) => {
-			if (user) {
-				setStatus("syncing");
-				markTechniqueLearned(techniqueId, confidence)
-					.then(() => setStatus("idle"))
-					.catch(() => setStatus("error"));
-			}
-		});
+		getCurrentUser()
+			.then((user) => {
+				if (user) {
+					setStatus("syncing");
+					markTechniqueLearned(techniqueId, confidence)
+						.then(() => setStatus("idle"))
+						.catch(() => setStatus("error"));
+				}
+			})
+			.catch(console.error);
 	}, DEBOUNCE_MS);
 }
 
 export function syncAfterUnlearn(techniqueId: string): void {
-	// Update localStorage immediately
-	const local = loadLocalLearned();
-	const updated = local.filter((e) => e.techniqueId !== techniqueId);
-	saveLocalLearned(updated);
-
-	// Debounced cloud sync
 	if (!isSupabaseConfigured()) return;
 
 	if (debounceTimer) clearTimeout(debounceTimer);
 	debounceTimer = setTimeout(() => {
-		getCurrentUser().then((user) => {
-			if (user) {
-				setStatus("syncing");
-				unmarkTechniqueLearned(techniqueId)
-					.then(() => setStatus("idle"))
-					.catch(() => setStatus("error"));
-			}
-		});
+		getCurrentUser()
+			.then((user) => {
+				if (user) {
+					setStatus("syncing");
+					unmarkTechniqueLearned(techniqueId)
+						.then(() => setStatus("idle"))
+						.catch(() => setStatus("error"));
+				}
+			})
+			.catch(console.error);
 	}, DEBOUNCE_MS);
 }
 

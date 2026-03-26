@@ -6,7 +6,7 @@ import type {
 	Technique,
 	TechniqueType,
 } from "../types";
-import { CATEGORY_COLORS, TYPE_COLORS, capitalize, escapeHtml } from "../types";
+import { CATEGORY_COLORS, DIFFICULTY_COLORS, TYPE_COLORS, capitalize, escapeHtml } from "../types";
 
 // === Constants ===
 
@@ -17,12 +17,6 @@ const CATEGORY_ORDER: readonly PositionCategory[] = [
 	"leg_lock",
 	"transitional",
 ] as const;
-
-const DIFFICULTY_COLORS: Readonly<Record<string, string>> = {
-	beginner: "#22c55e",
-	intermediate: "#eab308",
-	advanced: "#ef4444",
-};
 
 // === Filter helpers ===
 

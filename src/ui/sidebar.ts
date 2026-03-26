@@ -1,13 +1,8 @@
 import { getConfidence, isLearned, markLearned, unmarkLearned } from "../learning";
+import { syncAfterLearn, syncAfterUnlearn } from "../supabase/sync-manager";
 import type { GraphData, Position, Technique, TechniqueType } from "../types";
-import { THEME, TYPE_COLORS, capitalize, escapeHtml } from "../types";
+import { DIFFICULTY_COLORS, THEME, TYPE_COLORS, capitalize, escapeHtml } from "../types";
 import { getNote, renderNoteEditor } from "./notes";
-
-const DIFFICULTY_COLORS: Record<string, string> = {
-	beginner: "#22c55e",
-	intermediate: "#eab308",
-	advanced: "#ef4444",
-};
 
 function extractYouTubeVideoId(url: string): string | null {
 	try {
@@ -401,8 +396,10 @@ function attachLearnedHandlers(container: HTMLElement): void {
 			if (!techId) return;
 			if (cb.checked) {
 				markLearned(techId);
+				syncAfterLearn(techId, 3);
 			} else {
 				unmarkLearned(techId);
+				syncAfterUnlearn(techId);
 			}
 			// Re-render the toggle area
 			const toggleEl = cb.closest<HTMLElement>("[data-learned-tech]");
@@ -440,6 +437,7 @@ function attachStarHandlers(container: HTMLElement): void {
 			const techId = starsContainer.dataset.confidenceFor;
 			if (!techId || Number.isNaN(value)) return;
 			markLearned(techId, value);
+			syncAfterLearn(techId, value);
 			// Update star display
 			const allStars = starsContainer.querySelectorAll<HTMLElement>(".confidence-star");
 			for (const s of allStars) {

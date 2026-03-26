@@ -108,6 +108,12 @@ export const TYPE_COLORS: Record<string, string> = {
 	transition: "#9ca3af",
 };
 
+export const DIFFICULTY_COLORS: Readonly<Record<string, string>> = {
+	beginner: "#22c55e",
+	intermediate: "#eab308",
+	advanced: "#ef4444",
+};
+
 // === Theme ===
 
 export const THEME = {

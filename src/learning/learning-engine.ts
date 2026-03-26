@@ -144,14 +144,15 @@ function scoreTechnique(
 	const dependentPositions = findDependentPositions(positionId, allPrereqs);
 	const unlocksLearned = dependentPositions.some((dep) => learnedPositions.has(dep));
 	if (unlocksLearned && isEasyEnough) {
-		const depName = dependentPositions.find((d) => learnedPositions.has(d)) ?? "";
+		const depId = dependentPositions.find((d) => learnedPositions.has(d)) ?? "";
+		const depLabel = depId.replace(/_/g, " ");
 		return buildSuggestion(
 			techId,
 			techName,
 			positionId,
 			positionName,
 			1,
-			`unlocks ${depName} attacks`,
+			`unlocks ${depLabel} attacks`,
 		);
 	}
 
