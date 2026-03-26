@@ -4,18 +4,18 @@ import { type GraphState, computeClusterCenters } from "./graph-types";
 
 // === Force simulation configuration ===
 
-const CHARGE_STRENGTH = -250;
-const CHARGE_DISTANCE_MAX = 400;
-const LINK_BASE_DISTANCE = 90;
-const LINK_STRENGTH = 0.4;
-const COLLISION_PADDING = 15;
-const COLLISION_STRENGTH = 0.7;
+const CHARGE_STRENGTH = -400;
+const CHARGE_DISTANCE_MAX = 600;
+const LINK_BASE_DISTANCE = 140;
+const LINK_STRENGTH = 0.3;
+const COLLISION_PADDING = 25;
+const COLLISION_STRENGTH = 0.8;
 const COLLISION_ITERATIONS = 2;
 const VELOCITY_DECAY = 0.45;
 const ALPHA_DECAY = 0.03;
 const ALPHA_MIN = 0.01;
-const CENTER_STRENGTH = 0.05;
-const CLUSTER_STRENGTH = 0.15;
+const CENTER_STRENGTH = 0.03;
+const CLUSTER_STRENGTH = 0.1;
 
 // === Custom cluster force ===
 
