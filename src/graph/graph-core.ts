@@ -261,8 +261,7 @@ function renderGraph(linkNums: Map<string, number>): void {
 	setupContextMenu(state);
 	nodeElements.call(createDragBehavior(state));
 
-	// Start particle animation
-	startParticleAnimation(state);
+	// Particles removed per user request
 
 	// Tick handler
 	simulation.on("tick", () => {

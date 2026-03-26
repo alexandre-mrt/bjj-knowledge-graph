@@ -20,13 +20,8 @@ export function setupNodeHover(state: GraphState): void {
 		.on("mouseenter.hover", function (_event, d) {
 			const neighbors = adjacencyMap.get(d.id) ?? new Set<string>();
 
-			// Glow + scale on hovered node
-			d3.select(this)
-				.select("circle")
-				.transition()
-				.duration(200)
-				.attr("r", d.radius * 1.3)
-				.style("filter", "url(#glow-hover)");
+			// Glow on hovered node (no radius change to avoid bounce)
+			d3.select(this).select("circle").style("filter", "url(#glow-hover)");
 
 			// Dim non-connected nodes
 			nodeElements
@@ -65,13 +60,8 @@ export function setupNodeHover(state: GraphState): void {
 			state.tooltip.style("left", `${event.pageX + 12}px`).style("top", `${event.pageY - 28}px`);
 		})
 		.on("mouseleave.hover", function (_event, d) {
-			// Reset size and filter
-			d3.select(this)
-				.select("circle")
-				.transition()
-				.duration(200)
-				.attr("r", d.radius)
-				.style("filter", "url(#glow)");
+			// Reset filter
+			d3.select(this).select("circle").style("filter", "url(#glow)");
 
 			// Reset all opacities (unless we have a selection active)
 			if (state.highlightedNodeId === null && state.selectedNodes.size === 0) {
