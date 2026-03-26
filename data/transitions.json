@@ -1,0 +1,1587 @@
+[
+	{
+		"id": "t_standing_to_single_leg",
+		"from_position": "standing_neutral",
+		"to_position": "single_leg",
+		"technique_ids": ["single_leg_finish_to_side_control"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_standing_to_double_leg",
+		"from_position": "standing_neutral",
+		"to_position": "double_leg",
+		"technique_ids": ["double_leg_finish"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_standing_to_clinch",
+		"from_position": "standing_neutral",
+		"to_position": "clinch",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_standing_to_closed_guard",
+		"from_position": "standing_neutral",
+		"to_position": "closed_guard",
+		"technique_ids": ["jump_guard_pull"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_standing_to_butterfly",
+		"from_position": "standing_neutral",
+		"to_position": "butterfly_guard",
+		"technique_ids": ["butterfly_guard_pull", "seated_guard_pull"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_standing_to_slx",
+		"from_position": "standing_neutral",
+		"to_position": "single_leg_x",
+		"technique_ids": ["guard_pull_to_slx"],
+		"primary_type": "transition",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_standing_to_inside_sankaku",
+		"from_position": "standing_neutral",
+		"to_position": "inside_sankaku",
+		"technique_ids": ["imanari_roll"],
+		"primary_type": "takedown",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_standing_to_back",
+		"from_position": "standing_neutral",
+		"to_position": "back_control_hooks",
+		"technique_ids": ["arm_drag_standing"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_clinch_to_side_control",
+		"from_position": "clinch",
+		"to_position": "side_control",
+		"technique_ids": ["body_lock_takedown", "inside_trip", "ankle_pick"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_clinch_to_top_turtle",
+		"from_position": "clinch",
+		"to_position": "top_turtle",
+		"technique_ids": ["snap_down_to_front_headlock"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_single_leg_to_side_control",
+		"from_position": "single_leg",
+		"to_position": "side_control",
+		"technique_ids": ["single_leg_finish_to_side_control"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_double_leg_to_side_control",
+		"from_position": "double_leg",
+		"to_position": "side_control",
+		"technique_ids": ["double_leg_finish"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_double_leg_to_mount",
+		"from_position": "double_leg",
+		"to_position": "mount",
+		"technique_ids": ["double_leg_finish"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_closed_guard_to_mount_hip_bump",
+		"from_position": "closed_guard",
+		"to_position": "mount",
+		"technique_ids": ["hip_bump_sweep", "scissor_sweep", "pendulum_sweep"],
+		"primary_type": "sweep",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_closed_guard_to_back",
+		"from_position": "closed_guard",
+		"to_position": "back_control_hooks",
+		"technique_ids": ["arm_drag_to_back"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_closed_guard_to_open",
+		"from_position": "closed_guard",
+		"to_position": "open_guard",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_closed_guard_to_dlr",
+		"from_position": "closed_guard",
+		"to_position": "de_la_riva",
+		"technique_ids": ["collar_sleeve_to_dlr"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_open_guard_to_dlr",
+		"from_position": "open_guard",
+		"to_position": "de_la_riva",
+		"technique_ids": ["dlr_hook_entry"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_open_guard_to_spider",
+		"from_position": "open_guard",
+		"to_position": "spider_guard",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "gi_only",
+		"bidirectional": true
+	},
+	{
+		"id": "t_open_guard_to_lasso",
+		"from_position": "open_guard",
+		"to_position": "lasso_guard",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "gi_only",
+		"bidirectional": true
+	},
+	{
+		"id": "t_open_guard_to_butterfly",
+		"from_position": "open_guard",
+		"to_position": "butterfly_guard",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_open_guard_to_x_guard",
+		"from_position": "open_guard",
+		"to_position": "x_guard",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_open_guard_to_slx",
+		"from_position": "open_guard",
+		"to_position": "single_leg_x",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_open_guard_to_k_guard",
+		"from_position": "open_guard",
+		"to_position": "k_guard",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_open_guard_to_worm",
+		"from_position": "open_guard",
+		"to_position": "worm_guard",
+		"technique_ids": ["dlr_to_worm_guard"],
+		"primary_type": "transition",
+		"gi_nogi": "gi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_dlr_to_back_berimbolo",
+		"from_position": "de_la_riva",
+		"to_position": "back_control_hooks",
+		"technique_ids": ["berimbolo", "dlr_arm_drag_back_take"],
+		"primary_type": "sweep",
+		"gi_nogi": "gi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_dlr_to_mount",
+		"from_position": "de_la_riva",
+		"to_position": "mount",
+		"technique_ids": ["dlr_sweep", "balloon_sweep_dlr", "dlr_technical_standup_sweep"],
+		"primary_type": "sweep",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_dlr_to_rdlr",
+		"from_position": "de_la_riva",
+		"to_position": "reverse_de_la_riva",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_dlr_to_x_guard",
+		"from_position": "de_la_riva",
+		"to_position": "x_guard",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_dlr_to_slx",
+		"from_position": "de_la_riva",
+		"to_position": "single_leg_x",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_dlr_to_k_guard",
+		"from_position": "de_la_riva",
+		"to_position": "k_guard",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_dlr_to_worm",
+		"from_position": "de_la_riva",
+		"to_position": "worm_guard",
+		"technique_ids": ["dlr_to_worm_guard"],
+		"primary_type": "transition",
+		"gi_nogi": "gi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_rdlr_to_back",
+		"from_position": "reverse_de_la_riva",
+		"to_position": "back_control_hooks",
+		"technique_ids": ["kiss_of_the_dragon"],
+		"primary_type": "sweep",
+		"gi_nogi": "gi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_rdlr_to_mount",
+		"from_position": "reverse_de_la_riva",
+		"to_position": "mount",
+		"technique_ids": ["rdlr_sweep"],
+		"primary_type": "sweep",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_rdlr_to_deep_half",
+		"from_position": "reverse_de_la_riva",
+		"to_position": "deep_half",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_rdlr_to_slx",
+		"from_position": "reverse_de_la_riva",
+		"to_position": "single_leg_x",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_spider_to_dlr",
+		"from_position": "spider_guard",
+		"to_position": "de_la_riva",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "gi_only",
+		"bidirectional": true
+	},
+	{
+		"id": "t_spider_to_lasso",
+		"from_position": "spider_guard",
+		"to_position": "lasso_guard",
+		"technique_ids": ["spider_to_lasso"],
+		"primary_type": "transition",
+		"gi_nogi": "gi_only",
+		"bidirectional": true
+	},
+	{
+		"id": "t_spider_to_x_guard",
+		"from_position": "spider_guard",
+		"to_position": "x_guard",
+		"technique_ids": ["spider_to_lo_guard"],
+		"primary_type": "transition",
+		"gi_nogi": "gi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_spider_to_mount",
+		"from_position": "spider_guard",
+		"to_position": "mount",
+		"technique_ids": ["spider_guard_sweep"],
+		"primary_type": "sweep",
+		"gi_nogi": "gi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_lasso_to_mount",
+		"from_position": "lasso_guard",
+		"to_position": "mount",
+		"technique_ids": ["lasso_guard_sweep"],
+		"primary_type": "sweep",
+		"gi_nogi": "gi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_lasso_to_x_guard",
+		"from_position": "lasso_guard",
+		"to_position": "x_guard",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "gi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_butterfly_to_mount",
+		"from_position": "butterfly_guard",
+		"to_position": "mount",
+		"technique_ids": ["butterfly_hook_sweep", "elevator_sweep", "sumi_gaeshi"],
+		"primary_type": "sweep",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_butterfly_to_back",
+		"from_position": "butterfly_guard",
+		"to_position": "back_control_hooks",
+		"technique_ids": ["arm_drag_to_back"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_butterfly_to_x_guard",
+		"from_position": "butterfly_guard",
+		"to_position": "x_guard",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_butterfly_to_slx",
+		"from_position": "butterfly_guard",
+		"to_position": "single_leg_x",
+		"technique_ids": ["butterfly_to_slx"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_butterfly_to_dlr",
+		"from_position": "butterfly_guard",
+		"to_position": "de_la_riva",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_x_guard_to_mount",
+		"from_position": "x_guard",
+		"to_position": "mount",
+		"technique_ids": [
+			"x_guard_technical_standup",
+			"x_guard_overhead_sweep",
+			"lumberjack_sweep",
+			"x_guard_ankle_pick_sweep"
+		],
+		"primary_type": "sweep",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_x_guard_to_back",
+		"from_position": "x_guard",
+		"to_position": "back_control_hooks",
+		"technique_ids": ["x_guard_back_take"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_x_guard_to_slx",
+		"from_position": "x_guard",
+		"to_position": "single_leg_x",
+		"technique_ids": ["slx_to_x_guard"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_slx_to_mount",
+		"from_position": "single_leg_x",
+		"to_position": "mount",
+		"technique_ids": ["slx_sweep"],
+		"primary_type": "sweep",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_slx_to_inside_sankaku",
+		"from_position": "single_leg_x",
+		"to_position": "inside_sankaku",
+		"technique_ids": ["slx_to_ashi_hierarchy"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_slx_to_outside_ashi",
+		"from_position": "single_leg_x",
+		"to_position": "outside_ashi",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_slx_to_standard_ashi",
+		"from_position": "single_leg_x",
+		"to_position": "standard_ashi",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_slx_to_back",
+		"from_position": "single_leg_x",
+		"to_position": "back_control_hooks",
+		"technique_ids": ["slx_back_take"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_half_guard_to_mount",
+		"from_position": "half_guard",
+		"to_position": "mount",
+		"technique_ids": ["half_guard_sweep_underhook", "old_school_sweep", "electric_chair_sweep"],
+		"primary_type": "sweep",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_half_guard_to_back",
+		"from_position": "half_guard",
+		"to_position": "back_control_hooks",
+		"technique_ids": ["half_guard_back_take"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_half_guard_to_deep_half",
+		"from_position": "half_guard",
+		"to_position": "deep_half",
+		"technique_ids": ["half_guard_to_deep_half"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_half_guard_to_z_guard",
+		"from_position": "half_guard",
+		"to_position": "z_guard",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_half_guard_to_slx",
+		"from_position": "half_guard",
+		"to_position": "single_leg_x",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_half_guard_to_k_guard",
+		"from_position": "half_guard",
+		"to_position": "k_guard",
+		"technique_ids": ["half_guard_to_k_guard"],
+		"primary_type": "transition",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_half_guard_to_standing",
+		"from_position": "half_guard",
+		"to_position": "standing_neutral",
+		"technique_ids": ["wrestle_up"],
+		"primary_type": "escape",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_deep_half_to_mount",
+		"from_position": "deep_half",
+		"to_position": "mount",
+		"technique_ids": ["waiter_sweep", "homer_simpson_sweep", "tornado_sweep"],
+		"primary_type": "sweep",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_deep_half_to_back",
+		"from_position": "deep_half",
+		"to_position": "back_control_hooks",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_z_guard_to_mount",
+		"from_position": "z_guard",
+		"to_position": "mount",
+		"technique_ids": ["z_guard_sweep"],
+		"primary_type": "sweep",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_z_guard_to_back",
+		"from_position": "z_guard",
+		"to_position": "back_control_hooks",
+		"technique_ids": ["z_guard_back_take"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_z_guard_to_slx",
+		"from_position": "z_guard",
+		"to_position": "single_leg_x",
+		"technique_ids": ["z_guard_to_slx"],
+		"primary_type": "transition",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_z_guard_to_saddle",
+		"from_position": "z_guard",
+		"to_position": "saddle",
+		"technique_ids": ["z_guard_to_cross_ashi"],
+		"primary_type": "transition",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_z_guard_to_deep_half",
+		"from_position": "z_guard",
+		"to_position": "deep_half",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_z_guard_to_dogfight",
+		"from_position": "z_guard",
+		"to_position": "scramble",
+		"technique_ids": ["z_guard_to_dogfight"],
+		"primary_type": "sweep",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_worm_guard_to_mount",
+		"from_position": "worm_guard",
+		"to_position": "mount",
+		"technique_ids": ["worm_guard_sweep"],
+		"primary_type": "sweep",
+		"gi_nogi": "gi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_worm_guard_to_back",
+		"from_position": "worm_guard",
+		"to_position": "back_control_hooks",
+		"technique_ids": ["worm_guard_back_take", "wormnado"],
+		"primary_type": "sweep",
+		"gi_nogi": "gi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_k_guard_to_fifty_fifty",
+		"from_position": "k_guard",
+		"to_position": "fifty_fifty",
+		"technique_ids": ["k_guard_to_fifty_fifty"],
+		"primary_type": "transition",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_k_guard_to_outside_ashi",
+		"from_position": "k_guard",
+		"to_position": "outside_ashi",
+		"technique_ids": ["k_guard_to_backside_fifty_fifty"],
+		"primary_type": "transition",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_k_guard_to_back",
+		"from_position": "k_guard",
+		"to_position": "back_control_hooks",
+		"technique_ids": ["k_guard_back_take"],
+		"primary_type": "transition",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_k_guard_to_inside_sankaku",
+		"from_position": "k_guard",
+		"to_position": "inside_sankaku",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_fifty_fifty_to_mount",
+		"from_position": "fifty_fifty",
+		"to_position": "mount",
+		"technique_ids": ["fifty_fifty_sweep", "fifty_fifty_sweep_gi"],
+		"primary_type": "sweep",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_fifty_fifty_to_inside_sankaku",
+		"from_position": "fifty_fifty",
+		"to_position": "inside_sankaku",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_fifty_fifty_to_outside_ashi",
+		"from_position": "fifty_fifty",
+		"to_position": "outside_ashi",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_standard_ashi_to_inside_sankaku",
+		"from_position": "standard_ashi",
+		"to_position": "inside_sankaku",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_standard_ashi_to_outside_ashi",
+		"from_position": "standard_ashi",
+		"to_position": "outside_ashi",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_outside_ashi_to_inside_sankaku",
+		"from_position": "outside_ashi",
+		"to_position": "inside_sankaku",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_saddle_to_inside_sankaku",
+		"from_position": "saddle",
+		"to_position": "inside_sankaku",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_top_closed_guard_to_hq",
+		"from_position": "top_closed_guard",
+		"to_position": "headquarters",
+		"technique_ids": ["posture_in_closed_guard"],
+		"primary_type": "pass",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_top_closed_guard_to_side",
+		"from_position": "top_closed_guard",
+		"to_position": "side_control",
+		"technique_ids": ["stack_pass_gi"],
+		"primary_type": "pass",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_hq_to_side_control",
+		"from_position": "headquarters",
+		"to_position": "side_control",
+		"technique_ids": [
+			"toreando_pass",
+			"knee_cut_pass_gi",
+			"leg_drag_pass",
+			"long_step_pass",
+			"buchecha_folding_pass",
+			"body_lock_pass",
+			"leg_weave_pass"
+		],
+		"primary_type": "pass",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_hq_to_mount",
+		"from_position": "headquarters",
+		"to_position": "mount",
+		"technique_ids": ["body_lock_pass_to_mount"],
+		"primary_type": "pass",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_top_half_to_side_control",
+		"from_position": "top_half_guard",
+		"to_position": "side_control",
+		"technique_ids": ["knee_cut_pass_nogi", "knee_cut_pass_gi"],
+		"primary_type": "pass",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_top_half_to_mount",
+		"from_position": "top_half_guard",
+		"to_position": "mount",
+		"technique_ids": ["pressure_pass_to_mount"],
+		"primary_type": "pass",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_side_control_to_mount",
+		"from_position": "side_control",
+		"to_position": "mount",
+		"technique_ids": ["mount_transition_from_side"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_side_control_to_back",
+		"from_position": "side_control",
+		"to_position": "back_control_hooks",
+		"technique_ids": ["back_take_from_side"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_side_control_to_kob",
+		"from_position": "side_control",
+		"to_position": "knee_on_belly",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_side_control_to_north_south",
+		"from_position": "side_control",
+		"to_position": "north_south",
+		"technique_ids": ["north_south_transition"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_kob_to_mount",
+		"from_position": "knee_on_belly",
+		"to_position": "mount",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_kob_to_back",
+		"from_position": "knee_on_belly",
+		"to_position": "back_control_hooks",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_mount_to_high_mount",
+		"from_position": "mount",
+		"to_position": "high_mount",
+		"technique_ids": ["high_mount_knee_walk"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_mount_to_s_mount",
+		"from_position": "mount",
+		"to_position": "s_mount",
+		"technique_ids": ["s_mount_transition"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_high_mount_to_s_mount",
+		"from_position": "high_mount",
+		"to_position": "s_mount",
+		"technique_ids": ["s_mount_transition"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_mount_to_back",
+		"from_position": "mount",
+		"to_position": "back_control_hooks",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_back_hooks_to_body_triangle",
+		"from_position": "back_control_hooks",
+		"to_position": "back_control_body_triangle",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_top_turtle_to_back",
+		"from_position": "top_turtle",
+		"to_position": "back_control_hooks",
+		"technique_ids": ["back_take_from_turtle", "crab_ride_back_take"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_top_turtle_to_crucifix",
+		"from_position": "top_turtle",
+		"to_position": "crucifix",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_top_turtle_to_truck",
+		"from_position": "top_turtle",
+		"to_position": "truck",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_top_turtle_to_side_control",
+		"from_position": "top_turtle",
+		"to_position": "side_control",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_truck_to_back",
+		"from_position": "truck",
+		"to_position": "back_control_hooks",
+		"technique_ids": ["back_take_from_truck"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_truck_to_inside_sankaku",
+		"from_position": "truck",
+		"to_position": "inside_sankaku",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_mount_escape_to_half",
+		"from_position": "mount",
+		"to_position": "half_guard",
+		"technique_ids": ["mount_trap_and_roll", "mount_elbow_knee_escape"],
+		"primary_type": "escape",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_side_control_escape_to_half",
+		"from_position": "side_control",
+		"to_position": "half_guard",
+		"technique_ids": ["side_control_shrimp_to_guard"],
+		"primary_type": "escape",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_back_escape_to_guard",
+		"from_position": "back_control_hooks",
+		"to_position": "closed_guard",
+		"technique_ids": ["back_escape_to_guard"],
+		"primary_type": "escape",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_kob_escape_to_open",
+		"from_position": "knee_on_belly",
+		"to_position": "open_guard",
+		"technique_ids": ["kob_push_knee_escape"],
+		"primary_type": "escape",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_turtle_escape_to_guard",
+		"from_position": "bottom_turtle",
+		"to_position": "closed_guard",
+		"technique_ids": ["turtle_granby_roll"],
+		"primary_type": "escape",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_turtle_to_standing",
+		"from_position": "bottom_turtle",
+		"to_position": "standing_neutral",
+		"technique_ids": [],
+		"primary_type": "escape",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_rubber_guard_to_closed",
+		"from_position": "closed_guard",
+		"to_position": "rubber_guard",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "nogi_only",
+		"bidirectional": true
+	},
+	{
+		"id": "t_dlr_to_side_control_pass",
+		"from_position": "de_la_riva",
+		"to_position": "side_control",
+		"technique_ids": ["berimbolo_to_leg_drag"],
+		"primary_type": "pass",
+		"gi_nogi": "gi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_north_south_to_mount",
+		"from_position": "north_south",
+		"to_position": "mount",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_side_control_to_crucifix",
+		"from_position": "side_control",
+		"to_position": "crucifix",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_inside_sankaku_escape_to_fifty",
+		"from_position": "inside_sankaku",
+		"to_position": "fifty_fifty",
+		"technique_ids": [],
+		"primary_type": "escape",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_half_guard_to_butterfly",
+		"from_position": "half_guard",
+		"to_position": "butterfly_guard",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_half_guard_to_rdlr",
+		"from_position": "half_guard",
+		"to_position": "reverse_de_la_riva",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_rdlr_to_k_guard",
+		"from_position": "reverse_de_la_riva",
+		"to_position": "k_guard",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_over_under_to_side_control",
+		"from_position": "top_closed_guard",
+		"to_position": "side_control",
+		"technique_ids": ["over_under_pass_gi"],
+		"primary_type": "pass",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_dlr_to_half_guard",
+		"from_position": "de_la_riva",
+		"to_position": "half_guard",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_k_guard_to_dlr",
+		"from_position": "k_guard",
+		"to_position": "de_la_riva",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_k_guard_to_slx",
+		"from_position": "k_guard",
+		"to_position": "single_leg_x",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_k_guard_to_mount",
+		"from_position": "k_guard",
+		"to_position": "mount",
+		"technique_ids": ["k_guard_sweep"],
+		"primary_type": "sweep",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_z_guard_to_outside_ashi",
+		"from_position": "z_guard",
+		"to_position": "outside_ashi",
+		"technique_ids": ["z_guard_to_outside_ashi"],
+		"primary_type": "transition",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_deep_half_to_slx",
+		"from_position": "deep_half",
+		"to_position": "single_leg_x",
+		"technique_ids": ["deep_half_to_slx"],
+		"primary_type": "transition",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_worm_to_dlr",
+		"from_position": "worm_guard",
+		"to_position": "de_la_riva",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "gi_only",
+		"bidirectional": true
+	},
+	{
+		"id": "t_hq_to_back",
+		"from_position": "headquarters",
+		"to_position": "back_control_hooks",
+		"technique_ids": ["body_lock_to_back"],
+		"primary_type": "pass",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_closed_guard_to_k_guard",
+		"from_position": "closed_guard",
+		"to_position": "k_guard",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_standing_to_collar_tie",
+		"from_position": "standing_neutral",
+		"to_position": "collar_tie",
+		"technique_ids": ["clinch_entry_collar_tie"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_standing_to_over_under",
+		"from_position": "standing_neutral",
+		"to_position": "over_under_clinch",
+		"technique_ids": ["clinch_entry_over_under"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_standing_to_russian_tie",
+		"from_position": "standing_neutral",
+		"to_position": "russian_tie",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "nogi_only",
+		"bidirectional": true
+	},
+	{
+		"id": "t_standing_to_double_underhooks",
+		"from_position": "standing_neutral",
+		"to_position": "double_underhooks",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_standing_to_body_lock",
+		"from_position": "standing_neutral",
+		"to_position": "body_lock_standing",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_standing_to_front_headlock",
+		"from_position": "standing_neutral",
+		"to_position": "front_headlock_standing",
+		"technique_ids": ["sprawl_to_front_headlock"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_standing_to_back_clinch",
+		"from_position": "standing_neutral",
+		"to_position": "back_clinch",
+		"technique_ids": ["arm_drag_to_back_standing"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_over_under_to_double_underhooks",
+		"from_position": "over_under_clinch",
+		"to_position": "double_underhooks",
+		"technique_ids": ["pummeling_to_double_underhooks"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_over_under_to_body_lock",
+		"from_position": "over_under_clinch",
+		"to_position": "body_lock_standing",
+		"technique_ids": ["underhook_to_body_lock"],
+		"primary_type": "transition",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_collar_tie_to_russian_tie",
+		"from_position": "collar_tie",
+		"to_position": "russian_tie",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "nogi_only",
+		"bidirectional": true
+	},
+	{
+		"id": "t_collar_tie_to_front_headlock",
+		"from_position": "collar_tie",
+		"to_position": "front_headlock_standing",
+		"technique_ids": ["snap_down_nogi", "snap_down_to_front_headlock"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_collar_tie_to_back_clinch",
+		"from_position": "collar_tie",
+		"to_position": "back_clinch",
+		"technique_ids": ["duck_under", "slide_by", "arm_drag_to_back_standing", "throw_by"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_collar_tie_to_side_control_gi",
+		"from_position": "collar_tie",
+		"to_position": "side_control",
+		"technique_ids": [
+			"osoto_gari",
+			"kouchi_gari",
+			"kosoto_gari",
+			"de_ashi_barai_gi",
+			"tai_otoshi",
+			"morote_seoi_nage",
+			"ippon_seoi_nage",
+			"drop_seoi_nage",
+			"koshi_guruma",
+			"sasae_tsurikomi_ashi",
+			"hiza_guruma",
+			"collar_drag",
+			"kata_guruma_gi",
+			"sumi_otoshi",
+			"knee_tap",
+			"de_ashi_barai",
+			"high_crotch_single_leg",
+			"snatch_double_leg",
+			"penetration_step_double",
+			"fireman_carry",
+			"high_crotch_to_double",
+			"outside_single_leg",
+			"arm_drag_to_single_leg"
+		],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_collar_tie_to_top_half_guard",
+		"from_position": "collar_tie",
+		"to_position": "top_half_guard",
+		"technique_ids": ["ouchi_gari", "ankle_pick"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_collar_tie_to_mount",
+		"from_position": "collar_tie",
+		"to_position": "mount",
+		"technique_ids": ["tomoe_nage"],
+		"primary_type": "takedown",
+		"gi_nogi": "gi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_over_under_to_side_control_throws",
+		"from_position": "over_under_clinch",
+		"to_position": "side_control",
+		"technique_ids": ["o_goshi", "harai_goshi", "uchi_mata", "tani_otoshi", "tsuri_goshi"],
+		"primary_type": "takedown",
+		"gi_nogi": "gi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_russian_tie_to_front_headlock",
+		"from_position": "russian_tie",
+		"to_position": "front_headlock_standing",
+		"technique_ids": ["russian_tie_snap_down"],
+		"primary_type": "takedown",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_russian_tie_to_back_clinch",
+		"from_position": "russian_tie",
+		"to_position": "back_clinch",
+		"technique_ids": ["russian_tie_go_behind"],
+		"primary_type": "takedown",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_russian_tie_to_side_control",
+		"from_position": "russian_tie",
+		"to_position": "side_control",
+		"technique_ids": ["russian_tie_to_single", "russian_tie_roll", "ankle_pick"],
+		"primary_type": "takedown",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_body_lock_to_side_control",
+		"from_position": "body_lock_standing",
+		"to_position": "side_control",
+		"technique_ids": ["body_lock_takedown_nogi", "body_lock_inside_trip", "body_lock_takedown"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_body_lock_to_mount",
+		"from_position": "body_lock_standing",
+		"to_position": "mount",
+		"technique_ids": ["body_lock_outside_trip", "ura_nage"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_front_headlock_to_back_clinch",
+		"from_position": "front_headlock_standing",
+		"to_position": "back_clinch",
+		"technique_ids": ["front_headlock_go_behind"],
+		"primary_type": "takedown",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_back_clinch_to_back_control",
+		"from_position": "back_clinch",
+		"to_position": "back_control_hooks",
+		"technique_ids": ["mat_return"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_back_clinch_to_side_control",
+		"from_position": "back_clinch",
+		"to_position": "side_control",
+		"technique_ids": ["body_lock_takedown"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_double_underhooks_to_side_control",
+		"from_position": "double_underhooks",
+		"to_position": "side_control",
+		"technique_ids": ["body_lock_takedown", "body_lock_inside_trip"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_double_underhooks_to_top_turtle",
+		"from_position": "double_underhooks",
+		"to_position": "top_turtle",
+		"technique_ids": ["double_underhook_snap_down"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_standing_to_guard_pull",
+		"from_position": "standing_neutral",
+		"to_position": "closed_guard",
+		"technique_ids": ["guard_pull_standard"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_standing_to_butterfly_pull",
+		"from_position": "standing_neutral",
+		"to_position": "butterfly_guard",
+		"technique_ids": ["guard_pull_to_butterfly"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_standing_to_mount_sumi",
+		"from_position": "standing_neutral",
+		"to_position": "mount",
+		"technique_ids": ["sumi_gaeshi_standing"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_standing_to_side_control_blast",
+		"from_position": "standing_neutral",
+		"to_position": "side_control",
+		"technique_ids": ["blast_double_leg", "low_single_leg", "sprawl_to_front_headlock"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_collar_tie_to_butterfly",
+		"from_position": "collar_tie",
+		"to_position": "butterfly_guard",
+		"technique_ids": ["foot_sweep_to_guard_pull"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_front_headlock_to_top_turtle",
+		"from_position": "front_headlock_standing",
+		"to_position": "top_turtle",
+		"technique_ids": ["snap_down_to_front_headlock"],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_double_underhooks_to_body_lock",
+		"from_position": "double_underhooks",
+		"to_position": "body_lock_standing",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_standing_to_inside_sankaku_imanari",
+		"from_position": "standing_neutral",
+		"to_position": "inside_sankaku",
+		"technique_ids": ["imanari_roll", "imanari_roll_nogi"],
+		"primary_type": "takedown",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_collar_tie_to_over_under",
+		"from_position": "collar_tie",
+		"to_position": "over_under_clinch",
+		"technique_ids": [],
+		"primary_type": "transition",
+		"gi_nogi": "universal",
+		"bidirectional": true
+	},
+	{
+		"id": "t_standing_to_open_guard_collar_sleeve",
+		"from_position": "standing_neutral",
+		"to_position": "open_guard",
+		"technique_ids": ["collar_sleeve_guard_pull"],
+		"primary_type": "takedown",
+		"gi_nogi": "gi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_standing_to_dlr",
+		"from_position": "standing_neutral",
+		"to_position": "de_la_riva",
+		"technique_ids": ["dlr_guard_pull"],
+		"primary_type": "takedown",
+		"gi_nogi": "gi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_guard_pull_to_single_leg_x",
+		"from_position": "guard_pull_transition",
+		"to_position": "single_leg_x",
+		"technique_ids": ["guard_pull_to_leg_entangle"],
+		"primary_type": "takedown",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_guard_pull_to_k_guard",
+		"from_position": "guard_pull_transition",
+		"to_position": "k_guard",
+		"technique_ids": ["guard_pull_to_k_guard"],
+		"primary_type": "takedown",
+		"gi_nogi": "nogi_only",
+		"bidirectional": false
+	},
+	{
+		"id": "t_guard_pull_to_mount",
+		"from_position": "guard_pull_transition",
+		"to_position": "mount",
+		"technique_ids": ["guard_pull_to_sweep"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_guard_pull_to_side_control",
+		"from_position": "guard_pull_transition",
+		"to_position": "side_control",
+		"technique_ids": ["guard_pull_counter_pass"],
+		"primary_type": "pass",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	},
+	{
+		"id": "t_guard_pull_to_closed_guard",
+		"from_position": "guard_pull_transition",
+		"to_position": "closed_guard",
+		"technique_ids": ["guard_pull_to_collar_choke", "jump_guard_pull"],
+		"primary_type": "takedown",
+		"gi_nogi": "universal",
+		"bidirectional": false
+	}
+]
