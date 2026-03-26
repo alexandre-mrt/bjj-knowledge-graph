@@ -207,7 +207,11 @@ function renderGraph(linkNums: Map<string, number>): void {
 		.attr("fill", THEME.textMuted)
 		.attr("font-size", "10px")
 		.attr("opacity", 0)
-		.text((d) => (d.techniqueCount > 0 ? `${d.techniqueCount} techniques` : ""));
+		.text((d) =>
+			d.techniqueCount > 0
+				? `${d.techniqueCount} technique${d.techniqueCount === 1 ? "" : "s"}`
+				: "",
+		);
 
 	// Node groups
 	const nodeG = g.append("g").attr("class", "nodes");
