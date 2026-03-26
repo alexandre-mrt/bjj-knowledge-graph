@@ -1,44 +1,36 @@
-## Night Shift State (Phase 2)
+## Night Shift State (Phase 3 — Projections/Takedowns)
 
 ### Timing
-- Started: 2026-03-26T03:30:00+01:00
-- Finished: 2026-03-26T07:00:00+01:00
-- Duration: ~3h30m
+- Started: 2026-03-26T08:00:00+01:00
+- Finished: (in progress)
 
 ### Spec
 NIGHT_SHIFT_ENRICHED_SPEC.md
 
 ### Current Phase
-Finalization
+Execution
 
 ### Tasks
-- [x] T1: Research D3 force simulation best practices | agent: research
-- [x] T2: Research YouTube videos for Gi techniques (63/63) | agent: research
-- [x] T3: Research YouTube videos for No-Gi techniques (56/56) | agent: research
-- [x] T4: Research YouTube videos for Common techniques (62/62) | agent: research
-- [x] T5: Refactor graph.ts into 7 modules + physics + interactions + visuals | agent: code
-- [x] T6: Interactions (hover glow, click zoom, dbl-click, multi-select, context menu) | agent: code
-- [x] T7: Visuals (curved edges, particles, pulse, cluster hulls, arrows) | agent: code
-- [x] T8: Video URLs merged into JSON data (181/181 techniques) | agent: code
-- [x] T9: Video UI (thumbnail, iframe player, "Open in YouTube", lazy loading) | agent: code
-- [x] T10: Context menu (4 options including "Start flow from here") | agent: code
-- [x] T11: 3 QA cycles (4.0 → 4.6 → 4.025 + fixes) | agent: qa
-- [x] T12: Code review — forceCenter bug fixed, ResizeObserver leak fixed | agent: audit
-- [ ] T13: Push + PR | agent: config
+- [x] T1: Deep research — Judo throws (21 throws, 4 categories, tier list, BJJ context) | agent: research | parallel: yes
+- [x] T2: Deep research — Wrestling takedowns (20+ techniques, chain wrestling tree, 40+ sources) | agent: research | parallel: yes
+- [x] T3: Deep research — BJJ/No-Gi takedowns (24 techniques, 7 clinch positions, ADCC stats) | agent: research | parallel: yes
+- [ ] T4: Research YouTube videos for all new takedown techniques (~70 techniques) | agent: research | parallel: no (depends: T1, T2, T3)
+- [ ] T5: Add new positions to positions.json (8 new standing positions) | agent: code | parallel: no (depends: T1, T2, T3)
+- [ ] T6: Add takedown techniques to JSON files (60-80 techniques with videos, counters, chains) | agent: code | parallel: no (depends: T4, T5)
+- [ ] T7: Add transitions connecting new positions to existing graph | agent: code | parallel: no (depends: T6)
+- [ ] T8: Validate data integrity (all IDs, references, no orphans) | agent: code | parallel: no (depends: T7)
+- [ ] T9: QA with Puppeteer — verify new nodes/edges render, cluster, filter correctly (3 iterations) | agent: qa | parallel: no (depends: T8)
+- [ ] T10: Audit + code review | agent: audit | parallel: no (depends: T9)
+- [ ] T11: Deploy to Vercel | agent: config | parallel: no (depends: T10)
 
 ### Last Checkpoint
-26ee1b0 — fix: context menu sidebar propagation
+850eda2 — fix: remove CSS node-pulse animation
 
 ### Last Validation
 Build: PASS | Tests: N/A | Lint: PASS
 
 ### Last QA
-Feature: Full App Phase 2 | Score: 4.6/5 (iter 2) | Verdict: PASS | Iterations: 3
+Feature: N/A | Score: N/A | Verdict: N/A | Iterations: 0
 
 ### Completed This Session
-- T1-T4: Research (physics + 181 video URLs)
-- T5-T7: Graph refactor into 7 modules, physics tuning, interactions, visuals
-- T8-T9: Video integration (data + UI)
-- T10: Context menu with 4 options
-- T11: 3 QA Puppeteer cycles
-- T12: Code review + fixes (forceCenter, ResizeObserver, CSP, pluralization)
+(none yet)

@@ -1,54 +1,38 @@
-# Night Shift Enriched Spec — 2026-03-26 (Phase 2)
+# Night Shift Enriched Spec — 2026-03-26 (Phase 3: Projections/Takedowns)
 
-## Original Spec
-BJJ Knowledge Graph Phase 2: Graph Physics, Interactions & Video Integration
+## Objective
+Add a complete Projections/Takedowns section to the BJJ Knowledge Graph with the same depth and quality as the existing ground game sections.
 
-### Stack
-- TypeScript + Vite + D3.js v7
-- Bun (package manager), Biome (linter)
+## What to Build
 
-### What to Improve
+### Research (deep dive)
+- Judo throws: te-waza, koshi-waza, ashi-waza, sutemi-waza (~25 throws)
+- Wrestling takedowns: single leg variants, double leg, ankle pick, fireman's carry, duck under, snap down, russian tie series (~20 techniques)
+- BJJ-specific: guard pull, collar drag, arm drag standing, Imanari roll (~10 techniques)
+- No-Gi/ADCC style: body lock, snap down series, 2-on-1 (~10 techniques)
+- Famous practitioners: Travis Stevens, Jordan Burroughs, Buchecha, Andre Galvao, Marcelo Garcia, Nicky Ryan
 
-#### 1. Research Graph Physics Best Practices
-- D3.js force simulation tuning (charge, link distance, collision, velocity decay)
-- Force-directed graph aesthetics (spacing, edge bundling, label readability)
-- Interactive UX patterns (hover, selection, transitions)
-- Node overlap and label collision prevention
-- Cluster-based layouts (category grouping)
-- Smooth physics (damping, centering, gravity wells)
+### New Positions (8)
+over_under_clinch, double_underhooks, collar_tie, russian_tie, body_lock_standing, front_headlock_standing, back_clinch, guard_pull_transition
 
-#### 2. Graph Physics & Interactions
-**Physics:** cluster forces, collision detection, link distance proportional to strength, velocity decay, alpha decay tuning
-**Interactions:** hover glow + size increase + connected edges highlight, edge hover shows technique list, click = zoom + pan + sidebar, double-click = neighborhood focus (dimmed), smooth layout toggle, precise drag, selection state persistence, shift+click multi-select
-**Visuals:** edge thickness by technique count, curved edges (bidirectional), subtle animated particles on edges, node pulse on hover, dynamic label placement, cluster background shapes, better arrows
+### New Techniques (60-80)
+- Tag gi_nogi: judo = mostly gi, wrestling = mostly no-gi, some universal
+- Difficulty, famous_for, counters, attack_chains, video_url for each
+- YouTube videos for every technique
 
-#### 3. YouTube Video Integration
-Find real YouTube videos with timestamps for EVERY technique. Add videoUrl field. UI: embedded iframe player in sidebar + open in new tab option. Show video thumbnail.
+### Transitions
+- standing_neutral → clinch positions
+- clinch → takedown → ground positions
+- Failed takedowns → scrambles → guards
+- Takedown defense → counters
 
-#### 4. Puppeteer QA (3+ iterations)
+### Frontend
+- New nodes/edges render in the graph as a standing/takedown cluster
+- All existing features work (filters, search, flow mode, notes, video player)
 
-## Clarifications from Pre-flight
-
-### Videos
-- Both: embedded iframe player in sidebar AND option to open in YouTube new tab
-- Prioritize quality instructionals from known coaches
-- Timestamp to exact technique demonstration when possible
-
-### Zoom/Neighborhood
-- Double-click on node: dimmed opacity for non-connected nodes (NOT hidden)
-- Camera stays at current zoom, just visual dimming
-
-### Edge Particles
-- Subtle and elegant: small dots moving gently, visible but discreet
-- Direction: sweep = bottom to top, pass = top to bottom, submission = stays at position
-
-### Priorities (NO tradeoffs)
-- Graph physics must FEEL smooth, responsive, beautiful
-- Videos for every technique (181 techniques)
-- All interactions polished
-- 3+ QA iterations
-
-### Do NOT
-- Mention Claude/AI anywhere
-- Break existing features (filters, search, flow mode, notes)
-- Write .md files in French
+## Constraints
+- Continue on branch feat/night-shift-phase2-2026-03-26
+- Bun + Biome
+- No Claude/AI mentions
+- English .md files
+- Deploy to Vercel at the end
