@@ -988,3 +988,186 @@ body {
 		font-size: 11px;
 	}
 }
+
+/* === Tree View === */
+.tree-view {
+	padding: 16px;
+	overflow-y: auto;
+	max-height: calc(100vh - 52px);
+	font-size: 13px;
+}
+
+.tree-view .tree-children.hidden {
+	display: none;
+}
+
+/* L1: Category */
+.tree-category {
+	margin-bottom: 4px;
+}
+
+.tree-category-header {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding: 8px 10px;
+	background: var(--surface);
+	border: 1px solid var(--primary);
+	border-radius: 6px;
+	cursor: pointer;
+	transition: background 0.15s;
+	user-select: none;
+}
+
+.tree-category-header:hover {
+	background: var(--primary);
+}
+
+.tree-category-label {
+	font-size: 15px;
+	font-weight: 700;
+	letter-spacing: 0.02em;
+}
+
+.tree-category > .tree-children {
+	padding-left: 16px;
+	margin-top: 2px;
+}
+
+/* L2: Position */
+.tree-position {
+	margin-bottom: 2px;
+}
+
+.tree-position-header {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding: 6px 10px;
+	border-radius: 4px;
+	cursor: pointer;
+	transition: background 0.15s;
+	user-select: none;
+}
+
+.tree-position-header:hover {
+	background: rgba(15, 52, 96, 0.5);
+}
+
+.tree-position-name {
+	font-weight: 600;
+	color: var(--text);
+	cursor: pointer;
+}
+
+.tree-position-name:hover {
+	color: var(--accent);
+	text-decoration: underline;
+}
+
+.tree-position > .tree-children {
+	padding-left: 20px;
+}
+
+/* L3: Technique type group */
+.tree-type-group {
+	margin-bottom: 1px;
+}
+
+.tree-type-group-header {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding: 4px 8px;
+	border-radius: 3px;
+	cursor: pointer;
+	transition: background 0.15s;
+	user-select: none;
+}
+
+.tree-type-group-header:hover {
+	background: rgba(15, 52, 96, 0.3);
+}
+
+.tree-type-group-label {
+	font-weight: 600;
+	font-size: 12px;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+}
+
+.tree-type-group > .tree-children {
+	padding-left: 22px;
+}
+
+/* L4: Technique leaf */
+.tree-technique {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding: 3px 8px;
+	border-radius: 3px;
+	cursor: pointer;
+	transition: background 0.15s;
+}
+
+.tree-technique:hover {
+	background: rgba(233, 69, 96, 0.1);
+}
+
+.tree-technique-name {
+	color: var(--text);
+	font-size: 13px;
+}
+
+.tree-diff-badge {
+	font-size: 10px;
+	padding: 0 4px;
+	border: 1px solid;
+	border-radius: 3px;
+	text-transform: capitalize;
+	line-height: 1.5;
+}
+
+.tree-gi-tag {
+	font-size: 10px;
+	padding: 0 4px;
+	border-radius: 3px;
+	background: rgba(15, 52, 96, 0.5);
+	color: var(--text-muted);
+	line-height: 1.5;
+}
+
+/* Toggle arrow */
+.tree-toggle {
+	font-size: 12px;
+	color: var(--text-muted);
+	width: 14px;
+	text-align: center;
+	flex-shrink: 0;
+}
+
+/* Count badge */
+.tree-count {
+	font-size: 11px;
+	color: var(--text-muted);
+	margin-left: 2px;
+}
+
+/* Scrollbar for tree view */
+.tree-view::-webkit-scrollbar {
+	width: 6px;
+}
+
+.tree-view::-webkit-scrollbar-track {
+	background: transparent;
+}
+
+.tree-view::-webkit-scrollbar-thumb {
+	background: var(--primary);
+	border-radius: 3px;
+}
+
+.tree-view::-webkit-scrollbar-thumb:hover {
+	background: #1a4a8a;
+}
