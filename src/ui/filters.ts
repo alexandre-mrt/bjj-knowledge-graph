@@ -1,4 +1,5 @@
 import type { ActiveFilters, GiNogiMode, OnFilterChange, TechniqueType } from "../types";
+import { capitalize } from "../types";
 
 const TECHNIQUE_TYPES: TechniqueType[] = [
 	"submission",
@@ -115,8 +116,4 @@ function emitChange(): void {
 	if (onChange) {
 		onChange(getActiveFilters());
 	}
-}
-
-function capitalize(s: string): string {
-	return s.charAt(0).toUpperCase() + s.slice(1);
 }

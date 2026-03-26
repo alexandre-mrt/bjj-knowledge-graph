@@ -134,3 +134,21 @@ export interface TechniqueNote {
 }
 
 export type NotesStore = Record<string, TechniqueNote>;
+
+// === Shared utilities ===
+
+const ESC_MAP: Record<string, string> = {
+	"&": "&amp;",
+	"<": "&lt;",
+	">": "&gt;",
+	'"': "&quot;",
+	"'": "&#39;",
+};
+
+export function escapeHtml(s: string): string {
+	return s.replace(/[&<>"']/g, (ch) => ESC_MAP[ch] ?? ch);
+}
+
+export function capitalize(s: string): string {
+	return s.charAt(0).toUpperCase() + s.slice(1);
+}
