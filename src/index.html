@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https://img.youtube.com; frame-src https://www.youtube.com;" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https://img.youtube.com; frame-src https://www.youtube.com https://*.supabase.co; connect-src 'self' https://*.supabase.co;" />
     <title>BJJ Knowledge Graph</title>
     <link rel="stylesheet" href="./styles.css" />
   </head>
@@ -17,7 +17,18 @@
 
       <div id="filters"></div>
 
-      <div class="toolbar-actions">
+      <div class="view-switcher">
+        <button class="view-btn active" data-view="graph">Graph</button>
+        <button class="view-btn" data-view="list">List</button>
+        <button class="view-btn" data-view="tree">Tree</button>
+        <button class="view-btn" data-view="cards">Cards</button>
+      </div>
+
+      <button id="learning-toggle" type="button" title="Learning Progress">Progress</button>
+
+      <div id="auth-container"></div>
+
+      <div class="graph-controls">
         <button id="layout-toggle" type="button" title="Toggle layout">Force Layout</button>
         <button id="flow-toggle" type="button" title="Toggle flow mode">Flow Mode</button>
       </div>

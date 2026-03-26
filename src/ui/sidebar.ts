@@ -1,12 +1,8 @@
+import { getConfidence, isLearned, markLearned, unmarkLearned } from "../learning";
+import { syncAfterLearn, syncAfterUnlearn } from "../supabase/sync-manager";
 import type { GraphData, Position, Technique, TechniqueType } from "../types";
-import { THEME, TYPE_COLORS, capitalize, escapeHtml } from "../types";
+import { DIFFICULTY_COLORS, THEME, TYPE_COLORS, capitalize, escapeHtml } from "../types";
 import { getNote, renderNoteEditor } from "./notes";
-
-const DIFFICULTY_COLORS: Record<string, string> = {
-	beginner: "#22c55e",
-	intermediate: "#eab308",
-	advanced: "#ef4444",
-};
 
 function extractYouTubeVideoId(url: string): string | null {
 	try {
@@ -209,6 +205,33 @@ function buildVideoPlayer(tech: Technique): string {
 	`;
 }
 
+function buildLearnedToggle(techId: string): string {
+	const learned = isLearned(techId);
+	const confidence = getConfidence(techId);
+	const checkedAttr = learned ? "checked" : "";
+	const starsHtml = learned ? buildConfidenceStars(techId, confidence) : "";
+
+	return `
+		<div class="learned-toggle" data-learned-tech="${escapeHtml(techId)}">
+			<label class="learned-checkbox-label" title="Mark as learned">
+				<input type="checkbox" class="learned-checkbox" data-learned-cb="${escapeHtml(techId)}" ${checkedAttr} />
+				<span class="learned-checkmark">${learned ? "&#10003;" : ""}</span>
+			</label>
+			${starsHtml}
+		</div>
+	`;
+}
+
+function buildConfidenceStars(techId: string, confidence: number): string {
+	let html = `<span class="confidence-stars" data-confidence-for="${escapeHtml(techId)}">`;
+	for (let i = 1; i <= 5; i++) {
+		const filled = i <= confidence ? "filled" : "";
+		html += `<span class="confidence-star ${filled}" data-star-value="${i}">&#9733;</span>`;
+	}
+	html += "</span>";
+	return html;
+}
+
 function buildTechniqueCard(tech: Technique, hasNote: boolean): string {
 	const diffColor = DIFFICULTY_COLORS[tech.difficulty ?? ""] ?? THEME.textMuted;
 	const giTag = tech.gi && tech.noGi ? "Universal" : tech.gi ? "Gi" : "No-Gi";
@@ -216,6 +239,7 @@ function buildTechniqueCard(tech: Technique, hasNote: boolean): string {
 	return `
 		<div class="technique-card" data-technique-id="${escapeHtml(tech.id)}">
 			<div class="technique-header">
+				${buildLearnedToggle(tech.id)}
 				<span class="technique-name">${escapeHtml(tech.name)}</span>
 				${hasNote ? '<span class="note-badge" title="Has notes">&#128221;</span>' : ""}
 				${buildVideoThumbnail(tech)}
@@ -248,6 +272,9 @@ function attachTechniqueHandlers(container: HTMLElement, techniques: Technique[]
 			toggleTechniqueDetails(card, tech);
 		});
 	}
+
+	// Learned toggle handlers
+	attachLearnedHandlers(container);
 
 	// Sidebar type filter buttons
 	const filterBtns = container.querySelectorAll<HTMLElement>("[data-filter-type]");
@@ -354,6 +381,70 @@ function handleTechniqueLinkClick(link: HTMLAnchorElement): void {
 	} else if (onPositionNavigate) {
 		// Different position: navigate the graph to that node
 		onPositionNavigate(positionId);
+	}
+}
+
+// === Learned toggle handlers ===
+
+function attachLearnedHandlers(container: HTMLElement): void {
+	const checkboxes = container.querySelectorAll<HTMLInputElement>(".learned-checkbox");
+	for (const cb of checkboxes) {
+		cb.addEventListener("click", (e) => e.stopPropagation());
+		cb.addEventListener("change", (e) => {
+			e.stopPropagation();
+			const techId = cb.dataset.learnedCb;
+			if (!techId) return;
+			if (cb.checked) {
+				markLearned(techId);
+				syncAfterLearn(techId, 3);
+			} else {
+				unmarkLearned(techId);
+				syncAfterUnlearn(techId);
+			}
+			// Re-render the toggle area
+			const toggleEl = cb.closest<HTMLElement>("[data-learned-tech]");
+			if (toggleEl) {
+				toggleEl.outerHTML = buildLearnedToggle(techId);
+				// Re-attach handlers for this new element
+				const card = container.querySelector<HTMLElement>(
+					`[data-technique-id="${CSS.escape(techId)}"]`,
+				);
+				if (card) {
+					const newCb = card.querySelector<HTMLInputElement>(".learned-checkbox");
+					if (newCb) {
+						newCb.addEventListener("click", (ev) => ev.stopPropagation());
+						newCb.addEventListener("change", () => {
+							if (currentPositionId) openSidebar(currentPositionId);
+						});
+					}
+					attachStarHandlers(card);
+				}
+			}
+		});
+	}
+
+	attachStarHandlers(container);
+}
+
+function attachStarHandlers(container: HTMLElement): void {
+	const starSpans = container.querySelectorAll<HTMLElement>(".confidence-star");
+	for (const star of starSpans) {
+		star.addEventListener("click", (e) => {
+			e.stopPropagation();
+			const value = Number(star.dataset.starValue);
+			const starsContainer = star.closest<HTMLElement>("[data-confidence-for]");
+			if (!starsContainer) return;
+			const techId = starsContainer.dataset.confidenceFor;
+			if (!techId || Number.isNaN(value)) return;
+			markLearned(techId, value);
+			syncAfterLearn(techId, value);
+			// Update star display
+			const allStars = starsContainer.querySelectorAll<HTMLElement>(".confidence-star");
+			for (const s of allStars) {
+				const sv = Number(s.dataset.starValue);
+				s.classList.toggle("filled", sv <= value);
+			}
+		});
 	}
 }
 

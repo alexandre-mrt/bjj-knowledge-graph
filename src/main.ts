@@ -4,16 +4,24 @@ import {
 	getCurrentLayout,
 	highlightChain,
 	highlightNode,
-	initGraph,
 	resetHighlights,
 	switchLayout,
 } from "./graph";
-import { initFilters } from "./ui/filters";
+import { initSyncManager } from "./supabase/sync-manager";
+import { initAuthUI } from "./ui/auth-ui";
+import { getActiveFilters, initFilters } from "./ui/filters";
 import { activateChainFromTechnique, initFlowMode } from "./ui/flow-mode";
+import { initLearningPanel } from "./ui/learning-panel";
 import { initLegend } from "./ui/legend";
 import { initMinimap } from "./ui/minimap";
 import { initSearch } from "./ui/search";
 import { closeSidebar, initSidebar, openSidebar } from "./ui/sidebar";
+import {
+	getActiveView,
+	initViewSwitcher,
+	notifyFiltersChanged,
+	switchView,
+} from "./views/view-switcher";
 
 async function init(): Promise<void> {
 	const data = await loadGraphData();
@@ -22,12 +30,6 @@ async function init(): Promise<void> {
 	if (!container) {
 		throw new Error("Missing #graph-container element");
 	}
-
-	// Init graph with node click handler
-	initGraph(container, data, (nodeId) => {
-		openSidebar(nodeId);
-		highlightNode(nodeId);
-	});
 
 	// Init sidebar with technique-to-flow handler + position navigate handler
 	initSidebar(
@@ -42,26 +44,45 @@ async function init(): Promise<void> {
 		},
 	);
 
-	// Init filters
+	// Init view switcher (handles graph init internally)
+	initViewSwitcher(data, {
+		onNodeClick: (nodeId) => {
+			openSidebar(nodeId);
+			if (getActiveView() === "graph") {
+				highlightNode(nodeId);
+			}
+		},
+		getActiveFilters,
+	});
+
+	// Render the default graph view
+	switchView("graph");
+
+	// Init filters — notify active view on change
 	initFilters((filters) => {
-		applyFilters(filters);
+		notifyFiltersChanged(filters);
 	});
 
 	// Init search
 	initSearch(data, (id, kind) => {
 		if (!id) {
-			resetHighlights();
+			if (getActiveView() === "graph") {
+				resetHighlights();
+			}
 			return;
 		}
 
 		if (kind === "position") {
-			highlightNode(id);
+			if (getActiveView() === "graph") {
+				highlightNode(id);
+			}
 			openSidebar(id);
 		} else {
-			// Find the position for this technique
 			const tech = data.techniques.find((t) => t.id === id);
 			if (tech) {
-				highlightNode(tech.fromPosition);
+				if (getActiveView() === "graph") {
+					highlightNode(tech.fromPosition);
+				}
 				openSidebar(tech.fromPosition);
 			}
 		}
@@ -89,9 +110,19 @@ async function init(): Promise<void> {
 		});
 	}
 
+	// Init learning panel
+	initLearningPanel(data, (positionId) => {
+		highlightNode(positionId);
+		openSidebar(positionId);
+	});
+
 	// Init legend and minimap
 	initLegend();
 	initMinimap();
+
+	// Init cloud sync and auth UI (no-op if Supabase not configured)
+	initSyncManager();
+	initAuthUI();
 
 	console.log("BJJ Knowledge Graph initialized");
 }
