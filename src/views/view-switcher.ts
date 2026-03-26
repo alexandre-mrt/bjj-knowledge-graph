@@ -1,6 +1,8 @@
 import { applyFilters, initGraph } from "../graph";
 import type { ActiveFilters, GraphData, OnNodeClick } from "../types";
+import { renderCardView } from "./card-view";
 import { renderListView } from "./list-view";
+import { renderTreeView } from "./tree-view";
 
 // === Types ===
 
@@ -54,10 +56,10 @@ export function switchView(viewName: ViewName): void {
 			renderListViewWrapper(container);
 			break;
 		case "tree":
-			renderPlaceholder(container, "Tree View");
+			renderTreeViewWrapper(container);
 			break;
 		case "cards":
-			renderPlaceholder(container, "Cards View");
+			renderCardViewWrapper(container);
 			break;
 	}
 }
@@ -81,8 +83,22 @@ export function notifyFiltersChanged(filters: ActiveFilters): void {
 			}
 			break;
 		}
-		default:
+		case "tree": {
+			const treeContainer = document.getElementById("graph-container");
+			if (treeContainer) {
+				treeContainer.innerHTML = "";
+				renderTreeViewWrapper(treeContainer);
+			}
 			break;
+		}
+		case "cards": {
+			const cardContainer = document.getElementById("graph-container");
+			if (cardContainer) {
+				cardContainer.innerHTML = "";
+				renderCardViewWrapper(cardContainer);
+			}
+			break;
+		}
 	}
 }
 
@@ -106,12 +122,22 @@ function renderListViewWrapper(container: HTMLElement): void {
 	});
 }
 
-function renderPlaceholder(container: HTMLElement, title: string): void {
-	const wrapper = document.createElement("div");
-	wrapper.style.cssText =
-		"display:flex;align-items:center;justify-content:center;height:100%;color:var(--text-muted);font-size:18px;padding-top:60px;";
-	wrapper.textContent = `${title} coming soon`;
-	container.appendChild(wrapper);
+function renderTreeViewWrapper(container: HTMLElement): void {
+	if (!storedData || !storedCallbacks) return;
+
+	const filters = storedCallbacks.getActiveFilters();
+	renderTreeView(container, storedData, filters, (positionId) => {
+		storedCallbacks?.onNodeClick(positionId);
+	});
+}
+
+function renderCardViewWrapper(container: HTMLElement): void {
+	if (!storedData || !storedCallbacks) return;
+
+	const filters = storedCallbacks.getActiveFilters();
+	renderCardView(container, storedData, filters, (positionId) => {
+		storedCallbacks?.onNodeClick(positionId);
+	});
 }
 
 // === DOM helpers ===
