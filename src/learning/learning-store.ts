@@ -24,11 +24,18 @@ function load(): StoredData {
 	try {
 		const raw = localStorage.getItem(STORAGE_KEY);
 		if (!raw) return { techniques: {}, experienceLevel: DEFAULT_EXPERIENCE };
-		const parsed = JSON.parse(raw) as StoredData;
-		return {
-			techniques: parsed.techniques ?? {},
-			experienceLevel: parsed.experienceLevel ?? DEFAULT_EXPERIENCE,
-		};
+		const parsed = JSON.parse(raw);
+		const techniques =
+			parsed.techniques &&
+			typeof parsed.techniques === "object" &&
+			!Array.isArray(parsed.techniques)
+				? (parsed.techniques as StoredData["techniques"])
+				: {};
+		const experienceLevel =
+			typeof parsed.experienceLevel === "string"
+				? (parsed.experienceLevel as ExperienceLevel)
+				: DEFAULT_EXPERIENCE;
+		return { techniques, experienceLevel };
 	} catch {
 		return { techniques: {}, experienceLevel: DEFAULT_EXPERIENCE };
 	}

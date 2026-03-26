@@ -100,9 +100,15 @@ export async function fetchLearnedTechniques(): Promise<ReadonlyArray<LearnedTec
 	const client = getSupabaseClient();
 	if (!client) return null;
 
+	const {
+		data: { user },
+	} = await client.auth.getUser();
+	if (!user) return null;
+
 	const { data, error } = await client
 		.from("learned_techniques")
 		.select("*")
+		.eq("user_id", user.id)
 		.order("learned_at", { ascending: false });
 
 	if (error) {
@@ -117,6 +123,9 @@ export async function markTechniqueLearned(
 	techniqueId: string,
 	confidence: number,
 ): Promise<LearnedTechnique | null> {
+	if (!techniqueId || typeof techniqueId !== "string") return null;
+	const clampedConfidence = Math.max(1, Math.min(5, Math.round(confidence)));
+
 	const client = getSupabaseClient();
 	if (!client) return null;
 
@@ -131,7 +140,7 @@ export async function markTechniqueLearned(
 			{
 				user_id: user.id,
 				technique_id: techniqueId,
-				confidence_level: confidence,
+				confidence_level: clampedConfidence,
 			},
 			{ onConflict: "user_id,technique_id" },
 		)
@@ -147,6 +156,8 @@ export async function markTechniqueLearned(
 }
 
 export async function unmarkTechniqueLearned(techniqueId: string): Promise<boolean> {
+	if (!techniqueId || typeof techniqueId !== "string") return false;
+
 	const client = getSupabaseClient();
 	if (!client) return false;
 
@@ -173,9 +184,15 @@ export async function fetchLearningGoals(): Promise<ReadonlyArray<LearningGoal> 
 	const client = getSupabaseClient();
 	if (!client) return null;
 
+	const {
+		data: { user },
+	} = await client.auth.getUser();
+	if (!user) return null;
+
 	const { data, error } = await client
 		.from("learning_goals")
 		.select("*")
+		.eq("user_id", user.id)
 		.order("created_at", { ascending: false });
 
 	if (error) {
