@@ -168,15 +168,13 @@ export function initGraph(
 
 	renderGraph(linkNums);
 
-	// Clean up previous observer if re-initializing
+	// Resize: only update SVG dimensions, never restart simulation
 	if (resizeObserver) resizeObserver.disconnect();
 	resizeObserver = new ResizeObserver(() => {
 		if (!state) return;
 		state.width = container.clientWidth;
 		state.height = container.clientHeight;
 		state.svg.attr("width", state.width).attr("height", state.height);
-		state.simulation.force("center", d3.forceCenter(state.width / 2, state.height / 2));
-		state.simulation.alpha(0.3).restart();
 	});
 	resizeObserver.observe(container);
 }
