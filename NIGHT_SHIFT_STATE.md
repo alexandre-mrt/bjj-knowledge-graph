@@ -2,7 +2,8 @@
 
 ### Timing
 - Started: 2026-03-26T22:00:00+01:00
-- Finished: (in progress)
+- Finished: 2026-03-26T03:15:00+01:00
+- Duration: ~5h15m
 
 ### Spec
 NIGHT_SHIFT_ENRICHED_SPEC.md
@@ -26,7 +27,7 @@ Execution
 - [x] T13: Content enrichment — +26 techniques, +9 transitions, 100+ attack chains enriched | agent: code | parallel: no (depends: T4) | has_ui: no | contract: no
 - [x] T14: Frontend polish — 3 QA cycles (4.3 → 4.4 → 4.55), all fixes applied | agent: qa | has_ui: yes
 - [x] T15: Audit loops — code review + security audit, XSS fixes, CSP, dedup | agent: audit | has_ui: no
-- [ ] T16: GitHub repo creation + PR | agent: config | parallel: no (depends: T15) | has_ui: no | contract: no
+- [x] T16: GitHub repo creation + PR #1 | agent: config | has_ui: no
 
 ### Last Checkpoint
 f89db2a — security: escape tooltip/flow-mode HTML, add CSP header
@@ -47,3 +48,4 @@ Feature: Full App | Score: 4.55/5 | Verdict: PASS | Iterations: 3
 - T6-T12: Complete UI (graph, sidebar, filters, search, flow mode, theme, notes)
 - T14: 3 QA cycles passed (4.3 → 4.4 → 4.55/5)
 - T15: Code review + security audit — XSS fixed, CSP added, utilities deduplicated
+- T16: GitHub private repo + PR #1 created
