@@ -18,9 +18,9 @@ Execution
 - [x] T5: Refactor graph.ts into 7 modules + physics + interactions + visuals (all-in-one) | agent: code | has_ui: yes
 - [x] T6: Interactions included in T5 (hover glow, click zoom, dbl-click, multi-select, context menu) | agent: code | has_ui: yes
 - [x] T7: Visuals included in T5 (curved edges, particles, pulse, cluster hulls, arrows) | agent: code | has_ui: yes
-- [ ] T8: Update JSON data with videoUrl fields for all techniques | agent: code | parallel: no (depends: T2, T3, T4) | has_ui: no | contract: no
+- [x] T8: Update JSON data with videoUrl fields (181/181 techniques matched) | agent: code | has_ui: no
 - [ ] T9: Build video UI — iframe player in sidebar + open in new tab + thumbnail | agent: code | parallel: no (depends: T8) | has_ui: yes | contract: yes
-- [ ] T10: Context menu (right-click) on nodes | agent: code | parallel: no (depends: T6) | has_ui: yes | contract: yes
+- [x] T10: Context menu included in T5 (right-click with 3 options) | agent: code | has_ui: yes
 - [ ] T11: Puppeteer QA iterations (min 3 cycles) | agent: qa | parallel: no (depends: T5-T10) | has_ui: yes | contract: yes
 - [ ] T12: Audit loops — code review + security | agent: audit | parallel: no (depends: all) | has_ui: no | contract: no
 - [ ] T13: Push + PR | agent: config | parallel: no (depends: T12) | has_ui: no | contract: no
