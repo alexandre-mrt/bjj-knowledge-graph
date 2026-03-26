@@ -1,1276 +1,951 @@
 [
-  {
-    "id": "rnc",
-    "name": "Rear Naked Choke",
-    "description": "From back control, slide choking arm under chin, connect hands behind head, expand chest. Primary finish from any back control position. The most common submission in all of BJJ.",
-    "from_position": "back_control_hooks",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "universal",
-    "difficulty": "beginner",
-    "style": "offensive",
-    "counters": [
-      "back_escape_to_guard"
-    ],
-    "famous_for": "Marcelo Garcia",
-    "video_keywords": "rear naked choke back control RNC",
-    "attack_chains": [
-      "mandible_strangle",
-      "armbar_from_back"
-    ]
-  },
-  {
-    "id": "armbar_from_mount",
-    "name": "Armbar from Mount",
-    "description": "From mount or S-mount, isolate one arm, pivot hips, throw leg over opponent's head. Pinch knees and extend hips for the finish. Roger Gracie's secondary mount attack.",
-    "from_position": "mount",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "universal",
-    "difficulty": "beginner",
-    "style": "offensive",
-    "counters": [
-      "mount_elbow_knee_escape",
-      "posture_in_closed_guard",
-      "mount_trap_and_roll"
-    ],
-    "famous_for": "Roger Gracie",
-    "video_keywords": "armbar from mount BJJ",
-    "attack_chains": [
-      "arm_triangle_mount",
-      "cross_collar_choke_mount",
-      "mounted_triangle"
-    ]
-  },
-  {
-    "id": "armbar_from_guard",
-    "name": "Armbar from Closed Guard",
-    "description": "From closed guard, control one arm by gripping sleeve and pulling across centerline. Open guard, place foot on hip, pivot hips high and throw leg over head. Classic BJJ submission.",
-    "from_position": "closed_guard",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "universal",
-    "difficulty": "beginner",
-    "style": "offensive",
-    "counters": [
-      "posture_in_closed_guard",
-      "stack_pass_gi"
-    ],
-    "famous_for": "Roger Gracie",
-    "video_keywords": "armbar closed guard BJJ fundamental",
-    "attack_chains": [
-      "triangle_from_guard",
-      "omoplata",
-      "hip_bump_sweep"
-    ]
-  },
-  {
-    "id": "armbar_from_back",
-    "name": "Armbar from Back Control",
-    "description": "When opponent defends the choke from back control, transition to armbar by extending the trapped arm. Available from straight jacket position.",
-    "from_position": "back_control_hooks",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "back_escape_to_guard"
-    ],
-    "famous_for": "Mendes Brothers",
-    "video_keywords": "armbar from back control BJJ",
-    "attack_chains": [
-      "rnc"
-    ]
-  },
-  {
-    "id": "armbar_from_kob",
-    "name": "Armbar from Knee on Belly",
-    "description": "From knee on belly, opponent pushes on the knee exposing the arm. Step over the head and drop back for the armbar finish.",
-    "from_position": "knee_on_belly",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "kob_push_knee_escape"
-    ],
-    "famous_for": "General",
-    "video_keywords": "armbar knee on belly BJJ",
-    "attack_chains": [
-      "collar_choke_kob",
-      "baseball_bat_choke"
-    ]
-  },
-  {
-    "id": "triangle_from_guard",
-    "name": "Triangle Choke from Closed Guard",
-    "description": "From closed guard, break posture, control one arm, hips up, throw one leg over opponent's shoulder. Lock the triangle by connecting foot to knee. Angle perpendicular and squeeze.",
-    "from_position": "closed_guard",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "universal",
-    "difficulty": "beginner",
-    "style": "offensive",
-    "counters": [
-      "posture_in_closed_guard",
-      "stack_pass_gi"
-    ],
-    "famous_for": "Craig Jones",
-    "video_keywords": "triangle choke closed guard BJJ",
-    "attack_chains": [
-      "armbar_from_guard",
-      "omoplata"
-    ]
-  },
-  {
-    "id": "kimura_side_control",
-    "name": "Kimura from Side Control",
-    "description": "From side control, grab the wrist of the near arm, switch hips toward legs, thread far arm under elbow for figure-four grip. Sit back and rotate arm behind back.",
-    "from_position": "side_control",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "universal",
-    "difficulty": "beginner",
-    "style": "offensive",
-    "counters": [
-      "side_control_shrimp_to_guard"
-    ],
-    "famous_for": "Roger Gracie",
-    "video_keywords": "kimura side control BJJ fundamental",
-    "attack_chains": [
-      "mount_transition_from_side",
-      "arm_triangle_side_control",
-      "americana_side_control"
-    ]
-  },
-  {
-    "id": "kimura_half_guard",
-    "name": "Kimura from Half Guard (Bottom)",
-    "description": "From bottom half guard, grab opponent's posting wrist and apply kimura figure-four grip. Use the half guard position to prevent escape while finishing.",
-    "from_position": "half_guard",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "half_guard_to_deep_half"
-    ],
-    "famous_for": "Buchecha",
-    "video_keywords": "kimura half guard bottom BJJ",
-    "attack_chains": [
-      "half_guard_sweep_underhook"
-    ]
-  },
-  {
-    "id": "kimura_north_south",
-    "name": "Kimura from North-South",
-    "description": "From north-south position, isolate opponent's arm and apply kimura figure-four grip with body weight pinning them down.",
-    "from_position": "north_south",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "side_control_shrimp_to_guard"
-    ],
-    "famous_for": "General",
-    "video_keywords": "kimura north south position BJJ",
-    "attack_chains": [
-      "north_south_choke"
-    ]
-  },
-  {
-    "id": "americana_side_control",
-    "name": "Americana from Side Control",
-    "description": "From side control, push opponent's wrist to mat, figure-four grip with hand under elbow. Keep elbow pinned close to body. Paint the hand toward hip while keeping elbow stationary.",
-    "from_position": "side_control",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "universal",
-    "difficulty": "beginner",
-    "style": "offensive",
-    "counters": [
-      "side_control_shrimp_to_guard"
-    ],
-    "famous_for": "Roger Gracie",
-    "video_keywords": "americana side control BJJ fundamental",
-    "attack_chains": [
-      "mount_transition_from_side",
-      "kimura_side_control"
-    ]
-  },
-  {
-    "id": "guillotine_standing",
-    "name": "Guillotine from Standing",
-    "description": "When opponent shoots for a takedown, sprawl and wrap arm around their neck. Squeeze with full body. Works from standing and falls to guard.",
-    "from_position": "standing_neutral",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "posture_in_closed_guard",
-      "mount_transition_from_side",
-      "body_lock_pass"
-    ],
-    "famous_for": "Marcelo Garcia",
-    "video_keywords": "guillotine choke standing takedown defense",
-    "attack_chains": [
-      "anaconda_choke",
-      "arm_drag_to_back",
-      "darce_choke"
-    ]
-  },
-  {
-    "id": "guillotine_butterfly",
-    "name": "Guillotine from Butterfly Guard",
-    "description": "From butterfly guard, when opponent's head drops low, wrap the arm around their neck for the guillotine. Pull guard closed or use butterfly hooks for finish.",
-    "from_position": "butterfly_guard",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "posture_in_closed_guard",
-      "mount_transition_from_side",
-      "body_lock_pass"
-    ],
-    "famous_for": "Marcelo Garcia",
-    "video_keywords": "guillotine butterfly guard Marcelo Garcia",
-    "attack_chains": [
-      "butterfly_hook_sweep",
-      "arm_drag_to_back"
-    ]
-  },
-  {
-    "id": "omoplata",
-    "name": "Omoplata",
-    "description": "From guard, use the leg to force opponent's arm behind their back in a kimura-like motion. Isolate the shoulder and apply rotational pressure.",
-    "from_position": "closed_guard",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "posture_in_closed_guard",
-      "stack_pass_gi",
-      "hip_bump_sweep"
-    ],
-    "famous_for": "General",
-    "video_keywords": "omoplata closed guard BJJ",
-    "attack_chains": [
-      "armbar_from_guard",
-      "triangle_from_guard"
-    ]
-  },
-  {
-    "id": "straight_ankle_lock",
-    "name": "Straight Ankle Lock",
-    "description": "From standard ashi garami, wrap the forearm around the Achilles tendon, grip your own wrist, and extend hips to apply pressure to the ankle joint.",
-    "from_position": "standard_ashi",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "universal",
-    "difficulty": "beginner",
-    "style": "offensive",
-    "counters": [
-      "inside_heel_hook",
-      "straight_ankle_lock"
-    ],
-    "famous_for": "Caio Terra",
-    "video_keywords": "straight ankle lock ashi garami BJJ",
-    "attack_chains": [
-      "inside_heel_hook",
-      "toe_hold"
-    ]
-  },
-  {
-    "id": "hip_bump_sweep",
-    "name": "Hip Bump Sweep",
-    "description": "When opponent sits upright in closed guard, immediately sit up with them, post hand behind, bump hips forward to knock them backward. Follow into mount.",
-    "from_position": "closed_guard",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "universal",
-    "difficulty": "beginner",
-    "style": "offensive",
-    "counters": [
-      "posture_in_closed_guard",
-      "kimura_half_guard"
-    ],
-    "famous_for": "Roger Gracie",
-    "video_keywords": "hip bump sweep closed guard mount",
-    "attack_chains": [
-      "guillotine_closed_guard",
-      "armbar_from_mount",
-      "cross_collar_choke_mount",
-      "kimura_closed_guard"
-    ]
-  },
-  {
-    "id": "scissor_sweep",
-    "name": "Scissor Sweep",
-    "description": "From closed guard with collar and sleeve grip, open guard, place shin across opponent's belly as a frame. Pull with grips and kick with bottom leg to sweep to mount.",
-    "from_position": "closed_guard",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "universal",
-    "difficulty": "beginner",
-    "style": "offensive",
-    "counters": [
-      "posture_in_closed_guard"
-    ],
-    "famous_for": "Roger Gracie",
-    "video_keywords": "scissor sweep closed guard BJJ fundamental",
-    "attack_chains": [
-      "armbar_from_mount",
-      "cross_collar_choke_mount"
-    ]
-  },
-  {
-    "id": "pendulum_sweep",
-    "name": "Pendulum Sweep (Flower Sweep)",
-    "description": "From closed guard, control one arm and collar. Open guard, swing outside leg wide and high in a pendulum motion. Use momentum to off-balance and sweep to mount.",
-    "from_position": "closed_guard",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "posture_in_closed_guard"
-    ],
-    "famous_for": "Roger Gracie",
-    "video_keywords": "pendulum sweep flower sweep closed guard",
-    "attack_chains": [
-      "armbar_from_mount",
-      "cross_collar_choke_mount"
-    ]
-  },
-  {
-    "id": "butterfly_hook_sweep",
-    "name": "Butterfly Hook Sweep",
-    "description": "From butterfly guard, establish deep underhook. Load opponent's weight onto the hooking foot. Fall to the underhook side while elevating with the hook to sweep.",
-    "from_position": "butterfly_guard",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "universal",
-    "difficulty": "beginner",
-    "style": "offensive",
-    "counters": [
-      "over_under_pass_gi",
-      "kimura_half_guard",
-      "body_lock_pass"
-    ],
-    "famous_for": "Marcelo Garcia",
-    "video_keywords": "butterfly hook sweep Marcelo Garcia BJJ",
-    "attack_chains": [
-      "arm_triangle_mount",
-      "guillotine_butterfly",
-      "cross_collar_choke_mount",
-      "arm_drag_to_back"
-    ]
-  },
-  {
-    "id": "elevator_sweep",
-    "name": "Elevator Sweep",
-    "description": "From butterfly guard, deep hook under thigh with overhook on opponent's arm. Elevate with hook while pulling with overhook to roll them over.",
-    "from_position": "butterfly_guard",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "universal",
-    "difficulty": "beginner",
-    "style": "offensive",
-    "counters": [
-      "posture_in_closed_guard",
-      "body_lock_pass"
-    ],
-    "famous_for": "Marcelo Garcia",
-    "video_keywords": "elevator sweep butterfly guard BJJ",
-    "attack_chains": [
-      "cross_collar_choke_mount",
-      "arm_drag_to_back"
-    ]
-  },
-  {
-    "id": "arm_drag_to_back",
-    "name": "Arm Drag to Back Take",
-    "description": "Grab same-side wrist, cup around tricep, side-step and swing arm past. Creates access to opponent's back. Works from butterfly, standing, or seated guard.",
-    "from_position": "butterfly_guard",
-    "to_position": "back_control_hooks",
-    "type": "transition",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass",
-      "body_lock_pass"
-    ],
-    "famous_for": "Marcelo Garcia",
-    "video_keywords": "arm drag back take Marcelo Garcia",
-    "attack_chains": [
-      "butterfly_hook_sweep",
-      "rnc"
-    ]
-  },
-  {
-    "id": "x_guard_technical_standup",
-    "name": "X-Guard Technical Stand-Up Sweep",
-    "description": "From X-guard, push the leg off the shoulder and come up to standing while controlling the ankle. Classic X-guard sweep to top position.",
-    "from_position": "x_guard",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass",
-      "body_lock_pass"
-    ],
-    "famous_for": "Marcelo Garcia",
-    "video_keywords": "X guard technical standup sweep",
-    "attack_chains": [
-      "cross_collar_choke_mount",
-      "north_south_choke"
-    ]
-  },
-  {
-    "id": "x_guard_overhead_sweep",
-    "name": "X-Guard Overhead Sweep",
-    "description": "From X-guard, elevate the opponent overhead using the leg on the shoulder. Use both legs to launch them over for the sweep.",
-    "from_position": "x_guard",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass",
-      "body_lock_pass"
-    ],
-    "famous_for": "Marcelo Garcia",
-    "video_keywords": "X guard overhead sweep Marcelo Garcia",
-    "attack_chains": [
-      "arm_triangle_mount",
-      "north_south_choke"
-    ]
-  },
-  {
-    "id": "x_guard_back_take",
-    "name": "X-Guard Back Take",
-    "description": "From X-guard, instead of sweeping, climb behind the opponent using the X-guard hooks as a platform. Establish seatbelt and hooks.",
-    "from_position": "x_guard",
-    "to_position": "back_control_hooks",
-    "type": "transition",
-    "gi_nogi": "universal",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass"
-    ],
-    "famous_for": "Marcelo Garcia",
-    "video_keywords": "X guard back take Marcelo Garcia",
-    "attack_chains": [
-      "rnc"
-    ]
-  },
-  {
-    "id": "slx_sweep",
-    "name": "Single Leg X Sweep",
-    "description": "From single leg X, off-balance opponent and come up on a single leg for the sweep. Multiple finish options depending on opponent's reaction.",
-    "from_position": "single_leg_x",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass",
-      "body_lock_pass"
-    ],
-    "famous_for": "Marcelo Garcia",
-    "video_keywords": "single leg X sweep BJJ",
-    "attack_chains": [
-      "arm_triangle_mount",
-      "body_lock_pass"
-    ]
-  },
-  {
-    "id": "half_guard_sweep_underhook",
-    "name": "Half Guard Underhook Sweep",
-    "description": "From bottom half guard, secure deep underhook, come up to knees. Drive into opponent using the underhook and trapped leg to sweep to top.",
-    "from_position": "half_guard",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "universal",
-    "difficulty": "beginner",
-    "style": "offensive",
-    "counters": [
-      "knee_cut_pass_gi",
-      "half_guard_to_deep_half",
-      "kimura_half_guard",
-      "body_lock_pass"
-    ],
-    "famous_for": "Lachlan Giles",
-    "video_keywords": "half guard underhook sweep BJJ fundamental",
-    "attack_chains": [
-      "cross_collar_choke_mount",
-      "half_guard_back_take"
-    ]
-  },
-  {
-    "id": "half_guard_back_take",
-    "name": "Back Take from Half Guard",
-    "description": "From bottom half guard, secure the underhook, come up to dogfight. From dogfight, circle behind the opponent using the underhook to establish back control.",
-    "from_position": "half_guard",
-    "to_position": "back_control_hooks",
-    "type": "transition",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "knee_cut_pass_gi",
-      "half_guard_to_deep_half",
-      "kimura_half_guard"
-    ],
-    "famous_for": "Lachlan Giles",
-    "video_keywords": "half guard back take dogfight BJJ",
-    "attack_chains": [
-      "rnc"
-    ]
-  },
-  {
-    "id": "waiter_sweep",
-    "name": "Waiter Sweep",
-    "description": "From deep half guard, reach back and grab opponent's near foot like a waiter holding a tray. Extend legs while pulling the foot to sweep them forward.",
-    "from_position": "deep_half",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "knee_cut_pass_gi",
-      "posture_in_closed_guard",
-      "body_lock_pass"
-    ],
-    "famous_for": "Caio Terra",
-    "video_keywords": "waiter sweep deep half guard BJJ",
-    "attack_chains": [
-      "cross_collar_choke_mount",
-      "homer_simpson_sweep"
-    ]
-  },
-  {
-    "id": "homer_simpson_sweep",
-    "name": "Homer Simpson Sweep",
-    "description": "From deep half guard, control the far leg tightly. Bridge and roll toward the controlled leg to sweep them over their own leg. Named for the distinctive flopping motion.",
-    "from_position": "deep_half",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "knee_cut_pass_gi"
-    ],
-    "famous_for": "Caio Terra",
-    "video_keywords": "Homer Simpson sweep deep half guard",
-    "attack_chains": [
-      "cross_collar_choke_mount",
-      "waiter_sweep"
-    ]
-  },
-  {
-    "id": "mount_trap_and_roll",
-    "name": "Trap and Roll Escape (Upa)",
-    "description": "From bottom mount, trap opponent's arm and same-side foot. Bridge explosively rolling them over to their back. End in their guard or half guard.",
-    "from_position": "mount",
-    "to_position": "half_guard",
-    "type": "escape",
-    "gi_nogi": "universal",
-    "difficulty": "beginner",
-    "style": "defensive",
-    "counters": [
-      "high_mount_knee_walk"
-    ],
-    "famous_for": "General",
-    "video_keywords": "mount escape trap and roll upa BJJ",
-    "attack_chains": [
-      "half_guard_sweep_underhook",
-      "half_guard_back_take"
-    ]
-  },
-  {
-    "id": "mount_elbow_knee_escape",
-    "name": "Elbow-Knee Escape from Mount (Shrimp)",
-    "description": "From bottom mount, frame on opponent's hips, shrimp to create space, bring knee inside the elbow to create a frame and recover half guard.",
-    "from_position": "mount",
-    "to_position": "half_guard",
-    "type": "escape",
-    "gi_nogi": "universal",
-    "difficulty": "beginner",
-    "style": "defensive",
-    "counters": [
-      "high_mount_knee_walk"
-    ],
-    "famous_for": "General",
-    "video_keywords": "mount escape elbow knee shrimp BJJ",
-    "attack_chains": [
-      "half_guard_sweep_underhook",
-      "z_guard_sweep"
-    ]
-  },
-  {
-    "id": "side_control_shrimp_to_guard",
-    "name": "Shrimp to Guard from Side Control",
-    "description": "From bottom side control, frame on opponent's hip and shoulder, shrimp the hips away to create space, insert knee and recover guard.",
-    "from_position": "side_control",
-    "to_position": "half_guard",
-    "type": "escape",
-    "gi_nogi": "universal",
-    "difficulty": "beginner",
-    "style": "defensive",
-    "counters": [
-      "americana_side_control"
-    ],
-    "famous_for": "General",
-    "video_keywords": "side control escape shrimp guard recovery BJJ",
-    "attack_chains": [
-      "triangle_from_guard",
-      "half_guard_sweep_underhook"
-    ]
-  },
-  {
-    "id": "back_escape_to_guard",
-    "name": "Back Escape to Guard",
-    "description": "From opponent's back control, fight the hands, slide hips to the mat, turn into the opponent and recover guard position.",
-    "from_position": "back_control_hooks",
-    "to_position": "closed_guard",
-    "type": "escape",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "defensive",
-    "counters": [
-      "straight_jacket_system"
-    ],
-    "famous_for": "General",
-    "video_keywords": "back escape guard recovery BJJ",
-    "attack_chains": [
-      "armbar_from_guard",
-      "triangle_from_guard"
-    ]
-  },
-  {
-    "id": "turtle_granby_roll",
-    "name": "Granby Roll from Turtle",
-    "description": "From turtle, roll over the shoulder to invert and recover guard. Must time it when opponent reaches for hooks or grips.",
-    "from_position": "bottom_turtle",
-    "to_position": "closed_guard",
-    "type": "escape",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "defensive",
-    "counters": [
-      "back_take_from_turtle"
-    ],
-    "famous_for": "General",
-    "video_keywords": "granby roll turtle escape BJJ",
-    "attack_chains": [
-      "triangle_from_guard",
-      "half_guard_sweep_underhook"
-    ]
-  },
-  {
-    "id": "mount_transition_from_side",
-    "name": "Mount Transition from Side Control",
-    "description": "From side control, walk the knee closest to opponent's hip across their belly while using crossface to prevent turn-in. Slide knee over to establish mount.",
-    "from_position": "side_control",
-    "to_position": "mount",
-    "type": "transition",
-    "gi_nogi": "universal",
-    "difficulty": "beginner",
-    "style": "offensive",
-    "counters": [
-      "side_control_shrimp_to_guard"
-    ],
-    "famous_for": "Roger Gracie",
-    "video_keywords": "side control to mount transition BJJ",
-    "attack_chains": [
-      "armbar_from_mount",
-      "cross_collar_choke_mount"
-    ]
-  },
-  {
-    "id": "back_take_from_side",
-    "name": "Back Take from Side Control",
-    "description": "From side control, when opponent turns away to escape, follow them and establish seatbelt grip and hooks for back control.",
-    "from_position": "side_control",
-    "to_position": "back_control_hooks",
-    "type": "transition",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "side_control_shrimp_to_guard"
-    ],
-    "famous_for": "General",
-    "video_keywords": "side control to back take BJJ",
-    "attack_chains": [
-      "rnc"
-    ]
-  },
-  {
-    "id": "back_take_from_turtle",
-    "name": "Back Take from Top Turtle",
-    "description": "From top turtle position, establish seatbelt grip and insert hooks or body triangle. The standard back take sequence from any turtle control.",
-    "from_position": "top_turtle",
-    "to_position": "back_control_hooks",
-    "type": "transition",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "turtle_granby_roll",
-      "turtle_granby_roll"
-    ],
-    "famous_for": "General",
-    "video_keywords": "back take turtle position hooks BJJ",
-    "attack_chains": [
-      "rnc"
-    ]
-  },
-  {
-    "id": "back_take_from_truck",
-    "name": "Back Take from Truck",
-    "description": "From truck position, complete the back take by transitioning from the lockdown leg entanglement to full back control with hooks or body triangle.",
-    "from_position": "truck",
-    "to_position": "back_control_hooks",
-    "type": "transition",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "turtle_granby_roll"
-    ],
-    "famous_for": "10th Planet System",
-    "video_keywords": "truck to back take 10th Planet",
-    "attack_chains": [
-      "calf_slicer",
-      "rnc"
-    ]
-  },
-  {
-    "id": "single_leg_finish_to_side_control",
-    "name": "Single Leg Finish to Side Control",
-    "description": "Complete the single leg takedown by running the pipe, tripping, or lifting, ending in side control or top half guard.",
-    "from_position": "single_leg",
-    "to_position": "side_control",
-    "type": "takedown",
-    "gi_nogi": "universal",
-    "difficulty": "beginner",
-    "style": "offensive",
-    "counters": [
-      "guillotine_standing",
-      "guillotine_standing"
-    ],
-    "famous_for": "General",
-    "video_keywords": "single leg takedown finish BJJ",
-    "attack_chains": [
-      "mount_transition_from_side",
-      "americana_side_control",
-      "kimura_side_control"
-    ]
-  },
-  {
-    "id": "double_leg_finish",
-    "name": "Double Leg Takedown Finish",
-    "description": "Complete the double leg by driving through the opponent, lifting, or tripping. End in side control or mount depending on the finish.",
-    "from_position": "double_leg",
-    "to_position": "side_control",
-    "type": "takedown",
-    "gi_nogi": "universal",
-    "difficulty": "beginner",
-    "style": "offensive",
-    "counters": [
-      "guillotine_standing",
-      "guillotine_standing"
-    ],
-    "famous_for": "Buchecha",
-    "video_keywords": "double leg takedown BJJ wrestling",
-    "attack_chains": [
-      "mount_transition_from_side",
-      "kimura_side_control"
-    ]
-  },
-  {
-    "id": "body_lock_takedown",
-    "name": "Body Lock Takedown",
-    "description": "From clinch, lock both arms around opponent's torso. Use trip, lift, or drive to take them down to side control.",
-    "from_position": "clinch",
-    "to_position": "side_control",
-    "type": "takedown",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "kimura_half_guard",
-      "kimura_side_control"
-    ],
-    "famous_for": "Buchecha",
-    "video_keywords": "body lock takedown clinch BJJ",
-    "attack_chains": [
-      "mount_transition_from_side",
-      "kimura_side_control"
-    ]
-  },
-  {
-    "id": "inside_trip",
-    "name": "Inside Trip Takedown",
-    "description": "From clinch, hook the inside of opponent's lead leg with your leg while driving them backward. Often combined with collar tie or underhook control.",
-    "from_position": "clinch",
-    "to_position": "side_control",
-    "type": "takedown",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "guillotine_standing"
-    ],
-    "famous_for": "General",
-    "video_keywords": "inside trip takedown clinch BJJ",
-    "attack_chains": [
-      "mount_transition_from_side",
-      "americana_side_control"
-    ]
-  },
-  {
-    "id": "arm_drag_standing",
-    "name": "Arm Drag from Standing",
-    "description": "From standing, grab opponent's wrist and tricep, swing their arm past you while side-stepping. Creates access to their back or inside trip opportunities.",
-    "from_position": "standing_neutral",
-    "to_position": "back_control_hooks",
-    "type": "takedown",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass"
-    ],
-    "famous_for": "Marcelo Garcia",
-    "video_keywords": "arm drag standing back take Marcelo Garcia",
-    "attack_chains": [
-      "rnc"
-    ]
-  },
-  {
-    "id": "kob_push_knee_escape",
-    "name": "Push Knee Escape from KOB",
-    "description": "From bottom knee on belly, frame on opponent's knee and push it off while shrimping to recover guard.",
-    "from_position": "knee_on_belly",
-    "to_position": "open_guard",
-    "type": "escape",
-    "gi_nogi": "universal",
-    "difficulty": "beginner",
-    "style": "defensive",
-    "counters": [
-      "armbar_from_kob"
-    ],
-    "famous_for": "General",
-    "video_keywords": "knee on belly escape push knee BJJ",
-    "attack_chains": [
-      "dlr_hook_entry"
-    ]
-  },
-  {
-    "id": "high_mount_knee_walk",
-    "name": "Walk to High Mount",
-    "description": "From full mount, systematically walk the knees up past opponent's elbows into armpits to reach high mount. Strip frames as you advance.",
-    "from_position": "mount",
-    "to_position": "high_mount",
-    "type": "transition",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "mount_elbow_knee_escape"
-    ],
-    "famous_for": "Roger Gracie",
-    "video_keywords": "mount to high mount knee walk Roger Gracie",
-    "attack_chains": [
-      "arm_triangle_mount",
-      "armbar_from_mount",
-      "cross_collar_choke_mount"
-    ]
-  },
-  {
-    "id": "s_mount_transition",
-    "name": "Transition to S-Mount",
-    "description": "From mount or high mount, plant one foot by opponent's head with knee up to create S-mount. Provides maximum leverage for armbar finish.",
-    "from_position": "high_mount",
-    "to_position": "s_mount",
-    "type": "transition",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "mount_elbow_knee_escape"
-    ],
-    "famous_for": "Gordon Ryan",
-    "video_keywords": "S mount armbar transition mount BJJ",
-    "attack_chains": [
-      "armbar_from_mount"
-    ]
-  },
-  {
-    "id": "butterfly_to_slx",
-    "name": "Butterfly to Single Leg X Transition",
-    "description": "When opponent stands in butterfly guard, transition hooks to single leg X by hooking behind one knee and placing the other foot on the hip.",
-    "from_position": "butterfly_guard",
-    "to_position": "single_leg_x",
-    "type": "transition",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass"
-    ],
-    "famous_for": "Marcelo Garcia",
-    "video_keywords": "butterfly to single leg X guard transition",
-    "attack_chains": [
-      "slx_sweep",
-      "slx_to_x_guard",
-      "straight_ankle_lock"
-    ]
-  },
-  {
-    "id": "slx_to_x_guard",
-    "name": "Single Leg X to Full X-Guard",
-    "description": "From SLX, swim the second hook in to achieve full X-guard with opponent's leg on your shoulder. Creates the strongest sweeping platform.",
-    "from_position": "single_leg_x",
-    "to_position": "x_guard",
-    "type": "transition",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass"
-    ],
-    "famous_for": "Marcelo Garcia",
-    "video_keywords": "single leg X to X guard transition",
-    "attack_chains": [
-      "x_guard_technical_standup",
-      "x_guard_overhead_sweep",
-      "x_guard_back_take"
-    ]
-  },
-  {
-    "id": "half_guard_to_deep_half",
-    "name": "Half Guard to Deep Half Entry",
-    "description": "From standard half guard, thread underneath opponent's legs. Position body perpendicular with head near far hip, controlling their far leg. The primary deep half entry.",
-    "from_position": "half_guard",
-    "to_position": "deep_half",
-    "type": "transition",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "transitional",
-    "counters": [
-      "knee_cut_pass_gi",
-      "half_guard_to_deep_half"
-    ],
-    "famous_for": "Caio Terra",
-    "video_keywords": "half guard to deep half entry BJJ",
-    "attack_chains": [
-      "homer_simpson_sweep",
-      "waiter_sweep"
-    ]
-  },
-  {
-    "id": "fifty_fifty_sweep",
-    "name": "50/50 Sweep",
-    "description": "From the 50/50 guard entanglement, off-balance opponent and come up on top for the sweep. Can use grip fighting and momentum to achieve the top position.",
-    "from_position": "fifty_fifty",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "fifty_fifty_sweep"
-    ],
-    "famous_for": "Caio Terra",
-    "video_keywords": "50/50 sweep BJJ competition",
-    "attack_chains": [
-      "straight_ankle_lock",
-      "body_lock_pass"
-    ]
-  },
-  {
-    "id": "posture_in_closed_guard",
-    "name": "Posture Up in Closed Guard",
-    "description": "From inside closed guard, establish strong posture by placing hands on opponent's hips, sitting upright, and standing to break the guard open.",
-    "from_position": "top_closed_guard",
-    "to_position": "headquarters",
-    "type": "pass",
-    "gi_nogi": "universal",
-    "difficulty": "beginner",
-    "style": "offensive",
-    "counters": [
-      "hip_bump_sweep",
-      "armbar_from_guard"
-    ],
-    "famous_for": "General",
-    "video_keywords": "posture closed guard break open BJJ",
-    "attack_chains": [
-      "knee_cut_pass_gi",
-      "toreando_pass",
-      "body_lock_pass"
-    ]
-  },
-  {
-    "id": "dlr_hook_entry",
-    "name": "DLR Hook Entry from Open Guard",
-    "description": "From open guard, insert the DLR hook behind opponent's lead leg when they step forward. Establish collar/ankle or wrist control to complete the position.",
-    "from_position": "open_guard",
-    "to_position": "de_la_riva",
-    "type": "transition",
-    "gi_nogi": "universal",
-    "difficulty": "beginner",
-    "style": "transitional",
-    "counters": [
-      "leg_drag_pass"
-    ],
-    "famous_for": "General",
-    "video_keywords": "DLR guard entry open guard BJJ",
-    "attack_chains": [
-      "berimbolo",
-      "dlr_sweep"
-    ]
-  },
-  {
-    "id": "marceloplata",
-    "name": "Marceloplata (Omoplata Variation)",
-    "description": "Marcelo Garcia's innovation on the omoplata: hook opponent's legs with your own leg to prevent the forward roll escape, eliminating the most common defense.",
-    "from_position": "closed_guard",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "universal",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "posture_in_closed_guard"
-    ],
-    "famous_for": "Marcelo Garcia",
-    "video_keywords": "Marceloplata omoplata variation Marcelo Garcia",
-    "attack_chains": [
-      "triangle_from_guard"
-    ]
-  },
-  {
-    "id": "old_school_sweep",
-    "name": "Old School Sweep (Half Guard)",
-    "description": "Classic half guard sweep using the underhook. Come up to the knees with deep underhook and drive into opponent, using the trapped leg to complete the sweep.",
-    "from_position": "half_guard",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "half_guard_to_deep_half",
-      "kimura_half_guard"
-    ],
-    "famous_for": "General",
-    "video_keywords": "old school sweep half guard underhook BJJ",
-    "attack_chains": [
-      "cross_collar_choke_mount",
-      "half_guard_back_take"
-    ]
-  },
-  {
-    "id": "z_guard_sweep",
-    "name": "Z-Guard Sweep",
-    "description": "From Z-guard, use the knee shield frame and underhook to off-balance opponent and sweep to top position.",
-    "from_position": "z_guard",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "knee_cut_pass_gi",
-      "half_guard_to_deep_half",
-      "body_lock_pass"
-    ],
-    "famous_for": "Craig Jones",
-    "video_keywords": "Z guard knee shield sweep BJJ",
-    "attack_chains": [
-      "cross_collar_choke_mount",
-      "z_guard_back_take"
-    ]
-  },
-  {
-    "id": "z_guard_back_take",
-    "name": "Back Take from Z-Guard",
-    "description": "From Z-guard, use the underhook to come up to dogfight, then circle behind the opponent to establish back control with hooks.",
-    "from_position": "z_guard",
-    "to_position": "back_control_hooks",
-    "type": "transition",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "half_guard_to_deep_half"
-    ],
-    "famous_for": "Craig Jones",
-    "video_keywords": "Z guard back take dogfight Craig Jones",
-    "attack_chains": [
-      "rnc"
-    ]
-  },
-  {
-    "id": "kimura_closed_guard",
-    "name": "Kimura from Closed Guard",
-    "description": "When opponent posts hand to defend the hip bump sweep, immediately attack the posted arm with a kimura figure-four grip. Key part of Roger Gracie's hip bump attack chain.",
-    "from_position": "closed_guard",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "universal",
-    "difficulty": "beginner",
-    "style": "offensive",
-    "counters": [
-      "posture_in_closed_guard"
-    ],
-    "famous_for": "Roger Gracie",
-    "video_keywords": "kimura closed guard hip bump defense BJJ",
-    "attack_chains": [
-      "hip_bump_sweep",
-      "guillotine_butterfly"
-    ]
-  },
-  {
-    "id": "guillotine_closed_guard",
-    "name": "Guillotine from Closed Guard",
-    "description": "When opponent posts hand to defend hip bump sweep, wrap the arm around their neck for a guillotine. Part of the hip bump sweep attack chain.",
-    "from_position": "closed_guard",
-    "to_position": null,
-    "type": "submission",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "posture_in_closed_guard"
-    ],
-    "famous_for": "Roger Gracie",
-    "video_keywords": "guillotine closed guard hip bump BJJ",
-    "attack_chains": [
-      "hip_bump_sweep",
-      "kimura_closed_guard"
-    ]
-  },
-  {
-    "id": "overhook_sweep",
-    "name": "Overhook Sweep from Closed Guard",
-    "description": "From closed guard with an overhook on opponent's arm, off-balance them using the overhook leverage to sweep when they over-commit to posturing up.",
-    "from_position": "closed_guard",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "posture_in_closed_guard"
-    ],
-    "famous_for": "Roger Gracie",
-    "video_keywords": "overhook sweep closed guard BJJ",
-    "attack_chains": [
-      "cross_collar_choke_mount",
-      "armbar_from_mount"
-    ]
-  },
-  {
-    "id": "slx_back_take",
-    "name": "Back Take from Single Leg X",
-    "description": "From single leg X guard, climb behind the opponent using the SLX hooks as a platform to take the back. Buchecha's specialty from bottom position.",
-    "from_position": "single_leg_x",
-    "to_position": "back_control_hooks",
-    "type": "transition",
-    "gi_nogi": "universal",
-    "difficulty": "advanced",
-    "style": "offensive",
-    "counters": [
-      "body_lock_pass"
-    ],
-    "famous_for": "Buchecha",
-    "video_keywords": "single leg X back take Buchecha BJJ",
-    "attack_chains": [
-      "rnc"
-    ]
-  },
-  {
-    "id": "north_south_transition",
-    "name": "Side Control to North-South Transition",
-    "description": "From side control, spin to north-south position. Natural progression after passing guard, sets up the north-south choke.",
-    "from_position": "side_control",
-    "to_position": "north_south",
-    "type": "transition",
-    "gi_nogi": "universal",
-    "difficulty": "beginner",
-    "style": "offensive",
-    "counters": [
-      "side_control_shrimp_to_guard"
-    ],
-    "famous_for": "Marcelo Garcia",
-    "video_keywords": "side control to north south transition BJJ",
-    "attack_chains": [
-      "north_south_choke",
-      "kimura_north_south"
-    ]
-  },
-  {
-    "id": "ankle_pick",
-    "name": "Ankle Pick Takedown",
-    "description": "Quick level change to grab opponent's ankle while controlling their head/collar. Fast takedown requiring minimal commitment. Part of Buchecha's standing game.",
-    "from_position": "clinch",
-    "to_position": "side_control",
-    "type": "takedown",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "guillotine_standing"
-    ],
-    "famous_for": "Buchecha",
-    "video_keywords": "ankle pick takedown BJJ wrestling",
-    "attack_chains": [
-      "mount_transition_from_side",
-      "kimura_side_control"
-    ]
-  },
-  {
-    "id": "x_guard_ankle_pick_sweep",
-    "name": "X-Guard Ankle Pick Sweep",
-    "description": "From X-guard, control the far ankle, pull it while extending legs to topple the opponent. One of Marcelo Garcia's primary X-guard sweeps.",
-    "from_position": "x_guard",
-    "to_position": "mount",
-    "type": "sweep",
-    "gi_nogi": "universal",
-    "difficulty": "intermediate",
-    "style": "offensive",
-    "counters": [
-      "toreando_pass"
-    ],
-    "famous_for": "Marcelo Garcia",
-    "video_keywords": "X guard ankle pick sweep Marcelo Garcia",
-    "attack_chains": [
-      "mount_transition_from_side"
-    ]
-  }
+	{
+		"id": "rnc",
+		"name": "Rear Naked Choke",
+		"description": "From back control, slide choking arm under chin, connect hands behind head, expand chest. Primary finish from any back control position. The most common submission in all of BJJ.",
+		"from_position": "back_control_hooks",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "offensive",
+		"counters": ["back_escape_to_guard"],
+		"famous_for": "Marcelo Garcia",
+		"video_keywords": "rear naked choke back control RNC",
+		"attack_chains": ["mandible_strangle", "armbar_from_back"]
+	},
+	{
+		"id": "armbar_from_mount",
+		"name": "Armbar from Mount",
+		"description": "From mount or S-mount, isolate one arm, pivot hips, throw leg over opponent's head. Pinch knees and extend hips for the finish. Roger Gracie's secondary mount attack.",
+		"from_position": "mount",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "offensive",
+		"counters": ["mount_elbow_knee_escape", "posture_in_closed_guard", "mount_trap_and_roll"],
+		"famous_for": "Roger Gracie",
+		"video_keywords": "armbar from mount BJJ",
+		"attack_chains": ["arm_triangle_mount", "cross_collar_choke_mount", "mounted_triangle"]
+	},
+	{
+		"id": "armbar_from_guard",
+		"name": "Armbar from Closed Guard",
+		"description": "From closed guard, control one arm by gripping sleeve and pulling across centerline. Open guard, place foot on hip, pivot hips high and throw leg over head. Classic BJJ submission.",
+		"from_position": "closed_guard",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "offensive",
+		"counters": ["posture_in_closed_guard", "stack_pass_gi"],
+		"famous_for": "Roger Gracie",
+		"video_keywords": "armbar closed guard BJJ fundamental",
+		"attack_chains": ["triangle_from_guard", "omoplata", "hip_bump_sweep"]
+	},
+	{
+		"id": "armbar_from_back",
+		"name": "Armbar from Back Control",
+		"description": "When opponent defends the choke from back control, transition to armbar by extending the trapped arm. Available from straight jacket position.",
+		"from_position": "back_control_hooks",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["back_escape_to_guard"],
+		"famous_for": "Mendes Brothers",
+		"video_keywords": "armbar from back control BJJ",
+		"attack_chains": ["rnc"]
+	},
+	{
+		"id": "armbar_from_kob",
+		"name": "Armbar from Knee on Belly",
+		"description": "From knee on belly, opponent pushes on the knee exposing the arm. Step over the head and drop back for the armbar finish.",
+		"from_position": "knee_on_belly",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["kob_push_knee_escape"],
+		"famous_for": "General",
+		"video_keywords": "armbar knee on belly BJJ",
+		"attack_chains": ["collar_choke_kob", "baseball_bat_choke"]
+	},
+	{
+		"id": "triangle_from_guard",
+		"name": "Triangle Choke from Closed Guard",
+		"description": "From closed guard, break posture, control one arm, hips up, throw one leg over opponent's shoulder. Lock the triangle by connecting foot to knee. Angle perpendicular and squeeze.",
+		"from_position": "closed_guard",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "offensive",
+		"counters": ["posture_in_closed_guard", "stack_pass_gi"],
+		"famous_for": "Craig Jones",
+		"video_keywords": "triangle choke closed guard BJJ",
+		"attack_chains": ["armbar_from_guard", "omoplata"]
+	},
+	{
+		"id": "kimura_side_control",
+		"name": "Kimura from Side Control",
+		"description": "From side control, grab the wrist of the near arm, switch hips toward legs, thread far arm under elbow for figure-four grip. Sit back and rotate arm behind back.",
+		"from_position": "side_control",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "offensive",
+		"counters": ["side_control_shrimp_to_guard"],
+		"famous_for": "Roger Gracie",
+		"video_keywords": "kimura side control BJJ fundamental",
+		"attack_chains": [
+			"mount_transition_from_side",
+			"arm_triangle_side_control",
+			"americana_side_control"
+		]
+	},
+	{
+		"id": "kimura_half_guard",
+		"name": "Kimura from Half Guard (Bottom)",
+		"description": "From bottom half guard, grab opponent's posting wrist and apply kimura figure-four grip. Use the half guard position to prevent escape while finishing.",
+		"from_position": "half_guard",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["half_guard_to_deep_half"],
+		"famous_for": "Buchecha",
+		"video_keywords": "kimura half guard bottom BJJ",
+		"attack_chains": ["half_guard_sweep_underhook"]
+	},
+	{
+		"id": "kimura_north_south",
+		"name": "Kimura from North-South",
+		"description": "From north-south position, isolate opponent's arm and apply kimura figure-four grip with body weight pinning them down.",
+		"from_position": "north_south",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["side_control_shrimp_to_guard"],
+		"famous_for": "General",
+		"video_keywords": "kimura north south position BJJ",
+		"attack_chains": ["north_south_choke"]
+	},
+	{
+		"id": "americana_side_control",
+		"name": "Americana from Side Control",
+		"description": "From side control, push opponent's wrist to mat, figure-four grip with hand under elbow. Keep elbow pinned close to body. Paint the hand toward hip while keeping elbow stationary.",
+		"from_position": "side_control",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "offensive",
+		"counters": ["side_control_shrimp_to_guard"],
+		"famous_for": "Roger Gracie",
+		"video_keywords": "americana side control BJJ fundamental",
+		"attack_chains": ["mount_transition_from_side", "kimura_side_control"]
+	},
+	{
+		"id": "guillotine_standing",
+		"name": "Guillotine from Standing",
+		"description": "When opponent shoots for a takedown, sprawl and wrap arm around their neck. Squeeze with full body. Works from standing and falls to guard.",
+		"from_position": "standing_neutral",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["posture_in_closed_guard", "mount_transition_from_side", "body_lock_pass"],
+		"famous_for": "Marcelo Garcia",
+		"video_keywords": "guillotine choke standing takedown defense",
+		"attack_chains": ["anaconda_choke", "arm_drag_to_back", "darce_choke"]
+	},
+	{
+		"id": "guillotine_butterfly",
+		"name": "Guillotine from Butterfly Guard",
+		"description": "From butterfly guard, when opponent's head drops low, wrap the arm around their neck for the guillotine. Pull guard closed or use butterfly hooks for finish.",
+		"from_position": "butterfly_guard",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["posture_in_closed_guard", "mount_transition_from_side", "body_lock_pass"],
+		"famous_for": "Marcelo Garcia",
+		"video_keywords": "guillotine butterfly guard Marcelo Garcia",
+		"attack_chains": ["butterfly_hook_sweep", "arm_drag_to_back"]
+	},
+	{
+		"id": "omoplata",
+		"name": "Omoplata",
+		"description": "From guard, use the leg to force opponent's arm behind their back in a kimura-like motion. Isolate the shoulder and apply rotational pressure.",
+		"from_position": "closed_guard",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["posture_in_closed_guard", "stack_pass_gi", "hip_bump_sweep"],
+		"famous_for": "General",
+		"video_keywords": "omoplata closed guard BJJ",
+		"attack_chains": ["armbar_from_guard", "triangle_from_guard"]
+	},
+	{
+		"id": "straight_ankle_lock",
+		"name": "Straight Ankle Lock",
+		"description": "From standard ashi garami, wrap the forearm around the Achilles tendon, grip your own wrist, and extend hips to apply pressure to the ankle joint.",
+		"from_position": "standard_ashi",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "offensive",
+		"counters": ["inside_heel_hook", "straight_ankle_lock"],
+		"famous_for": "Caio Terra",
+		"video_keywords": "straight ankle lock ashi garami BJJ",
+		"attack_chains": ["inside_heel_hook", "toe_hold"]
+	},
+	{
+		"id": "hip_bump_sweep",
+		"name": "Hip Bump Sweep",
+		"description": "When opponent sits upright in closed guard, immediately sit up with them, post hand behind, bump hips forward to knock them backward. Follow into mount.",
+		"from_position": "closed_guard",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "offensive",
+		"counters": ["posture_in_closed_guard", "kimura_half_guard"],
+		"famous_for": "Roger Gracie",
+		"video_keywords": "hip bump sweep closed guard mount",
+		"attack_chains": [
+			"guillotine_closed_guard",
+			"armbar_from_mount",
+			"cross_collar_choke_mount",
+			"kimura_closed_guard"
+		]
+	},
+	{
+		"id": "scissor_sweep",
+		"name": "Scissor Sweep",
+		"description": "From closed guard with collar and sleeve grip, open guard, place shin across opponent's belly as a frame. Pull with grips and kick with bottom leg to sweep to mount.",
+		"from_position": "closed_guard",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "offensive",
+		"counters": ["posture_in_closed_guard"],
+		"famous_for": "Roger Gracie",
+		"video_keywords": "scissor sweep closed guard BJJ fundamental",
+		"attack_chains": ["armbar_from_mount", "cross_collar_choke_mount"]
+	},
+	{
+		"id": "pendulum_sweep",
+		"name": "Pendulum Sweep (Flower Sweep)",
+		"description": "From closed guard, control one arm and collar. Open guard, swing outside leg wide and high in a pendulum motion. Use momentum to off-balance and sweep to mount.",
+		"from_position": "closed_guard",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["posture_in_closed_guard"],
+		"famous_for": "Roger Gracie",
+		"video_keywords": "pendulum sweep flower sweep closed guard",
+		"attack_chains": ["armbar_from_mount", "cross_collar_choke_mount"]
+	},
+	{
+		"id": "butterfly_hook_sweep",
+		"name": "Butterfly Hook Sweep",
+		"description": "From butterfly guard, establish deep underhook. Load opponent's weight onto the hooking foot. Fall to the underhook side while elevating with the hook to sweep.",
+		"from_position": "butterfly_guard",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "offensive",
+		"counters": ["over_under_pass_gi", "kimura_half_guard", "body_lock_pass"],
+		"famous_for": "Marcelo Garcia",
+		"video_keywords": "butterfly hook sweep Marcelo Garcia BJJ",
+		"attack_chains": [
+			"arm_triangle_mount",
+			"guillotine_butterfly",
+			"cross_collar_choke_mount",
+			"arm_drag_to_back"
+		]
+	},
+	{
+		"id": "elevator_sweep",
+		"name": "Elevator Sweep",
+		"description": "From butterfly guard, deep hook under thigh with overhook on opponent's arm. Elevate with hook while pulling with overhook to roll them over.",
+		"from_position": "butterfly_guard",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "offensive",
+		"counters": ["posture_in_closed_guard", "body_lock_pass"],
+		"famous_for": "Marcelo Garcia",
+		"video_keywords": "elevator sweep butterfly guard BJJ",
+		"attack_chains": ["cross_collar_choke_mount", "arm_drag_to_back"]
+	},
+	{
+		"id": "arm_drag_to_back",
+		"name": "Arm Drag to Back Take",
+		"description": "Grab same-side wrist, cup around tricep, side-step and swing arm past. Creates access to opponent's back. Works from butterfly, standing, or seated guard.",
+		"from_position": "butterfly_guard",
+		"to_position": "back_control_hooks",
+		"type": "transition",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["toreando_pass", "body_lock_pass"],
+		"famous_for": "Marcelo Garcia",
+		"video_keywords": "arm drag back take Marcelo Garcia",
+		"attack_chains": ["butterfly_hook_sweep", "rnc"]
+	},
+	{
+		"id": "x_guard_technical_standup",
+		"name": "X-Guard Technical Stand-Up Sweep",
+		"description": "From X-guard, push the leg off the shoulder and come up to standing while controlling the ankle. Classic X-guard sweep to top position.",
+		"from_position": "x_guard",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["toreando_pass", "body_lock_pass"],
+		"famous_for": "Marcelo Garcia",
+		"video_keywords": "X guard technical standup sweep",
+		"attack_chains": ["cross_collar_choke_mount", "north_south_choke"]
+	},
+	{
+		"id": "x_guard_overhead_sweep",
+		"name": "X-Guard Overhead Sweep",
+		"description": "From X-guard, elevate the opponent overhead using the leg on the shoulder. Use both legs to launch them over for the sweep.",
+		"from_position": "x_guard",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["toreando_pass", "body_lock_pass"],
+		"famous_for": "Marcelo Garcia",
+		"video_keywords": "X guard overhead sweep Marcelo Garcia",
+		"attack_chains": ["arm_triangle_mount", "north_south_choke"]
+	},
+	{
+		"id": "x_guard_back_take",
+		"name": "X-Guard Back Take",
+		"description": "From X-guard, instead of sweeping, climb behind the opponent using the X-guard hooks as a platform. Establish seatbelt and hooks.",
+		"from_position": "x_guard",
+		"to_position": "back_control_hooks",
+		"type": "transition",
+		"gi_nogi": "universal",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["toreando_pass"],
+		"famous_for": "Marcelo Garcia",
+		"video_keywords": "X guard back take Marcelo Garcia",
+		"attack_chains": ["rnc"]
+	},
+	{
+		"id": "slx_sweep",
+		"name": "Single Leg X Sweep",
+		"description": "From single leg X, off-balance opponent and come up on a single leg for the sweep. Multiple finish options depending on opponent's reaction.",
+		"from_position": "single_leg_x",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["toreando_pass", "body_lock_pass"],
+		"famous_for": "Marcelo Garcia",
+		"video_keywords": "single leg X sweep BJJ",
+		"attack_chains": ["arm_triangle_mount", "body_lock_pass"]
+	},
+	{
+		"id": "half_guard_sweep_underhook",
+		"name": "Half Guard Underhook Sweep",
+		"description": "From bottom half guard, secure deep underhook, come up to knees. Drive into opponent using the underhook and trapped leg to sweep to top.",
+		"from_position": "half_guard",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "offensive",
+		"counters": [
+			"knee_cut_pass_gi",
+			"half_guard_to_deep_half",
+			"kimura_half_guard",
+			"body_lock_pass"
+		],
+		"famous_for": "Lachlan Giles",
+		"video_keywords": "half guard underhook sweep BJJ fundamental",
+		"attack_chains": ["cross_collar_choke_mount", "half_guard_back_take"]
+	},
+	{
+		"id": "half_guard_back_take",
+		"name": "Back Take from Half Guard",
+		"description": "From bottom half guard, secure the underhook, come up to dogfight. From dogfight, circle behind the opponent using the underhook to establish back control.",
+		"from_position": "half_guard",
+		"to_position": "back_control_hooks",
+		"type": "transition",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["knee_cut_pass_gi", "half_guard_to_deep_half", "kimura_half_guard"],
+		"famous_for": "Lachlan Giles",
+		"video_keywords": "half guard back take dogfight BJJ",
+		"attack_chains": ["rnc"]
+	},
+	{
+		"id": "waiter_sweep",
+		"name": "Waiter Sweep",
+		"description": "From deep half guard, reach back and grab opponent's near foot like a waiter holding a tray. Extend legs while pulling the foot to sweep them forward.",
+		"from_position": "deep_half",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["knee_cut_pass_gi", "posture_in_closed_guard", "body_lock_pass"],
+		"famous_for": "Caio Terra",
+		"video_keywords": "waiter sweep deep half guard BJJ",
+		"attack_chains": ["cross_collar_choke_mount", "homer_simpson_sweep"]
+	},
+	{
+		"id": "homer_simpson_sweep",
+		"name": "Homer Simpson Sweep",
+		"description": "From deep half guard, control the far leg tightly. Bridge and roll toward the controlled leg to sweep them over their own leg. Named for the distinctive flopping motion.",
+		"from_position": "deep_half",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["knee_cut_pass_gi"],
+		"famous_for": "Caio Terra",
+		"video_keywords": "Homer Simpson sweep deep half guard",
+		"attack_chains": ["cross_collar_choke_mount", "waiter_sweep"]
+	},
+	{
+		"id": "mount_trap_and_roll",
+		"name": "Trap and Roll Escape (Upa)",
+		"description": "From bottom mount, trap opponent's arm and same-side foot. Bridge explosively rolling them over to their back. End in their guard or half guard.",
+		"from_position": "mount",
+		"to_position": "half_guard",
+		"type": "escape",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "defensive",
+		"counters": ["high_mount_knee_walk"],
+		"famous_for": "General",
+		"video_keywords": "mount escape trap and roll upa BJJ",
+		"attack_chains": ["half_guard_sweep_underhook", "half_guard_back_take"]
+	},
+	{
+		"id": "mount_elbow_knee_escape",
+		"name": "Elbow-Knee Escape from Mount (Shrimp)",
+		"description": "From bottom mount, frame on opponent's hips, shrimp to create space, bring knee inside the elbow to create a frame and recover half guard.",
+		"from_position": "mount",
+		"to_position": "half_guard",
+		"type": "escape",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "defensive",
+		"counters": ["high_mount_knee_walk"],
+		"famous_for": "General",
+		"video_keywords": "mount escape elbow knee shrimp BJJ",
+		"attack_chains": ["half_guard_sweep_underhook", "z_guard_sweep"]
+	},
+	{
+		"id": "side_control_shrimp_to_guard",
+		"name": "Shrimp to Guard from Side Control",
+		"description": "From bottom side control, frame on opponent's hip and shoulder, shrimp the hips away to create space, insert knee and recover guard.",
+		"from_position": "side_control",
+		"to_position": "half_guard",
+		"type": "escape",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "defensive",
+		"counters": ["americana_side_control"],
+		"famous_for": "General",
+		"video_keywords": "side control escape shrimp guard recovery BJJ",
+		"attack_chains": ["triangle_from_guard", "half_guard_sweep_underhook"]
+	},
+	{
+		"id": "back_escape_to_guard",
+		"name": "Back Escape to Guard",
+		"description": "From opponent's back control, fight the hands, slide hips to the mat, turn into the opponent and recover guard position.",
+		"from_position": "back_control_hooks",
+		"to_position": "closed_guard",
+		"type": "escape",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "defensive",
+		"counters": ["straight_jacket_system"],
+		"famous_for": "General",
+		"video_keywords": "back escape guard recovery BJJ",
+		"attack_chains": ["armbar_from_guard", "triangle_from_guard"]
+	},
+	{
+		"id": "turtle_granby_roll",
+		"name": "Granby Roll from Turtle",
+		"description": "From turtle, roll over the shoulder to invert and recover guard. Must time it when opponent reaches for hooks or grips.",
+		"from_position": "bottom_turtle",
+		"to_position": "closed_guard",
+		"type": "escape",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "defensive",
+		"counters": ["back_take_from_turtle"],
+		"famous_for": "General",
+		"video_keywords": "granby roll turtle escape BJJ",
+		"attack_chains": ["triangle_from_guard", "half_guard_sweep_underhook"]
+	},
+	{
+		"id": "mount_transition_from_side",
+		"name": "Mount Transition from Side Control",
+		"description": "From side control, walk the knee closest to opponent's hip across their belly while using crossface to prevent turn-in. Slide knee over to establish mount.",
+		"from_position": "side_control",
+		"to_position": "mount",
+		"type": "transition",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "offensive",
+		"counters": ["side_control_shrimp_to_guard"],
+		"famous_for": "Roger Gracie",
+		"video_keywords": "side control to mount transition BJJ",
+		"attack_chains": ["armbar_from_mount", "cross_collar_choke_mount"]
+	},
+	{
+		"id": "back_take_from_side",
+		"name": "Back Take from Side Control",
+		"description": "From side control, when opponent turns away to escape, follow them and establish seatbelt grip and hooks for back control.",
+		"from_position": "side_control",
+		"to_position": "back_control_hooks",
+		"type": "transition",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["side_control_shrimp_to_guard"],
+		"famous_for": "General",
+		"video_keywords": "side control to back take BJJ",
+		"attack_chains": ["rnc"]
+	},
+	{
+		"id": "back_take_from_turtle",
+		"name": "Back Take from Top Turtle",
+		"description": "From top turtle position, establish seatbelt grip and insert hooks or body triangle. The standard back take sequence from any turtle control.",
+		"from_position": "top_turtle",
+		"to_position": "back_control_hooks",
+		"type": "transition",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["turtle_granby_roll", "turtle_granby_roll"],
+		"famous_for": "General",
+		"video_keywords": "back take turtle position hooks BJJ",
+		"attack_chains": ["rnc"]
+	},
+	{
+		"id": "back_take_from_truck",
+		"name": "Back Take from Truck",
+		"description": "From truck position, complete the back take by transitioning from the lockdown leg entanglement to full back control with hooks or body triangle.",
+		"from_position": "truck",
+		"to_position": "back_control_hooks",
+		"type": "transition",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["turtle_granby_roll"],
+		"famous_for": "10th Planet System",
+		"video_keywords": "truck to back take 10th Planet",
+		"attack_chains": ["calf_slicer", "rnc"]
+	},
+	{
+		"id": "single_leg_finish_to_side_control",
+		"name": "Single Leg Finish to Side Control",
+		"description": "Complete the single leg takedown by running the pipe, tripping, or lifting, ending in side control or top half guard.",
+		"from_position": "single_leg",
+		"to_position": "side_control",
+		"type": "takedown",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "offensive",
+		"counters": ["guillotine_standing", "guillotine_standing"],
+		"famous_for": "General",
+		"video_keywords": "single leg takedown finish BJJ",
+		"attack_chains": ["mount_transition_from_side", "americana_side_control", "kimura_side_control"]
+	},
+	{
+		"id": "double_leg_finish",
+		"name": "Double Leg Takedown Finish",
+		"description": "Complete the double leg by driving through the opponent, lifting, or tripping. End in side control or mount depending on the finish.",
+		"from_position": "double_leg",
+		"to_position": "side_control",
+		"type": "takedown",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "offensive",
+		"counters": ["guillotine_standing", "guillotine_standing"],
+		"famous_for": "Buchecha",
+		"video_keywords": "double leg takedown BJJ wrestling",
+		"attack_chains": ["mount_transition_from_side", "kimura_side_control"]
+	},
+	{
+		"id": "body_lock_takedown",
+		"name": "Body Lock Takedown",
+		"description": "From clinch, lock both arms around opponent's torso. Use trip, lift, or drive to take them down to side control.",
+		"from_position": "clinch",
+		"to_position": "side_control",
+		"type": "takedown",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["kimura_half_guard", "kimura_side_control"],
+		"famous_for": "Buchecha",
+		"video_keywords": "body lock takedown clinch BJJ",
+		"attack_chains": ["mount_transition_from_side", "kimura_side_control"]
+	},
+	{
+		"id": "inside_trip",
+		"name": "Inside Trip Takedown",
+		"description": "From clinch, hook the inside of opponent's lead leg with your leg while driving them backward. Often combined with collar tie or underhook control.",
+		"from_position": "clinch",
+		"to_position": "side_control",
+		"type": "takedown",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["guillotine_standing"],
+		"famous_for": "General",
+		"video_keywords": "inside trip takedown clinch BJJ",
+		"attack_chains": ["mount_transition_from_side", "americana_side_control"]
+	},
+	{
+		"id": "arm_drag_standing",
+		"name": "Arm Drag from Standing",
+		"description": "From standing, grab opponent's wrist and tricep, swing their arm past you while side-stepping. Creates access to their back or inside trip opportunities.",
+		"from_position": "standing_neutral",
+		"to_position": "back_control_hooks",
+		"type": "takedown",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["toreando_pass"],
+		"famous_for": "Marcelo Garcia",
+		"video_keywords": "arm drag standing back take Marcelo Garcia",
+		"attack_chains": ["rnc"]
+	},
+	{
+		"id": "kob_push_knee_escape",
+		"name": "Push Knee Escape from KOB",
+		"description": "From bottom knee on belly, frame on opponent's knee and push it off while shrimping to recover guard.",
+		"from_position": "knee_on_belly",
+		"to_position": "open_guard",
+		"type": "escape",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "defensive",
+		"counters": ["armbar_from_kob"],
+		"famous_for": "General",
+		"video_keywords": "knee on belly escape push knee BJJ",
+		"attack_chains": ["dlr_hook_entry"]
+	},
+	{
+		"id": "high_mount_knee_walk",
+		"name": "Walk to High Mount",
+		"description": "From full mount, systematically walk the knees up past opponent's elbows into armpits to reach high mount. Strip frames as you advance.",
+		"from_position": "mount",
+		"to_position": "high_mount",
+		"type": "transition",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["mount_elbow_knee_escape"],
+		"famous_for": "Roger Gracie",
+		"video_keywords": "mount to high mount knee walk Roger Gracie",
+		"attack_chains": ["arm_triangle_mount", "armbar_from_mount", "cross_collar_choke_mount"]
+	},
+	{
+		"id": "s_mount_transition",
+		"name": "Transition to S-Mount",
+		"description": "From mount or high mount, plant one foot by opponent's head with knee up to create S-mount. Provides maximum leverage for armbar finish.",
+		"from_position": "high_mount",
+		"to_position": "s_mount",
+		"type": "transition",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["mount_elbow_knee_escape"],
+		"famous_for": "Gordon Ryan",
+		"video_keywords": "S mount armbar transition mount BJJ",
+		"attack_chains": ["armbar_from_mount"]
+	},
+	{
+		"id": "butterfly_to_slx",
+		"name": "Butterfly to Single Leg X Transition",
+		"description": "When opponent stands in butterfly guard, transition hooks to single leg X by hooking behind one knee and placing the other foot on the hip.",
+		"from_position": "butterfly_guard",
+		"to_position": "single_leg_x",
+		"type": "transition",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["toreando_pass"],
+		"famous_for": "Marcelo Garcia",
+		"video_keywords": "butterfly to single leg X guard transition",
+		"attack_chains": ["slx_sweep", "slx_to_x_guard", "straight_ankle_lock"]
+	},
+	{
+		"id": "slx_to_x_guard",
+		"name": "Single Leg X to Full X-Guard",
+		"description": "From SLX, swim the second hook in to achieve full X-guard with opponent's leg on your shoulder. Creates the strongest sweeping platform.",
+		"from_position": "single_leg_x",
+		"to_position": "x_guard",
+		"type": "transition",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["toreando_pass"],
+		"famous_for": "Marcelo Garcia",
+		"video_keywords": "single leg X to X guard transition",
+		"attack_chains": ["x_guard_technical_standup", "x_guard_overhead_sweep", "x_guard_back_take"]
+	},
+	{
+		"id": "half_guard_to_deep_half",
+		"name": "Half Guard to Deep Half Entry",
+		"description": "From standard half guard, thread underneath opponent's legs. Position body perpendicular with head near far hip, controlling their far leg. The primary deep half entry.",
+		"from_position": "half_guard",
+		"to_position": "deep_half",
+		"type": "transition",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "transitional",
+		"counters": ["knee_cut_pass_gi", "half_guard_to_deep_half"],
+		"famous_for": "Caio Terra",
+		"video_keywords": "half guard to deep half entry BJJ",
+		"attack_chains": ["homer_simpson_sweep", "waiter_sweep"]
+	},
+	{
+		"id": "fifty_fifty_sweep",
+		"name": "50/50 Sweep",
+		"description": "From the 50/50 guard entanglement, off-balance opponent and come up on top for the sweep. Can use grip fighting and momentum to achieve the top position.",
+		"from_position": "fifty_fifty",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["fifty_fifty_sweep"],
+		"famous_for": "Caio Terra",
+		"video_keywords": "50/50 sweep BJJ competition",
+		"attack_chains": ["straight_ankle_lock", "body_lock_pass"]
+	},
+	{
+		"id": "posture_in_closed_guard",
+		"name": "Posture Up in Closed Guard",
+		"description": "From inside closed guard, establish strong posture by placing hands on opponent's hips, sitting upright, and standing to break the guard open.",
+		"from_position": "top_closed_guard",
+		"to_position": "headquarters",
+		"type": "pass",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "offensive",
+		"counters": ["hip_bump_sweep", "armbar_from_guard"],
+		"famous_for": "General",
+		"video_keywords": "posture closed guard break open BJJ",
+		"attack_chains": ["knee_cut_pass_gi", "toreando_pass", "body_lock_pass"]
+	},
+	{
+		"id": "dlr_hook_entry",
+		"name": "DLR Hook Entry from Open Guard",
+		"description": "From open guard, insert the DLR hook behind opponent's lead leg when they step forward. Establish collar/ankle or wrist control to complete the position.",
+		"from_position": "open_guard",
+		"to_position": "de_la_riva",
+		"type": "transition",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "transitional",
+		"counters": ["leg_drag_pass"],
+		"famous_for": "General",
+		"video_keywords": "DLR guard entry open guard BJJ",
+		"attack_chains": ["berimbolo", "dlr_sweep"]
+	},
+	{
+		"id": "marceloplata",
+		"name": "Marceloplata (Omoplata Variation)",
+		"description": "Marcelo Garcia's innovation on the omoplata: hook opponent's legs with your own leg to prevent the forward roll escape, eliminating the most common defense.",
+		"from_position": "closed_guard",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "universal",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["posture_in_closed_guard"],
+		"famous_for": "Marcelo Garcia",
+		"video_keywords": "Marceloplata omoplata variation Marcelo Garcia",
+		"attack_chains": ["triangle_from_guard"]
+	},
+	{
+		"id": "old_school_sweep",
+		"name": "Old School Sweep (Half Guard)",
+		"description": "Classic half guard sweep using the underhook. Come up to the knees with deep underhook and drive into opponent, using the trapped leg to complete the sweep.",
+		"from_position": "half_guard",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["half_guard_to_deep_half", "kimura_half_guard"],
+		"famous_for": "General",
+		"video_keywords": "old school sweep half guard underhook BJJ",
+		"attack_chains": ["cross_collar_choke_mount", "half_guard_back_take"]
+	},
+	{
+		"id": "z_guard_sweep",
+		"name": "Z-Guard Sweep",
+		"description": "From Z-guard, use the knee shield frame and underhook to off-balance opponent and sweep to top position.",
+		"from_position": "z_guard",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["knee_cut_pass_gi", "half_guard_to_deep_half", "body_lock_pass"],
+		"famous_for": "Craig Jones",
+		"video_keywords": "Z guard knee shield sweep BJJ",
+		"attack_chains": ["cross_collar_choke_mount", "z_guard_back_take"]
+	},
+	{
+		"id": "z_guard_back_take",
+		"name": "Back Take from Z-Guard",
+		"description": "From Z-guard, use the underhook to come up to dogfight, then circle behind the opponent to establish back control with hooks.",
+		"from_position": "z_guard",
+		"to_position": "back_control_hooks",
+		"type": "transition",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["half_guard_to_deep_half"],
+		"famous_for": "Craig Jones",
+		"video_keywords": "Z guard back take dogfight Craig Jones",
+		"attack_chains": ["rnc"]
+	},
+	{
+		"id": "kimura_closed_guard",
+		"name": "Kimura from Closed Guard",
+		"description": "When opponent posts hand to defend the hip bump sweep, immediately attack the posted arm with a kimura figure-four grip. Key part of Roger Gracie's hip bump attack chain.",
+		"from_position": "closed_guard",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "offensive",
+		"counters": ["posture_in_closed_guard"],
+		"famous_for": "Roger Gracie",
+		"video_keywords": "kimura closed guard hip bump defense BJJ",
+		"attack_chains": ["hip_bump_sweep", "guillotine_butterfly"]
+	},
+	{
+		"id": "guillotine_closed_guard",
+		"name": "Guillotine from Closed Guard",
+		"description": "When opponent posts hand to defend hip bump sweep, wrap the arm around their neck for a guillotine. Part of the hip bump sweep attack chain.",
+		"from_position": "closed_guard",
+		"to_position": null,
+		"type": "submission",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["posture_in_closed_guard"],
+		"famous_for": "Roger Gracie",
+		"video_keywords": "guillotine closed guard hip bump BJJ",
+		"attack_chains": ["hip_bump_sweep", "kimura_closed_guard"]
+	},
+	{
+		"id": "overhook_sweep",
+		"name": "Overhook Sweep from Closed Guard",
+		"description": "From closed guard with an overhook on opponent's arm, off-balance them using the overhook leverage to sweep when they over-commit to posturing up.",
+		"from_position": "closed_guard",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["posture_in_closed_guard"],
+		"famous_for": "Roger Gracie",
+		"video_keywords": "overhook sweep closed guard BJJ",
+		"attack_chains": ["cross_collar_choke_mount", "armbar_from_mount"]
+	},
+	{
+		"id": "slx_back_take",
+		"name": "Back Take from Single Leg X",
+		"description": "From single leg X guard, climb behind the opponent using the SLX hooks as a platform to take the back. Buchecha's specialty from bottom position.",
+		"from_position": "single_leg_x",
+		"to_position": "back_control_hooks",
+		"type": "transition",
+		"gi_nogi": "universal",
+		"difficulty": "advanced",
+		"style": "offensive",
+		"counters": ["body_lock_pass"],
+		"famous_for": "Buchecha",
+		"video_keywords": "single leg X back take Buchecha BJJ",
+		"attack_chains": ["rnc"]
+	},
+	{
+		"id": "north_south_transition",
+		"name": "Side Control to North-South Transition",
+		"description": "From side control, spin to north-south position. Natural progression after passing guard, sets up the north-south choke.",
+		"from_position": "side_control",
+		"to_position": "north_south",
+		"type": "transition",
+		"gi_nogi": "universal",
+		"difficulty": "beginner",
+		"style": "offensive",
+		"counters": ["side_control_shrimp_to_guard"],
+		"famous_for": "Marcelo Garcia",
+		"video_keywords": "side control to north south transition BJJ",
+		"attack_chains": ["north_south_choke", "kimura_north_south"]
+	},
+	{
+		"id": "ankle_pick",
+		"name": "Ankle Pick Takedown",
+		"description": "Quick level change to grab opponent's ankle while controlling their head/collar. Fast takedown requiring minimal commitment. Part of Buchecha's standing game.",
+		"from_position": "clinch",
+		"to_position": "side_control",
+		"type": "takedown",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["guillotine_standing"],
+		"famous_for": "Buchecha",
+		"video_keywords": "ankle pick takedown BJJ wrestling",
+		"attack_chains": ["mount_transition_from_side", "kimura_side_control"]
+	},
+	{
+		"id": "x_guard_ankle_pick_sweep",
+		"name": "X-Guard Ankle Pick Sweep",
+		"description": "From X-guard, control the far ankle, pull it while extending legs to topple the opponent. One of Marcelo Garcia's primary X-guard sweeps.",
+		"from_position": "x_guard",
+		"to_position": "mount",
+		"type": "sweep",
+		"gi_nogi": "universal",
+		"difficulty": "intermediate",
+		"style": "offensive",
+		"counters": ["toreando_pass"],
+		"famous_for": "Marcelo Garcia",
+		"video_keywords": "X guard ankle pick sweep Marcelo Garcia",
+		"attack_chains": ["mount_transition_from_side"]
+	}
 ]

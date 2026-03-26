@@ -1,956 +1,1305 @@
-# BJJ Positions Taxonomy
+# BJJ Positions & Transitions Taxonomy
 
-Comprehensive research on all Brazilian Jiu-Jitsu positions, transitions, and hierarchy.
-
----
-
-## Complete Position List
-
-| ID | Name | Category | Gi/No-Gi | Description |
-|----|------|----------|----------|-------------|
-| ST01 | Standing Neutral | Standing | Universal | Both fighters upright, no grips established. Starting position of every match. |
-| ST02 | Clinch (over-under) | Standing | Universal | Standing grappling with one underhook and one overhook per fighter. Neutral tie-up for takedown attempts. |
-| ST03 | Clinch (double underhooks) | Standing | Universal | Both underhooks secured. Dominant clinch position enabling body lock throws and takedowns. |
-| ST04 | Clinch (single collar tie) | Standing | Universal | One hand controls behind opponent's head/neck. Sets up snap downs, front headlock, and level changes. |
-| ST05 | Single Leg Takedown Position | Standing | Universal | Penetration step completed, one of opponent's legs secured. Transitional attack position. |
-| ST06 | Double Leg Takedown Position | Standing | Universal | Both arms wrapped around opponent's legs after level change. High-percentage takedown position. |
-| ST07 | Guard Pull Transition | Standing/Transitional | Universal | Athlete pulling opponent into their guard from standing. Brief transitional moment. |
-| TOP01 | Mount (Full Mount) | Top | Universal | Seated astride opponent's torso, knees on the mat beside their hips. IBJJF: 4 points. |
-| TOP02 | High Mount | Top | Universal | Mount with knees walked up to opponent's armpits/shoulders. Eliminates bridge escape, isolates arms. |
-| TOP03 | S-Mount | Top | Universal | One knee beside opponent's head, other leg tucked with foot near their hip creating an S-shape. Armbar setup position. |
-| TOP04 | Technical Mount | Top | Universal | One foot posted on the ground (hook side), one knee on the mat. Transitional between mount and back take. |
-| TOP05 | Side Control (Cross Side) | Top | Universal | Perpendicular to opponent, chest-to-chest, hips heavy. IBJJF: 3 points (as guard pass). |
-| TOP06 | Kesa Gatame (Scarf Hold) | Top | Universal | Side control variant with head-and-arm control, hips facing opponent's head. Judo-origin pin. |
-| TOP07 | North-South | Top | Universal | Lying on top of opponent, bodies aligned 180 degrees offset. Head near their hips. Chest pressure on their chest. |
-| TOP08 | Knee on Belly | Top | Universal | One knee placed on opponent's stomach/solar plexus, other foot posted on ground. IBJJF: 2 points. |
-| TOP09 | Knee on Face/Chest | Top | Universal | Variation of knee on belly with knee positioned higher on chest or near face. Extreme pressure position. |
-| TOP10 | Back Mount (Hooks) | Top | Universal | Behind opponent with both feet hooked inside their thighs, seatbelt grip. IBJJF: 4 points. |
-| TOP11 | Back Mount (Body Triangle) | Top | Universal | Behind opponent with legs figure-foured around their torso. Superior control, harder to escape than hooks. |
-| TOP12 | Crucifix | Top | Universal | Behind opponent, one arm trapped by legs (figure-four), other arm controlled by hands. Both arms immobilized. |
-| TOP13 | Top Turtle (Front Headlock) | Top | Universal | Opponent is turtled (on all fours), you control from above/front with head-and-arm control. |
-| TOP14 | Top Half Guard | Top | Universal | In opponent's half guard, one leg trapped between their legs. Working to free leg and complete pass. |
-| TOP15 | Top Butterfly | Top | Universal | In opponent's butterfly guard, managing their hooks and underhooks. Guard passer's perspective. |
-| TOP16 | Inside Closed Guard (Top) | Top | Universal | Trapped inside opponent's closed guard. Defensive top position; must break guard to advance. |
-| TOP17 | Standing in Guard | Top | Universal | Standing up inside opponent's open guard. Strong passing posture, enables torreando and leg drag passes. |
-| TOP18 | Leg Drag Control | Top | Universal | Opponent's leg dragged across your body, hip pinned. Passing position between guard and side control. |
-| TOP19 | Headquarters | Top | Universal | Opponent's shin trapped between your knees after splitting their guard. Central hub for multiple pass options. |
-| TOP20 | Body Lock (Passing) | Top | Universal | Arms locked around opponent's torso/hips from top. Pressure passing position used to smash through guard. |
-| BOT01 | Closed Guard | Bottom | Universal | On back, legs wrapped around opponent's waist, ankles crossed. Fundamental bottom position. |
-| BOT02 | Open Guard | Bottom | Universal | On back, feet not locked, using feet and grips to manage distance. Umbrella term for many variations. |
-| BOT03 | De La Riva Guard | Bottom | Gi-preferred, works No-Gi | Outside hook behind opponent's lead knee, same-side sleeve grip. Named after Ricardo De La Riva. |
-| BOT04 | Reverse De La Riva Guard | Bottom | Universal | Inside hook on opponent's lead leg from the inside. Counters knee-cut passes, sets up back takes. Also called spiral guard. |
-| BOT05 | Spider Guard | Bottom | Gi-only | Feet on opponent's biceps, gripping both sleeves. Puppet-like control of opponent's posture and movement. |
-| BOT06 | Lasso Guard | Bottom | Gi-only | Leg threaded around opponent's arm from outside, foot hooks behind their back/shoulder. Powerful single-side control. |
-| BOT07 | X-Guard | Bottom | Universal | Under opponent, both legs creating an X-shape around one of their legs. Powerful sweep position. |
-| BOT08 | Single Leg X (Ashi Garami/SLX) | Bottom | Universal | One leg on opponent's hip, other hooking behind their knee on the same leg. Entry to leg locks and sweeps. |
-| BOT09 | Butterfly Guard | Bottom | Universal | Seated, feet hooked inside opponent's thighs, underhooks active. Elevation-based sweeps. |
-| BOT10 | Half Guard (Bottom) | Bottom | Universal | On back, one of opponent's legs trapped between yours. Foundational guard recovery position. |
-| BOT11 | Deep Half Guard | Bottom | Universal | Under opponent in half guard, body positioned near their center of gravity, underhooking their trapped leg. |
-| BOT12 | Z-Guard (Knee Shield) | Bottom | Universal | Half guard with top knee framing across opponent's chest/hip as a shield. Maintains distance, prevents smash. |
-| BOT13 | Rubber Guard | Bottom | No-Gi preferred | High guard with shin pulled over opponent's back using your own hands. Traps posture for triangles, omoplatas. 10th Planet system. |
-| BOT14 | Worm Guard | Bottom | Gi-only | Opponent's lapel threaded around their leg and gripped from underneath. Created by Keenan Cornelius. |
-| BOT15 | Lapel Guard (Squid/Ringworm) | Bottom | Gi-only | Various guards using opponent's or your own lapel as an extra limb for control. Multiple variants exist. |
-| BOT16 | K-Guard | Bottom | Universal | Legs positioned in a K-shape under opponent, controlling one leg. Entry to leg entanglements. Popularized by Lachlan Giles. |
-| BOT17 | 50/50 | Bottom/Neutral | Universal | Both fighters have one leg entangled symmetrically. Neutral position, both can attack. |
-| BOT18 | Collar-Sleeve Guard | Bottom | Gi-preferred | Grip on collar and opposite sleeve, one foot on hip, other foot active. Versatile open guard. |
-| BOT19 | Shin-to-Shin Guard | Bottom | Universal | Seated, one shin pressed against opponent's shin, controlling their ankle. Entry to SLX and X-guard. |
-| BOT20 | Seated Guard | Bottom | Universal | Seated upright facing standing opponent, using arms and legs to manage distance. Common no-gi starting position. |
-| BOT21 | Inverted Guard | Bottom | Universal | Inverted (upside down) position using legs to control opponent above. Guard retention and attack position. |
-| TR01 | Turtle (Bottom) | Transitional | Universal | On all fours, elbows and knees tight. Defensive shell position, not scored against in IBJJF but disadvantageous. |
-| TR02 | Scramble | Transitional | Universal | Chaotic transitional exchange where neither fighter has established position. Athleticism and reaction-dependent. |
-| TR03 | Dogfight | Transitional | Universal | Both fighters on knees, underhook battle. Common from half guard when bottom player gets to knees. |
-| TR04 | Combat Base | Transitional | Universal | One knee up, one knee down in opponent's guard. Stable base for guard passing initiation. |
-| LL01 | Standard Ashi Garami (Irimi) | Leg Lock | Universal | Opponent's leg controlled with your inside leg as a wedge, outside foot on hip. Straight ankle lock position. |
-| LL02 | Outside Ashi Garami | Leg Lock | Universal | Both legs outside opponent's controlled leg, outside foot on hip. Heel hook and ankle lock attacks. |
-| LL03 | Inside Sankaku (411/Honeyhole) | Leg Lock | Universal | Legs triangled between opponent's legs from inside. Highest-control leg lock position. Inside heel hook primary attack. |
-| LL04 | Cross Ashi (Saddle) | Leg Lock | Universal | Opponent's leg crosses your centerline to your far hip. Cross body heel hook attacks. |
-| LL05 | 50/50 (Leg Lock Context) | Leg Lock | Universal | Symmetrical leg entanglement. Both fighters can attack heel hooks and ankle locks. Can be stalling position. |
-| LL06 | Backside 50/50 | Leg Lock | Universal | 50/50 variant where you face away from opponent. Less common, specific entries. |
-| LL07 | Outside Sankaku | Leg Lock | Universal | Triangle legs around opponent's leg from outside. Also called 90-10 due to dominant control asymmetry. |
-| LL08 | Truck | Leg Lock/Back | Universal | Figure-four on opponent's leg from behind, controlling their back. Twister, calf slicer, and back take available. Eddie Bravo system. |
+Comprehensive taxonomy of Brazilian Jiu-Jitsu positions and transitions for knowledge graph construction.
 
 ---
 
-## Position Details
+## Position Definitions
 
 ### Standing Positions
 
-#### ST01: Standing Neutral
-- **Description**: Both athletes upright, no grips. Match starting position. Grip fighting determines who establishes first control.
-- **Control points**: Head position, inside hand control, collar/sleeve grips (gi), wrist control (no-gi)
-- **Entries**: Match start, stand-up from referee restart, successful guard escape to feet
-- **Exits**: Clinch engagement (ST02-ST04), takedown attempts (ST05-ST06), guard pull (ST07), snap down to front headlock (TOP13)
-- **IBJJF scoring**: No points for standing
+#### 1. standing_neutral
+- **Name**: Standing Neutral
+- **Description**: Both players standing with no grips established. Starting position of every match. Players jockey for grips, handfight, and look for entries to takedowns or guard pulls.
+- **Category**: standing
+- **Gi/NoGi**: universal
+- **Dominance**: neutral
+- **Entries**:
+  - (any_position, stand_up, escape) — technical stand-up from any grounded position
+  - (scramble, disengage, transition)
+- **Exits**:
+  - (clinch, collar_tie / underhook, transition)
+  - (single_leg, level_change_shot, takedown)
+  - (double_leg, level_change_shot, takedown)
+  - (closed_guard, guard_pull, transition)
+  - (open_guard, seated_guard_pull, transition)
+  - (butterfly_guard, butterfly_guard_pull, transition)
 
-#### ST02-ST04: Clinch Variations
-- **Description**: Standing grappling range. Over-under (one underhook each), double underhooks (dominant), single collar tie (snap-down setup).
-- **Control points**: Underhooks, head position, hip connection, collar ties
-- **Entries**: From standing neutral via grip fighting
-- **Exits**: Single leg (ST05), double leg (ST06), body lock takedown, hip throws, foot sweeps, snap down to turtle (TR01), guard pull (ST07)
-- **Gi-specific**: Collar and sleeve grips enable more throw options (seoi nage, drop morote)
-- **No-gi**: Wrist control, collar ties, underhooks primary
+#### 2. clinch
+- **Name**: Standing Clinch
+- **Description**: Standing grappling with grips established. Variations include over-under (one overhook, one underhook), double underhooks, collar tie (hand behind head), bodylock, and gi-specific collar/sleeve grips. Key control points: head position, hip proximity, arm positioning.
+- **Category**: standing
+- **Gi/NoGi**: universal
+- **Dominance**: position_dependent (double underhooks = dominant; collar tie = neutral)
+- **Entries**:
+  - (standing_neutral, grip_fight, transition)
+  - (scramble, stand_up_to_clinch, transition)
+- **Exits**:
+  - (single_leg, inside_trip_to_single, takedown)
+  - (double_leg, snap_down_to_double, takedown)
+  - (side_control, hip_throw / o_goshi, takedown)
+  - (mount, trip_to_mount, takedown)
+  - (back_control_hooks, arm_drag_to_back, takedown)
+  - (top_turtle, snap_down, takedown)
+  - (closed_guard, guard_pull_from_clinch, transition)
+  - (standing_neutral, disengage, transition)
 
-#### ST05: Single Leg Takedown
-- **Description**: One leg captured after level change. Can finish to multiple positions.
-- **Finishes**: Trip to side control (TOP05), run the pipe to mount area, lift and dump. Landing typically in half guard (TOP14) or side control (TOP05).
-- **Counters**: Sprawl to front headlock (TOP13), whizzer to De La Riva (BOT03), guillotine attempt
-- **Chains to**: Double leg (ST06) if opponent defends
+#### 3. single_leg
+- **Name**: Single Leg Takedown Attempt
+- **Description**: Attacker has hold of one of opponent's legs, typically with head on inside (or outside). Variations: high crotch, low single, running the pipe. Defender may be hopping on one foot (standing) or sprawling.
+- **Category**: standing
+- **Gi/NoGi**: universal
+- **Dominance**: dominant (for attacker)
+- **Entries**:
+  - (standing_neutral, level_change_shot, takedown)
+  - (clinch, inside_trip_to_single, takedown)
+  - (open_guard, stand_up_single, takedown)
+- **Exits**:
+  - (side_control, finish_single_leg, takedown)
+  - (top_half_guard, finish_to_half, takedown)
+  - (back_control_hooks, go_behind, takedown)
+  - (top_turtle, snap_down, takedown)
+  - (standing_neutral, defender_sprawl_escape, escape)
+  - (closed_guard, defender_pulls_guard, transition)
+  - (single_leg_x, defender_counter_to_SLX, transition)
 
-#### ST06: Double Leg Takedown
-- **Description**: Both legs captured, driving through opponent.
-- **Finishes**: Slam/drive through to side control (TOP05), land in half guard (TOP14), land in closed guard (TOP16)
-- **Counters**: Sprawl to front headlock (TOP13), guillotine, knee to face
+#### 4. double_leg
+- **Name**: Double Leg Takedown Attempt
+- **Description**: Attacker shoots in with level change, penetration step, grabs both legs behind the thighs. Drives forward or lifts to take opponent down. Requires speed and commitment. Countered by sprawl, guillotine, or whizzer.
+- **Category**: standing
+- **Gi/NoGi**: universal
+- **Dominance**: dominant (for attacker)
+- **Entries**:
+  - (standing_neutral, level_change_shot, takedown)
+  - (clinch, inside_step_double, takedown)
+- **Exits**:
+  - (side_control, finish_double_leg, takedown)
+  - (mount, slam_to_mount, takedown)
+  - (top_half_guard, finish_to_half, takedown)
+  - (standing_neutral, defender_sprawl, escape)
+  - (top_turtle, failed_finish_to_turtle, transition)
+  - (closed_guard, defender_pulls_guard, transition)
 
 ---
 
 ### Top Positions
 
-#### TOP01: Mount (Full Mount)
-- **Description**: Seated on opponent's torso, knees beside hips. One of the most dominant positions.
-- **Control points**: Hips heavy on opponent's stomach, grapevine legs to prevent bridge, head and arm control
-- **IBJJF scoring**: 4 points
-- **Entries from**: Side control (TOP05) via knee slide, knee on belly (TOP08) via swing leg over, north-south (TOP07) via slide to mount, half guard top (TOP14) via completing pass
-- **Submissions**: Armbar, americana, cross collar choke (gi), ezekiel choke, arm triangle, mounted triangle
-- **Transitions to**: High mount (TOP02), S-mount (TOP03), technical mount (TOP04), back mount (TOP10) via technical mount, side control (TOP05) if reversed, armbar position
-- **Opponent escapes to**: Half guard (BOT10) via elbow-knee escape, closed guard (BOT01) via trap and roll, sometimes turtle (TR01)
+#### 5. mount
+- **Name**: Full Mount
+- **Description**: Top player sits astride opponent's torso, knees on either side of hips. One of the two most dominant positions in BJJ (4 points IBJJF). Key control: grapevines on legs, hands controlling head/arms, heavy hips. Submissions: armbar, Americana, Ezekiel choke, cross collar choke (gi), arm triangle.
+- **Category**: top
+- **Gi/NoGi**: universal
+- **Dominance**: dominant
+- **Entries**:
+  - (side_control, leg_swing_to_mount, transition)
+  - (knee_on_belly, slide_to_mount, transition)
+  - (top_half_guard, pass_half_to_mount, pass)
+  - (back_control_hooks, roll_to_mount, transition)
+  - (north_south, spin_to_mount, transition)
+  - (closed_guard, hip_bump_sweep, sweep) — for bottom player sweeping to mount
+  - (standing_neutral, trip_to_mount, takedown)
+- **Exits**:
+  - (high_mount, walk_knees_up, transition)
+  - (s_mount, transition_to_s_mount, transition)
+  - (back_control_hooks, take_the_back, transition)
+  - (side_control, opponent_escapes_to_half_then_reguard, escape)
+  - (half_guard, opponent_trap_leg, escape)
+  - (submission, armbar, submission)
+  - (submission, americana, submission)
+  - (submission, cross_collar_choke, submission)
+  - (submission, ezekiel_choke, submission)
+  - (submission, arm_triangle, submission)
+  - (submission, mounted_triangle, submission)
 
-#### TOP02: High Mount
-- **Description**: Knees at opponent's armpits/shoulders. Eliminates hip escape. Arms isolated above.
-- **Control points**: Knees pinching opponent's shoulders, weight forward
-- **Entries from**: Full mount (TOP01) by walking knees up
-- **Submissions**: Armbar (very high percentage), mounted triangle, collar chokes (gi)
-- **Transitions to**: S-mount (TOP03), armbar finish, back to full mount (TOP01)
+#### 6. high_mount
+- **Name**: High Mount
+- **Description**: Variation of mount where the top player walks their knees up to the opponent's chest or shoulder level. Opponent's arms are trapped below the knees. Extremely dominant — opens up chokes, armbars, and arm triangles with limited defense available.
+- **Category**: top
+- **Gi/NoGi**: universal
+- **Dominance**: dominant
+- **Entries**:
+  - (mount, walk_knees_up, transition)
+  - (s_mount, settle_to_high_mount, transition)
+- **Exits**:
+  - (s_mount, transition_to_s_mount, transition)
+  - (submission, armbar, submission)
+  - (submission, arm_triangle, submission)
+  - (submission, cross_collar_choke, submission)
+  - (submission, mounted_triangle, submission)
+  - (mount, opponent_bucks_down, escape)
 
-#### TOP03: S-Mount
-- **Description**: One knee beside opponent's head, other leg tucked creating S-shape. Armbar isolation position.
-- **Control points**: Knee pressure beside head, opponent's arm isolated across your thigh
-- **Entries from**: High mount (TOP02) by shifting weight, mount (TOP01) when opponent defends collar
-- **Submissions**: Armbar (primary), triangle setup
-- **Transitions to**: Armbar finish, back to mount (TOP01), back take (TOP10)
+#### 7. s_mount
+- **Name**: S-Mount
+- **Description**: From mount, one leg comes up with foot planted by opponent's head (knee pointing up), other leg stays in standard mount position. Creates an S-shape with legs. Extremely high percentage armbar position — the raised leg blocks escape and allows tremendous leverage for the armbar finish.
+- **Category**: top
+- **Gi/NoGi**: universal
+- **Dominance**: dominant
+- **Entries**:
+  - (mount, step_foot_up, transition)
+  - (high_mount, transition_to_s_mount, transition)
+- **Exits**:
+  - (submission, armbar, submission)
+  - (mount, settle_back_to_mount, transition)
+  - (back_control_hooks, spin_to_back, transition)
 
-#### TOP04: Technical Mount
-- **Description**: One foot hooked at opponent's hip, one knee on ground. Transitional mount/back-take hybrid.
-- **Control points**: Seatbelt grip, hook foot, knee blocking hip
-- **Entries from**: Mount (TOP01) when opponent turns to side, side control (TOP05)
-- **Transitions to**: Back mount (TOP10) by inserting second hook, mount (TOP01), armbar
-- **Submissions**: Bow and arrow choke (gi), armbar, collar chokes
+#### 8. side_control
+- **Name**: Side Control / Cross Side
+- **Description**: Top player lies perpendicular across opponent's torso, chest-to-chest. Control points: crossface (arm under head controlling far side), underhook on near arm, knee blocking hip, sprawled legs for base. Fundamental passing target. 3 points IBJJF (as guard pass).
+- **Category**: top
+- **Gi/NoGi**: universal
+- **Dominance**: dominant
+- **Entries**:
+  - (top_closed_guard, guard_pass, pass)
+  - (top_half_guard, pass_half_guard, pass)
+  - (headquarters, knee_cut_pass, pass)
+  - (headquarters, toreando_pass, pass)
+  - (mount, opponent_escapes, escape)
+  - (knee_on_belly, settle_to_side_control, transition)
+  - (north_south, spin_to_side_control, transition)
+  - (standing_neutral, takedown_to_side_control, takedown)
+  - (double_leg, finish_to_side_control, takedown)
+  - (single_leg, finish_to_side_control, takedown)
+  - (scramble, win_scramble, transition)
+- **Exits**:
+  - (mount, leg_swing_to_mount, transition)
+  - (knee_on_belly, insert_knee, transition)
+  - (north_south, spin_to_north_south, transition)
+  - (back_control_hooks, opponent_turns_away, transition)
+  - (crucifix, step_over_arm, transition)
+  - (submission, americana, submission)
+  - (submission, kimura, submission)
+  - (submission, arm_triangle, submission)
+  - (submission, paper_cutter_choke, submission)
+  - (submission, north_south_choke, submission)
+  - (submission, baseball_bat_choke, submission)
+  - (submission, straight_armbar, submission)
+  - (half_guard, opponent_recovers_half, escape)
+  - (closed_guard, opponent_recovers_guard, escape)
 
-#### TOP05: Side Control (Cross Side)
-- **Description**: Perpendicular to opponent, chest on their chest, hips heavy. Primary control position after guard pass.
-- **Control points**: Crossface (arm under head), underhook or knee-in-hip, chest pressure
-- **IBJJF scoring**: 3 points (awarded as guard pass)
-- **Entries from**: Guard pass (from any guard), takedown landing, mount when reversed by trap-and-roll
-- **Submissions**: Americana, kimura, paper cutter choke (gi), bread cutter, arm triangle, baseball bat choke, north-south choke (transition)
-- **Transitions to**: Mount (TOP01) via knee slide, knee on belly (TOP08), north-south (TOP07), kesa gatame (TOP06), back take via nearside underhook, crucifix (TOP12) when opponent turtles
-- **Opponent escapes to**: Half guard (BOT10), closed guard (BOT01), turtle (TR01)
+#### 9. north_south
+- **Name**: North-South
+- **Description**: Top player lies on top of opponent but rotated 180 degrees — heads pointing opposite directions. Top player's chest pins opponent's chest/face. Legs sprawled back. Very heavy pressure position. Common transition from side control. Key attack: north-south choke (Kimura/guillotine style).
+- **Category**: top
+- **Gi/NoGi**: universal
+- **Dominance**: dominant
+- **Entries**:
+  - (side_control, spin_to_north_south, transition)
+  - (knee_on_belly, spin_to_north_south, transition)
+- **Exits**:
+  - (side_control, spin_to_side_control, transition)
+  - (mount, spin_to_mount, transition)
+  - (submission, north_south_choke, submission)
+  - (submission, kimura, submission)
+  - (submission, armbar, submission)
+  - (half_guard, opponent_escapes, escape)
+  - (bottom_turtle, opponent_turtles, escape)
 
-#### TOP06: Kesa Gatame (Scarf Hold)
-- **Description**: Side control variant, head-and-arm control, hips facing opponent's head.
-- **Control points**: Head trapped under armpit, arm controlled, wide base
-- **Entries from**: Side control (TOP05) via switching hips, judo throws landing
-- **Submissions**: Americana (step-over), arm lock, neck cranks
-- **Transitions to**: Side control (TOP05), mount (TOP01), north-south (TOP07)
-- **Risk**: Opponent can take back if control lost
+#### 10. knee_on_belly
+- **Name**: Knee on Belly
+- **Description**: Top player places one knee on opponent's abdomen/chest while the other foot is posted on the mat for base. Extremely uncomfortable pressure position. Highly mobile — easy to transition to mount, side control, or back take. 2 points IBJJF. Submissions: armbar, baseball bat choke, collar chokes, kimura.
+- **Category**: top
+- **Gi/NoGi**: universal
+- **Dominance**: dominant
+- **Entries**:
+  - (side_control, insert_knee, transition)
+  - (headquarters, pass_to_knee_on_belly, pass)
+  - (north_south, transition_to_KOB, transition)
+- **Exits**:
+  - (mount, slide_to_mount, transition)
+  - (side_control, settle_to_side_control, transition)
+  - (back_control_hooks, opponent_turns_away, transition)
+  - (north_south, spin_to_north_south, transition)
+  - (submission, armbar, submission)
+  - (submission, baseball_bat_choke, submission)
+  - (submission, collar_choke, submission)
+  - (submission, kimura, submission)
+  - (half_guard, opponent_recovers, escape)
+  - (open_guard, opponent_pushes_knee, escape)
 
-#### TOP07: North-South
-- **Description**: On top of opponent, 180 degrees offset. Chest-to-chest, head near their hips.
-- **Control points**: Chest pressure, arms controlling opponent's hips, weight distributed across their torso
-- **Entries from**: Side control (TOP05) via circling hips around head, knee on belly (TOP08)
-- **Submissions**: North-south choke (kimura grip on neck), kimura
-- **Transitions to**: Side control (TOP05), mount (TOP01), knee on belly (TOP08), armbar
+#### 11. back_control_hooks
+- **Name**: Back Mount with Hooks
+- **Description**: Attacker behind opponent with both hooks (feet) inserted inside opponent's thighs. Seatbelt grip (one arm over shoulder, one under armpit, hands clasped). THE most dominant position in BJJ — 4 points IBJJF. Opponent cannot see attacks coming. Primary attack: rear naked choke.
+- **Category**: top
+- **Gi/NoGi**: universal
+- **Dominance**: dominant
+- **Entries**:
+  - (top_turtle, insert_hooks, transition)
+  - (mount, opponent_turns_to_escape, transition)
+  - (side_control, opponent_gives_back, transition)
+  - (back_control_body_triangle, switch_to_hooks, transition)
+  - (closed_guard, back_take_from_guard, transition)
+  - (de_la_riva, berimbolo, sweep)
+  - (butterfly_guard, arm_drag_to_back, transition)
+  - (half_guard, back_take_from_half, transition)
+  - (bottom_turtle, opponent_exposes_back, transition)
+  - (knee_on_belly, opponent_turns_away, transition)
+  - (single_leg_x, back_take_from_SLX, transition)
+  - (k_guard, back_take, transition)
+- **Exits**:
+  - (mount, roll_to_mount, transition)
+  - (back_control_body_triangle, switch_to_body_triangle, transition)
+  - (submission, rear_naked_choke, submission)
+  - (submission, bow_and_arrow_choke, submission)
+  - (submission, armbar_from_back, submission)
+  - (submission, collar_choke, submission)
+  - (submission, short_choke, submission)
+  - (half_guard, opponent_escapes_to_guard, escape)
+  - (closed_guard, opponent_escapes_to_guard, escape)
+  - (side_control, opponent_escapes, escape)
+  - (deep_half, opponent_goes_deep_half, escape)
 
-#### TOP08: Knee on Belly
-- **Description**: Knee on opponent's stomach, other foot posted. Mobile and painful pressure position.
-- **IBJJF scoring**: 2 points
-- **Control points**: Knee driving into solar plexus, grips on collar/sleeve (gi) or head/wrist (no-gi)
-- **Entries from**: Side control (TOP05), guard pass completion, north-south (TOP07)
-- **Submissions**: Baseball bat choke (gi), armbar, far-side armbar, collar choke, spinning armbar
-- **Transitions to**: Mount (TOP01), side control (TOP05), back take when opponent turns, north-south (TOP07)
-- **Gi vs No-gi**: More effective in gi due to collar grips; works in no-gi but less control
+#### 12. back_control_body_triangle
+- **Name**: Back Mount with Body Triangle
+- **Description**: Same as back mount but instead of hooks, legs form a triangle (figure-four) around opponent's torso. Extremely difficult to escape — locks bodies together. Used extensively in no-gi and MMA. The body triangle itself can be a submission (rib pressure). Common in high-level competition.
+- **Category**: top
+- **Gi/NoGi**: universal
+- **Dominance**: dominant
+- **Entries**:
+  - (back_control_hooks, switch_to_body_triangle, transition)
+  - (top_turtle, insert_body_triangle, transition)
+- **Exits**:
+  - (back_control_hooks, switch_to_hooks, transition)
+  - (submission, rear_naked_choke, submission)
+  - (submission, armbar_from_back, submission)
+  - (submission, body_triangle_squeeze, submission)
+  - (half_guard, opponent_escapes, escape)
+  - (mount, roll_to_mount, transition)
 
-#### TOP09: Knee on Face/Chest
-- **Description**: Extreme variant of knee on belly with knee positioned on upper chest or near face.
-- **Control points**: Same as KOB but higher, more pressure on breathing
-- **Entries from**: Knee on belly (TOP08) by sliding knee up
-- **Transitions to**: Mount (TOP01), north-south (TOP07), armbar
+#### 13. crucifix
+- **Name**: Crucifix Position
+- **Description**: Attacker is behind/perpendicular to opponent, controlling both arms — one arm trapped between attacker's legs, the other controlled by attacker's arms. Opponent's arms spread like a crucifix. Entered most commonly from top turtle when opponent reaches back. Opens neck for chokes with zero defense possible.
+- **Category**: top
+- **Gi/NoGi**: universal
+- **Dominance**: dominant
+- **Entries**:
+  - (top_turtle, trap_arm_step_over, transition)
+  - (side_control, step_over_arm, transition)
+  - (back_control_hooks, crucifix_from_back, transition)
+- **Exits**:
+  - (submission, rear_naked_choke, submission)
+  - (submission, armbar, submission)
+  - (submission, neck_crank, submission)
+  - (back_control_hooks, release_to_back, transition)
+  - (side_control, settle_to_side, transition)
 
-#### TOP10: Back Mount (Hooks)
-- **Description**: Behind opponent, both feet hooked inside thighs, seatbelt grip (one overhook, one underhook across chest).
-- **IBJJF scoring**: 4 points
-- **Control points**: Seatbelt grip, both hooks in, head on choking side
-- **Entries from**: Technical mount (TOP04), turtle top (TOP13), side control (TOP05) via nearside hook, mount (TOP01) when opponent turns
-- **Submissions**: Rear naked choke (primary), bow and arrow choke (gi), collar chokes, armbar
-- **Transitions to**: Back mount body triangle (TOP11), mount (TOP01) if opponent escapes one hook, turtle top (TOP13) if hooks lost
-- **Opponent escapes to**: Half guard (BOT10) by sliding to choking side, side control (opponent gets to TOP05), turtle (TR01)
+#### 14. top_turtle
+- **Name**: Top Turtle / Front Headlock Position
+- **Description**: Opponent is in turtle (on hands and knees, elbows tucked). Attacker is on top or to the side with control — options include seatbelt grip, front headlock, or riding position. Goal: take the back, flatten opponent, or submit via choke. Common after failed takedown or guard pass.
+- **Category**: top
+- **Gi/NoGi**: universal
+- **Dominance**: dominant
+- **Entries**:
+  - (standing_neutral, snap_down, takedown)
+  - (side_control, opponent_turtles, escape)
+  - (north_south, opponent_turtles, escape)
+  - (top_half_guard, opponent_turtles, escape)
+  - (scramble, opponent_turtles, transition)
+  - (single_leg, sprawl_to_front_headlock, transition)
+- **Exits**:
+  - (back_control_hooks, insert_hooks, transition)
+  - (back_control_body_triangle, insert_body_triangle, transition)
+  - (crucifix, trap_arm_step_over, transition)
+  - (truck, truck_roll, transition)
+  - (side_control, flatten_out, transition)
+  - (submission, guillotine, submission)
+  - (submission, darce_choke, submission)
+  - (submission, anaconda_choke, submission)
+  - (submission, clock_choke, submission)
+  - (submission, peruvian_necktie, submission)
 
-#### TOP11: Back Mount (Body Triangle)
-- **Description**: Behind opponent with legs figure-foured around torso. Superior control to hooks.
-- **Control points**: Body triangle squeeze (can be submission itself), seatbelt grip
-- **Entries from**: Back mount hooks (TOP10) by switching to body triangle
-- **Submissions**: Same as hooks back mount, plus body triangle squeeze pressure
-- **Transitions to**: Back mount hooks (TOP10), mount (TOP01)
-- **Advantage**: Much harder to escape than hooks; opponent cannot simply kick hooks
+#### 15. top_half_guard
+- **Name**: Top Half Guard
+- **Description**: Top player is inside opponent's half guard — one leg trapped between opponent's legs. Top player works to free leg and advance to side control or mount. Key battles: underhook fight, crossface pressure, knee cut vs. opponent's frames. Transitional position — neither fully passing nor fully in guard.
+- **Category**: top
+- **Gi/NoGi**: universal
+- **Dominance**: position_dependent
+- **Entries**:
+  - (side_control, opponent_recovers_half, escape)
+  - (mount, opponent_traps_leg, escape)
+  - (top_closed_guard, open_guard_to_half, pass)
+  - (headquarters, stall_in_half, transition)
+  - (standing_neutral, takedown_to_half, takedown)
+- **Exits**:
+  - (side_control, pass_half_guard, pass)
+  - (mount, pass_to_mount, pass)
+  - (knee_on_belly, pass_to_KOB, pass)
+  - (back_control_hooks, opponent_gives_back, transition)
+  - (top_turtle, opponent_turtles, escape)
+  - (submission, kimura, submission)
+  - (submission, darce_choke, submission)
+  - (submission, guillotine, submission)
+  - (submission, americana, submission)
+  - (half_guard, opponent_sweeps, sweep)
+  - (deep_half, opponent_enters_deep_half, transition)
 
-#### TOP12: Crucifix
-- **Description**: Behind opponent, one arm trapped by your legs (figure-four), other arm controlled by your hands. Both arms immobilized.
-- **Control points**: Leg figure-four on near arm, motorcycle/seatbelt grip on far wrist
-- **Entries from**: Turtle top (TOP13) when opponent reaches with arm, kimura trap from guard
-- **Submissions**: Crucifix choke, armbar (both arms vulnerable), claw choke, neck cranks
-- **Transitions to**: Back mount (TOP10), side control (TOP05), armbar finish
+#### 16. top_closed_guard
+- **Name**: Inside Opponent's Closed Guard (Top)
+- **Description**: Top player is inside opponent's closed guard (legs locked behind back). Disadvantageous for the top player who must break the guard open to pass. Must maintain posture to avoid sweeps and submissions. Key priorities: posture, grip fighting, guard break, then pass.
+- **Category**: top
+- **Gi/NoGi**: universal
+- **Dominance**: disadvantaged
+- **Entries**:
+  - (standing_neutral, takedown_into_guard, takedown)
+  - (standing_neutral, opponent_pulls_guard, transition)
+  - (double_leg, land_in_guard, takedown)
+  - (closed_guard, sweep_defense, transition)
+- **Exits**:
+  - (headquarters, break_guard_to_headquarters, pass)
+  - (top_half_guard, break_guard_to_half, pass)
+  - (standing_neutral, stand_up_in_guard, transition)
+  - (side_control, guard_pass, pass)
+  - (submission, can_opener, submission)
+  - (mount, opponent_hip_bump_sweeps, sweep) — opponent sweeps you
+  - (back_control_hooks, opponent_takes_back, transition) — opponent attacks
 
-#### TOP13: Top Turtle (Front Headlock)
-- **Description**: Opponent turtled on all fours, you control from above with head-and-arm control.
-- **Control points**: Chin strap or front headlock, far-side wrist control, chest on opponent's back
-- **Entries from**: Sprawl on takedown attempt, snap down from standing (ST01-ST04), opponent turtles from side control escape
-- **Submissions**: Guillotine, anaconda choke, D'arce choke, clock choke (gi)
-- **Transitions to**: Back mount (TOP10) via inserting hooks, crucifix (TOP12), side control (TOP05) via rolling, front headlock submissions
-- **Opponent escapes to**: Guard (various) via sit-out, granby roll, standing up
-
-#### TOP14: Top Half Guard
-- **Description**: Opponent has one of your legs trapped in their half guard. Working to free leg and pass.
-- **Control points**: Crossface, underhook (deny them the underhook), weight on their chest
-- **Entries from**: Takedown landing, partial guard pass, opponent recovers half guard from side control
-- **Submissions**: Kimura, americana, D'arce choke, arm triangle
-- **Transitions to**: Side control (TOP05) via completing pass (knee cut, backstep, smash), mount (TOP01) via pass, headquarters (TOP19), leg lock entries if opponent exposes legs
-- **Opponent's attacks**: Underhook to dogfight (TR03), deep half (BOT11), lockdown sweeps, back take
-
-#### TOP15: Top Butterfly
-- **Description**: In opponent's butterfly guard, managing their hooks and underhooks.
-- **Control points**: Head position (should be on opposite side of opponent's underhook), hip pressure
-- **Entries from**: Standing in guard (TOP17) when opponent sits up, engaging seated opponent
-- **Transitions to**: Side control (TOP05) via smash pass, half guard top (TOP14), headquarters (TOP19), leg drag (TOP18)
-- **Risk**: Opponent's butterfly sweeps via underhook and hook elevation
-
-#### TOP16: Inside Closed Guard (Top)
-- **Description**: Trapped inside opponent's closed guard. Must break guard to advance. Defensive top position.
-- **Control points**: Posture (spine straight), hands on opponent's hips/chest, base
-- **Entries from**: Takedown landing in guard, guard pull by opponent
-- **Passing methods**: Stand up to standing in guard (TOP17), knee in middle to break guard, log splitter
-- **Transitions to**: Standing in guard (TOP17), open guard top (via guard break), half guard top (TOP14)
-- **Risk**: Sweeps (hip bump, scissor, pendulum, flower), submissions (armbar, triangle, kimura, guillotine)
-
-#### TOP17: Standing in Guard
-- **Description**: Standing up inside opponent's open guard. Strong passing posture.
-- **Control points**: Grip on opponent's pants/ankles (gi) or ankles (no-gi), posture
-- **Entries from**: Standing up from closed guard (TOP16), engaging seated guard player
-- **Transitions to**: Torreando pass to side control (TOP05), leg drag (TOP18), headquarters (TOP19), body lock pass (TOP20)
-- **Risk**: Opponent can transition to De La Riva (BOT03), single leg X (BOT08), various open guards
-
-#### TOP18: Leg Drag Control
-- **Description**: Opponent's leg dragged across your body, their hip pinned to the mat. Passing position.
-- **Control points**: Control opponent's dragged leg at knee/ankle, hip pinning pressure, nearside underhook
-- **Entries from**: Standing in guard (TOP17), headquarters (TOP19), body lock pass (TOP20), torreando feint
-- **Transitions to**: Side control (TOP05), back mount (TOP10) (opponent often turns away), knee on belly (TOP08)
-- **Submissions**: Can take back as opponent turns, chokes available as they turtle
-
-#### TOP19: Headquarters
-- **Description**: Opponent's shin trapped between your knees after splitting their guard. Central passing hub.
-- **Control points**: Opponent's leg trapped between your knees, squat base, hand control on their legs
-- **Entries from**: De La Riva guard break, standing in guard (TOP17), any guard split
-- **Transitions to**: Knee cut pass to side control (TOP05), leg drag (TOP18), body lock (TOP20), smash pass, backstep to leg lock entries (LL01-LL05)
-- **Strategic value**: Neutralizes DLR, spider, lasso; central decision point for passing
-
-#### TOP20: Body Lock (Passing)
-- **Description**: Arms locked around opponent's hips/torso from top. Pressure passing.
-- **Control points**: Clasped hands around opponent's waist, heavy chest pressure, head on mat beside their head
-- **Entries from**: Half guard top (TOP14), closed guard break, headquarters (TOP19)
-- **Transitions to**: Side control (TOP05) via smash, leg drag (TOP18), half guard pass, mount (TOP01)
-
----
-
-### Bottom Positions (Guards)
-
-#### BOT01: Closed Guard
-- **Description**: On back, legs wrapped around opponent's waist, ankles crossed behind their back. Fundamental offensive bottom position.
-- **Control points**: Leg squeeze around waist, sleeve/collar grips (gi), wrist/head control (no-gi), posture breaking
-- **Entries from**: Takedown defense (pulling guard), mount escape (trap and roll), any position where you can close legs around opponent
-- **Sweeps**: Scissor sweep (to mount TOP01), hip bump sweep (to mount TOP01), pendulum/flower sweep (to mount TOP01), elevator sweep
-- **Submissions**: Armbar, triangle choke, kimura, guillotine, omoplata, gogoplata (rubber guard)
-- **Transitions to**: Open guard (BOT02) when guard is broken, rubber guard (BOT13), various open guards, mount (TOP01) via sweep
-- **Guard breaks lead to**: Open guard (BOT02), half guard (BOT10), standing in guard (TOP17) for opponent
-
-#### BOT02: Open Guard
-- **Description**: Umbrella term. On back, feet not locked, using feet/shins and grips to manage distance and control.
-- **Control points**: Feet on hips/biceps, grips on sleeves/collar (gi) or wrists (no-gi)
-- **Entries from**: Closed guard broken, guard pull, any guard transition
-- **Transitions to**: All other guard variants (BOT03-BOT21), closed guard (BOT01) if legs re-lock
-- **Risk**: Guard pass to side control (TOP05) if feet/grips are cleared
-
-#### BOT03: De La Riva Guard
-- **Description**: Outside hook behind opponent's lead knee, same-side sleeve grip, other foot on hip or bicep.
-- **Control points**: DLR hook behind knee, sleeve grip, far foot on hip
-- **Entries from**: Open guard (BOT02), seated guard (BOT20) vs standing opponent, spider guard transition (BOT05)
-- **Sweeps**: Tomoe nage (overhead sweep), ankle pick sweep, balloon sweep
-- **Submissions**: Triangle, omoplata (with angle change)
-- **Transitions to**: X-guard (BOT07) by entering under opponent, single leg X (BOT08), reverse DLR (BOT04) by switching hook, K-guard (BOT16), berimbolo to back (TOP10), deep half (BOT11)
-- **Gi vs No-gi**: Gi-preferred due to sleeve grip, but DLR hook works no-gi with ankle grip
-
-#### BOT04: Reverse De La Riva Guard
-- **Description**: Inside hook on opponent's lead leg (hook wraps from inside). Counters knee-cut passes.
-- **Also known as**: Spiral guard, RDLR
-- **Control points**: RDLR hook from inside, far foot on hip or knee, sleeve/collar grip
-- **Entries from**: Opponent initiates knee-cut pass, De La Riva (BOT03) by switching hook, half guard (BOT10) transition
-- **Sweeps**: Kiss of the Dragon (inversion) to back take (TOP10), RDLR sweep to top
-- **Transitions to**: De La Riva (BOT03), deep half (BOT11), X-guard (BOT07), back take via inversion (TOP10), single leg X (BOT08), K-guard (BOT16)
-- **Primary use**: Anti-knee-cut defense, back take setup
-
-#### BOT05: Spider Guard
-- **Description**: Feet on opponent's biceps, gripping both sleeves. Gi-only. Controls posture like a puppet.
-- **Control points**: Both feet on biceps, sleeve grips (mandatory)
-- **Entries from**: Open guard (BOT02), lasso guard transition (BOT06), collar-sleeve guard (BOT18)
-- **Sweeps**: Overhead sweep, scissor sweep, triangle sweep
-- **Submissions**: Triangle choke, omoplata, armbar
-- **Transitions to**: Lasso guard (BOT06) by threading one leg, De La Riva (BOT03), triangle setup, collar-sleeve (BOT18)
-- **If broken**: Transition to lasso, DLR, or re-establish. If fully cleared, risk of guard pass.
-
-#### BOT06: Lasso Guard
-- **Description**: One leg threaded around opponent's arm from outside, foot hooks behind their back/shoulder. Gi-only.
-- **Control points**: Lasso wrap on one arm, sleeve grip on other arm, lasso-side foot behind opponent
-- **Entries from**: Spider guard (BOT05) by threading leg, open guard (BOT02)
-- **Sweeps**: Lasso sweep (overhead), pendulum, omoplata sweep
-- **Submissions**: Omoplata (high percentage), triangle
-- **Transitions to**: Spider guard (BOT05), omoplata position, De La Riva (BOT03), triangle setup
-- **If broken**: Recover to spider or DLR
-
-#### BOT07: X-Guard
-- **Description**: Under opponent, legs forming an X around one of their legs. Powerful elevation sweep position.
-- **Control points**: One foot on inner thigh, one foot on outer hip, arms controlling ankle/knee
-- **Entries from**: Single leg X (BOT08), De La Riva (BOT03), butterfly guard (BOT09), deep half (BOT11), shin-to-shin (BOT19)
-- **Sweeps**: Technical standup sweep, overhead sweep, ankle pick
-- **Transitions to**: Single leg X (BOT08), back take by standing up behind them, K-guard (BOT16), leg lock entries (LL01-LL05), top position via sweep
-- **Risk**: If flattened, opponent can pass
-
-#### BOT08: Single Leg X (SLX/Ashi Garami)
-- **Description**: One foot on opponent's hip, other hooking behind their knee on same leg. Intersection of guard and leg lock.
-- **Control points**: Foot on hip as primary frame, hook behind knee, hands controlling ankle
-- **Entries from**: Butterfly guard (BOT09), De La Riva (BOT03), X-guard (BOT07), shin-to-shin (BOT19), K-guard (BOT16), standing (Imanari roll)
-- **Sweeps**: Overhead sweep, ankle pick, technical standup
-- **Submissions**: Straight ankle lock, heel hook entry, kneebar
-- **Transitions to**: X-guard (BOT07), ashi garami variants (LL01-LL05), back take via stand-up, butterfly guard (BOT09), 50/50 (BOT17)
-
-#### BOT09: Butterfly Guard
-- **Description**: Seated, both feet hooked inside opponent's thighs, underhooks active. Elevation-based offense.
-- **Control points**: Double underhooks or one underhook + one overhook, feet as butterfly hooks
-- **Entries from**: Seated guard (BOT20), closed guard transition, half guard (BOT10) by freeing leg
-- **Sweeps**: Butterfly sweep (hook + underhook elevation), arm drag sweep
-- **Submissions**: Guillotine, kimura, arm drag to back
-- **Transitions to**: Single leg X (BOT08), X-guard (BOT07), half butterfly, back take via arm drag, closed guard (BOT01), deep half (BOT11)
-- **No-gi advantage**: Works extremely well without gi due to underhook-based control
-
-#### BOT10: Half Guard (Bottom)
-- **Description**: On back, one of opponent's legs trapped between yours. Versatile recovery and attack position.
-- **Control points**: Leg triangle on one of their legs, underhook on same side, knee shield optional
-- **Entries from**: Mount escape (elbow-knee), side control escape, guard pass defense (last line), closed guard broken
-- **Sweeps**: Old school sweep (underhook), plan B sweep, John Wayne sweep, dogfight to single leg
-- **Submissions**: Kimura, guillotine, loop choke (gi)
-- **Transitions to**: Deep half (BOT11), Z-guard (BOT12), butterfly guard (BOT09), closed guard (BOT01), dogfight (TR03), back take via underhook chain, De La Riva (BOT03) if opponent stands
-- **Opponent's attacks**: Crossface + underhook to pass to side control (TOP05), D'arce choke, kimura, americana
-
-#### BOT11: Deep Half Guard
-- **Description**: Under opponent in half guard, body deep underneath, underhooking their trapped leg from below.
-- **Control points**: Underhook on trapped leg, head on inside of their thigh, hips under their center of gravity
-- **Entries from**: Half guard (BOT10) by diving under, De La Riva (BOT03), lasso guard (BOT06), knee cut counter
-- **Sweeps**: Homer Simpson sweep, waiter sweep, deep half sweep (elevator)
-- **Transitions to**: X-guard (BOT07), single leg X (BOT08), K-guard (BOT16), 50/50 (BOT17), back take, worm guard (BOT14 - gi)
-- **Risk**: If flattened, opponent can crossface and pass
-
-#### BOT12: Z-Guard (Knee Shield)
-- **Description**: Half guard with top knee framing across opponent's chest/hip. Maintains distance.
-- **Control points**: Knee shield across chest, bottom leg triangled on opponent's leg, collar/sleeve grips or underhook
-- **Entries from**: Half guard (BOT10) by inserting knee shield, side control escape (partial recovery)
-- **Sweeps**: Overhook attack sweep, hip bump, Choi bar sweep
-- **Transitions to**: Half guard (BOT10), De La Riva (BOT03) if opponent stands, reverse DLR (BOT04), butterfly guard (BOT09), dogfight (TR03), back take
-- **Advantage**: Prevents smash passing, creates attacking distance
-
-#### BOT13: Rubber Guard
-- **Description**: High guard with shin over opponent's back, controlled by your own hands. Traps posture completely.
-- **Also known as**: Mission control (10th Planet Jiu-Jitsu)
-- **Control points**: Shin over opponent's back, hands controlling your own foot/shin, opponent's posture broken
-- **Entries from**: Closed guard (BOT01) by climbing legs high, overhook guard
-- **Submissions**: Triangle choke, omoplata, gogoplata (shin across throat)
-- **Transitions to**: Closed guard (BOT01), triangle setup, omoplata setup, back take
-- **No-gi preferred**: Designed for no-gi/MMA by Eddie Bravo
-
-#### BOT14: Worm Guard
-- **Description**: Opponent's lapel pulled through under their leg and gripped from below. Gi-only. Created by Keenan Cornelius.
-- **Control points**: Lapel grip threaded under opponent's leg, DLR or half guard base
-- **Entries from**: Deep half guard (BOT11) via lapel thread, De La Riva (BOT03), open guard (BOT02)
-- **Sweeps**: Worm guard sweep (using lapel tension), overhead sweep
-- **Transitions to**: Deep half (BOT11), X-guard (BOT07), spider guard (BOT05), 50/50 (BOT17), lapel guard variants (BOT15)
-- **Gi-only**: Requires opponent's gi lapel
-
-#### BOT15: Lapel Guard Variants (Squid/Ringworm)
-- **Description**: Various guards using the gi lapel as an extension for control. Multiple sub-variants.
-- **Variants**: Squid guard (lapel around opponent's arm), ringworm guard (lapel around leg), grasshopper guard
-- **Control points**: Lapel grip creating extra controlling "limb"
-- **Entries from**: Open guard (BOT02), worm guard (BOT14), De La Riva (BOT03)
-- **Gi-only**: Entirely dependent on lapel manipulation
-
-#### BOT16: K-Guard
-- **Description**: Legs positioned in K-shape under opponent. One leg hooks behind their knee, other pushes on hip. Leg lock entry system.
-- **Control points**: K-shaped leg configuration, controlling opponent's lead leg
-- **Entries from**: X-guard (BOT07) by repositioning feet, deep half guard (BOT11), De La Riva (BOT03), reverse DLR (BOT04)
-- **Transitions to**: Inside sankaku (LL03), ashi garami variants (LL01-LL05), X-guard (BOT07), single leg X (BOT08), back take
-- **Popularized by**: Lachlan Giles
-- **Primary purpose**: Entry to leg entanglements from guard
-
-#### BOT17: 50/50
-- **Description**: Symmetrical leg entanglement. Both fighters have one leg trapped by the other's legs. Neutral position.
-- **Control points**: Leg entanglement, top position advantage, grip on opponent's foot for heel hook
-- **Entries from**: Deep half (BOT11), De La Riva (BOT03), single leg X (BOT08), berimbolo exchanges, guard pass defense
-- **Submissions**: Heel hook (no-gi), straight ankle lock, toe hold, kneebar
-- **Transitions to**: Leg lock attacks (LL05), back take via berimbolo, sweep to top, guard recovery
-- **Competition note**: Can be stalling position in IBJJF gi; very dynamic in no-gi with heel hooks legal
-
-#### BOT18: Collar-Sleeve Guard
-- **Description**: Grip on collar with one hand, opposite sleeve with other. One foot on hip, other free to attack.
-- **Control points**: Cross collar grip, sleeve grip, foot on hip
-- **Entries from**: Open guard (BOT02), closed guard broken, spider guard (BOT05)
-- **Sweeps**: Overhead sweep, scissor sweep variant, tomoe nage
-- **Submissions**: Triangle, omoplata, armbar
-- **Transitions to**: Spider guard (BOT05), lasso (BOT06), De La Riva (BOT03), triangle setup
-- **Gi-preferred**: Relies on collar and sleeve grips
-
-#### BOT19: Shin-to-Shin Guard
-- **Description**: Seated, one shin pressed against opponent's shin, controlling their ankle. Bridge to leg entanglements.
-- **Control points**: Shin contact on opponent's shin, ankle grip, other foot as secondary hook
-- **Entries from**: Seated guard (BOT20), butterfly guard (BOT09)
-- **Transitions to**: Single leg X (BOT08), X-guard (BOT07), ashi garami (LL01), sweep to top
-- **Primary use**: Entry point to X-guard and leg lock systems
-
-#### BOT20: Seated Guard
-- **Description**: Seated upright facing standing opponent. Common no-gi starting position.
-- **Control points**: Arms posting, legs ready to engage, distance management
-- **Entries from**: Match start (no-gi), pulling guard, sit-up escape
-- **Transitions to**: Butterfly guard (BOT09), shin-to-shin (BOT19), single leg X (BOT08), De La Riva (BOT03) via hook insertion, collar-sleeve (BOT18 - gi)
-
-#### BOT21: Inverted Guard
-- **Description**: Upside down position, using legs to control opponent from underneath. Berimbolo family.
-- **Control points**: Legs framing on opponent, inverted position enables unique angles
-- **Entries from**: De La Riva (BOT03) via inversion, reverse DLR (BOT04) via inversion, guard retention when being passed
-- **Transitions to**: Back take (TOP10) via berimbolo, De La Riva (BOT03), deep half (BOT11), leg lock entries
-- **Risk**: Stacking, neck injuries if technique is poor
+#### 17. headquarters
+- **Name**: Headquarters Passing Position
+- **Description**: Passer has one knee between opponent's legs (splitting the guard) with the other leg posted outside. A command center for guard passing — from here you can launch knee cut, toreando, leg drag, long step, or X-pass. Named for being the "headquarters" from which all passes originate. Critical transitional passing position.
+- **Category**: top
+- **Gi/NoGi**: universal
+- **Dominance**: position_dependent (slight advantage)
+- **Entries**:
+  - (top_closed_guard, break_guard, pass)
+  - (open_guard, engage_guard, transition)
+  - (de_la_riva, strip_DLR_hook, transition)
+  - (butterfly_guard, stuff_hooks, transition)
+  - (standing_neutral, approach_seated_guard, transition)
+  - (spider_guard, strip_grips, transition)
+- **Exits**:
+  - (side_control, knee_cut_pass, pass)
+  - (side_control, toreando_pass, pass)
+  - (side_control, leg_drag_pass, pass)
+  - (side_control, long_step_pass, pass)
+  - (side_control, stack_pass, pass)
+  - (knee_on_belly, pass_to_KOB, pass)
+  - (mount, direct_mount_pass, pass)
+  - (back_control_hooks, leg_drag_to_back, pass)
+  - (top_half_guard, stall_in_half, transition)
+  - (half_guard, opponent_recovers_half, escape)
+  - (de_la_riva, opponent_reinserts_hook, transition)
+  - (single_leg_x, opponent_enters_SLX, transition)
 
 ---
 
-### Transitional Positions
+### Bottom Positions
 
-#### TR01: Turtle (Bottom)
-- **Description**: On all fours, elbows and knees tight to body. Defensive shell but not a strong position.
-- **Control points**: Elbows tight, chin tucked, protecting neck and arms
-- **Entries from**: Failed takedown (getting sprawled on), guard pass defense (turtling instead of giving side control), mount/side control escape gone wrong
-- **Escapes/transitions**: Sit out to guard (BOT01/BOT02), granby roll to guard, single leg from bottom, stand up, Peterson roll to back take
-- **Opponent attacks**: Back take (TOP10), crucifix (TOP12), clock choke (gi), front headlock chokes
-- **IBJJF**: Not scored against directly, but opponent can advance to scoring positions
+#### 18. closed_guard
+- **Name**: Closed Guard
+- **Description**: Bottom player has legs wrapped around opponent's torso with ankles locked behind their back. The foundational guard of BJJ. Excellent control position — can break posture, attack submissions, and sweep. Key controls: collar/sleeve grips (gi) or wrist/head control (nogi), breaking opponent's posture with legs.
+- **Category**: bottom
+- **Gi/NoGi**: universal
+- **Dominance**: neutral (slight advantage for guard player)
+- **Entries**:
+  - (standing_neutral, guard_pull, transition)
+  - (open_guard, close_guard, transition)
+  - (half_guard, recover_full_guard, escape)
+  - (mount, escape_to_guard, escape)
+  - (side_control, recover_guard, escape)
+  - (bottom_turtle, guard_recovery, escape)
+- **Exits**:
+  - (mount, hip_bump_sweep, sweep)
+  - (mount, flower_sweep / pendulum_sweep, sweep)
+  - (mount, scissor_sweep, sweep)
+  - (back_control_hooks, back_take_from_guard, transition)
+  - (open_guard, open_guard, transition)
+  - (butterfly_guard, open_to_butterfly, transition)
+  - (de_la_riva, open_to_DLR, transition)
+  - (rubber_guard, overhook_to_rubber, transition)
+  - (submission, armbar_from_guard, submission)
+  - (submission, triangle_choke, submission)
+  - (submission, omoplata, submission)
+  - (submission, kimura, submission)
+  - (submission, guillotine, submission)
+  - (submission, cross_collar_choke, submission)
+  - (submission, gogoplata, submission)
+  - (top_closed_guard, opponent_passes, pass) — losing the guard
 
-#### TR02: Scramble
-- **Description**: Chaotic transition where neither fighter has established control. Reaction speed and wrestling ability determine outcome.
-- **Entries from**: Any failed transition, takedown/sweep midpoint, guard pass defense
-- **Outcomes**: Whoever establishes position first gains advantage. Can lead to any position.
-- **Key skills**: Underhook battle, hip movement, leg pummeling
+#### 19. open_guard
+- **Name**: Open Guard (Generic)
+- **Description**: Bottom player on back or seated with legs not locked around opponent. Legs are used as frames, hooks, and distance managers. Umbrella term for any guard where legs are not closed. Can be supine (on back) or seated. Foundation from which all specialized open guards branch.
+- **Category**: bottom
+- **Gi/NoGi**: universal
+- **Dominance**: neutral
+- **Entries**:
+  - (closed_guard, opponent_opens_guard, transition)
+  - (standing_neutral, seated_guard_pull, transition)
+  - (side_control, recover_guard, escape)
+  - (mount, escape_to_open_guard, escape)
+  - (bottom_turtle, guard_recovery, escape)
+  - (knee_on_belly, push_knee_recover, escape)
+- **Exits**:
+  - (closed_guard, close_guard, transition)
+  - (de_la_riva, hook_DLR, transition)
+  - (reverse_de_la_riva, hook_RDLR, transition)
+  - (spider_guard, establish_spider, transition)
+  - (lasso_guard, insert_lasso, transition)
+  - (butterfly_guard, sit_up_hook, transition)
+  - (x_guard, enter_x_guard, transition)
+  - (single_leg_x, enter_SLX, transition)
+  - (half_guard, opponent_passes_to_half, transition)
+  - (k_guard, enter_k_guard, transition)
+  - (worm_guard, feed_lapel, transition)
+  - (submission, triangle_from_open, submission)
+  - (submission, armbar_from_open, submission)
+  - (submission, omoplata, submission)
+  - (side_control, opponent_passes, pass)
 
-#### TR03: Dogfight
-- **Description**: Both fighters on their knees, battling for underhook. Common from half guard when bottom player elevates.
-- **Control points**: Underhook (whoever wins this controls the position), head position
-- **Entries from**: Half guard bottom (BOT10) via underhook and hip escape to knees, half guard top (TOP14) when opponent comes up
-- **Transitions to**: Back take (TOP10 or getting back taken), single leg (ST05), side control (TOP05), return to half guard (BOT10/TOP14)
+#### 20. de_la_riva
+- **Name**: De La Riva Guard
+- **Description**: Bottom player hooks one leg around the outside of opponent's lead leg (foot on far hip or behind knee), while the other foot pushes on opponent's far hip or knee. Named after Ricardo De La Riva. Sleeve/collar grips (gi) or ankle/wrist control (nogi). Excellent for off-balancing, sweeping, and transitioning to berimbolo or X-guard.
+- **Category**: bottom
+- **Gi/NoGi**: universal (strongest in gi)
+- **Dominance**: neutral
+- **Entries**:
+  - (open_guard, hook_DLR, transition)
+  - (closed_guard, open_to_DLR, transition)
+  - (spider_guard, transition_to_DLR, transition)
+  - (butterfly_guard, transition_to_DLR, transition)
+  - (headquarters, reinsert_hook, transition)
+  - (half_guard, transition_to_DLR, transition)
+- **Exits**:
+  - (back_control_hooks, berimbolo, sweep)
+  - (x_guard, enter_x_guard, transition)
+  - (single_leg_x, enter_SLX, transition)
+  - (reverse_de_la_riva, switch_hooks, transition)
+  - (k_guard, enter_k_guard, transition)
+  - (mount, DLR_sweep, sweep)
+  - (submission, ankle_lock, submission)
+  - (submission, triangle, submission)
+  - (submission, omoplata, submission)
+  - (side_control, opponent_passes, pass)
+  - (top_turtle, opponent_falls_to_turtle, sweep)
 
-#### TR04: Combat Base
-- **Description**: One knee up, one knee down while in opponent's guard. Stable passing posture.
-- **Entries from**: Inside closed guard (TOP16), open guard engagement
-- **Transitions to**: Standing in guard (TOP17), headquarters (TOP19), half guard top (TOP14), guard pass attempts
+#### 21. reverse_de_la_riva
+- **Name**: Reverse De La Riva Guard
+- **Description**: Bottom player hooks inside of opponent's lead leg from the outside (opposite direction from standard DLR). Foot goes between opponent's legs and hooks the far thigh. Often used when opponent is in combat base or attempting a knee cut pass. Gateway to kiss of the dragon (reverse berimbolo) back take, deep half, and crab ride.
+- **Category**: bottom
+- **Gi/NoGi**: universal
+- **Dominance**: neutral
+- **Entries**:
+  - (open_guard, hook_RDLR, transition)
+  - (de_la_riva, switch_to_RDLR, transition)
+  - (half_guard, transition_to_RDLR, transition)
+  - (headquarters, counter_knee_cut, transition)
+  - (z_guard, transition_to_RDLR, transition)
+- **Exits**:
+  - (back_control_hooks, kiss_of_the_dragon, sweep)
+  - (deep_half, enter_deep_half, transition)
+  - (single_leg_x, enter_SLX, transition)
+  - (x_guard, enter_x_guard, transition)
+  - (k_guard, enter_k_guard, transition)
+  - (de_la_riva, switch_to_DLR, transition)
+  - (mount, RDLR_sweep, sweep)
+  - (submission, ankle_lock, submission)
+  - (side_control, opponent_passes, pass)
+
+#### 22. spider_guard
+- **Name**: Spider Guard
+- **Description**: Gi-specific guard where bottom player grips both sleeves and places feet on opponent's biceps, creating distance and control via extended legs. Push-pull dynamic. Excellent for sweeps (lasso, triangle setups) and controlling distance. Named for the "web" of control created by extended limbs.
+- **Category**: bottom
+- **Gi/NoGi**: gi_only
+- **Dominance**: neutral
+- **Entries**:
+  - (open_guard, grip_sleeves_feet_on_biceps, transition)
+  - (closed_guard, open_to_spider, transition)
+  - (de_la_riva, transition_to_spider, transition)
+  - (lasso_guard, switch_to_spider, transition)
+- **Exits**:
+  - (lasso_guard, insert_lasso, transition)
+  - (de_la_riva, drop_to_DLR, transition)
+  - (mount, spider_sweep, sweep)
+  - (submission, triangle_choke, submission)
+  - (submission, omoplata, submission)
+  - (submission, armbar, submission)
+  - (submission, bicep_slicer, submission)
+  - (side_control, opponent_strips_grips_and_passes, pass)
+
+#### 23. lasso_guard
+- **Name**: Lasso Guard
+- **Description**: Gi-specific guard where bottom player wraps one leg around opponent's arm (threading the shin behind the tricep) while gripping the sleeve. Creates extreme off-balancing. Often combined with spider guard on the other side. Powerful sweeping and submission position. Opponent's mobility is severely restricted.
+- **Category**: bottom
+- **Gi/NoGi**: gi_only
+- **Dominance**: neutral (slight advantage)
+- **Entries**:
+  - (open_guard, insert_lasso, transition)
+  - (spider_guard, thread_leg_for_lasso, transition)
+  - (closed_guard, open_to_lasso, transition)
+- **Exits**:
+  - (mount, balloon_sweep, sweep)
+  - (mount, tripod_sweep, sweep)
+  - (spider_guard, remove_lasso, transition)
+  - (x_guard, lasso_to_x, transition)
+  - (submission, triangle_choke, submission)
+  - (submission, omoplata, submission)
+  - (submission, armbar, submission)
+  - (submission, lasso_sweep_to_armbar, submission)
+  - (side_control, opponent_passes, pass)
+
+#### 24. x_guard
+- **Name**: X-Guard
+- **Description**: Bottom player is underneath opponent with legs forming an X shape — one foot on far hip, other foot on near inner thigh, hooks crossed. Popularized by Marcelo Garcia. Extremely powerful sweeping position — controls opponent's base completely. Common entries from butterfly guard, DLR, and SLX.
+- **Category**: bottom
+- **Gi/NoGi**: universal
+- **Dominance**: neutral (strong sweeping advantage)
+- **Entries**:
+  - (butterfly_guard, elevator_to_x_guard, transition)
+  - (de_la_riva, thread_to_x_guard, transition)
+  - (single_leg_x, transition_to_full_x, transition)
+  - (open_guard, enter_x_guard, transition)
+  - (reverse_de_la_riva, enter_x_guard, transition)
+  - (lasso_guard, lasso_to_x, transition)
+  - (half_guard, x_guard_entry, transition)
+- **Exits**:
+  - (mount, technical_standup_sweep, sweep)
+  - (mount, overhead_sweep, sweep)
+  - (single_leg_x, transition_to_SLX, transition)
+  - (single_leg, standup_to_single, takedown)
+  - (back_control_hooks, back_take, transition)
+  - (side_control, opponent_passes, pass)
+
+#### 25. single_leg_x
+- **Name**: Single Leg X / Ashi Garami
+- **Description**: Bottom player controls one of opponent's legs — outside foot on far hip, inside leg hooks behind opponent's knee, legs crossed. Also called ashi garami entry position. Gateway to leg locks AND sweeps. Popularized in modern nogi BJJ. Can be played offensively (leg attacks) or as a sweeping guard.
+- **Category**: bottom
+- **Gi/NoGi**: universal (strongest nogi)
+- **Dominance**: neutral
+- **Entries**:
+  - (butterfly_guard, failed_sweep_to_SLX, transition)
+  - (x_guard, transition_to_SLX, transition)
+  - (de_la_riva, enter_SLX, transition)
+  - (reverse_de_la_riva, enter_SLX, transition)
+  - (open_guard, enter_SLX, transition)
+  - (k_guard, enter_SLX, transition)
+  - (half_guard, underhook_to_SLX, transition)
+  - (headquarters, counter_to_SLX, transition)
+  - (single_leg, counter_to_SLX, transition)
+- **Exits**:
+  - (x_guard, transition_to_full_x, transition)
+  - (inside_sankaku, heel_hook_entry, transition)
+  - (standard_ashi, transition_to_ashi, transition)
+  - (outside_ashi, transition_to_outside, transition)
+  - (back_control_hooks, back_take_from_SLX, transition)
+  - (mount, SLX_sweep, sweep)
+  - (submission, straight_ankle_lock, submission)
+  - (submission, heel_hook, submission)
+  - (submission, kneebar, submission)
+  - (submission, toe_hold, submission)
+  - (side_control, opponent_passes, pass)
+
+#### 26. butterfly_guard
+- **Name**: Butterfly Guard
+- **Description**: Bottom player sits with both feet hooked under opponent's thighs (insteps against inner thighs), knees flared out. Seated posture. Underhook battle is critical. Popularized by Marcelo Garcia. Extremely versatile — sweeps, back takes via arm drag, and transitions to X-guard/SLX. Works in both gi and nogi.
+- **Category**: bottom
+- **Gi/NoGi**: universal
+- **Dominance**: neutral
+- **Entries**:
+  - (open_guard, sit_up_with_hooks, transition)
+  - (closed_guard, open_to_butterfly, transition)
+  - (half_guard, recover_to_butterfly, transition)
+  - (standing_neutral, seated_guard_pull, transition)
+  - (bottom_turtle, sit_to_butterfly, escape)
+- **Exits**:
+  - (mount, butterfly_hook_sweep, sweep)
+  - (mount, elevator_sweep, sweep)
+  - (back_control_hooks, arm_drag_to_back, transition)
+  - (x_guard, enter_x_guard, transition)
+  - (single_leg_x, enter_SLX, transition)
+  - (de_la_riva, transition_to_DLR, transition)
+  - (half_guard, opponent_smashes_to_half, transition)
+  - (submission, guillotine, submission)
+  - (submission, kimura, submission)
+  - (submission, arm_drag_to_RNC, submission)
+  - (side_control, opponent_passes, pass)
+  - (headquarters, opponent_stuffs_hooks, pass)
+
+#### 27. half_guard
+- **Name**: Half Guard Bottom
+- **Description**: Bottom player has one of opponent's legs trapped between both legs. Fundamental recovery position — often arrived at when failing to maintain full guard. Key concepts: get on your side, fight for underhook, use knee shield. Gateway to deep half, dogfight, or back takes. Z-guard is a variation with knee shield.
+- **Category**: bottom
+- **Gi/NoGi**: universal
+- **Dominance**: disadvantaged (but recoverable)
+- **Entries**:
+  - (closed_guard, opponent_opens_guard, transition)
+  - (side_control, recover_half_guard, escape)
+  - (mount, trap_leg_escape, escape)
+  - (open_guard, opponent_passes_to_half, transition)
+  - (butterfly_guard, opponent_smashes, transition)
+  - (bottom_turtle, recover_half, escape)
+  - (back_control_hooks, escape_to_half, escape)
+  - (north_south, escape_to_half, escape)
+- **Exits**:
+  - (mount, old_school_sweep, sweep)
+  - (mount, dogfight_sweep, sweep)
+  - (mount, underhook_sweep, sweep)
+  - (back_control_hooks, back_take_from_half, transition)
+  - (deep_half, enter_deep_half, transition)
+  - (z_guard, insert_knee_shield, transition)
+  - (closed_guard, recover_full_guard, transition)
+  - (butterfly_guard, recover_butterfly, transition)
+  - (single_leg_x, enter_SLX, transition)
+  - (x_guard, enter_x_guard, transition)
+  - (de_la_riva, recover_to_DLR, transition)
+  - (reverse_de_la_riva, recover_to_RDLR, transition)
+  - (submission, kimura, submission)
+  - (submission, guillotine, submission)
+  - (side_control, opponent_passes, pass)
+
+#### 28. deep_half
+- **Name**: Deep Half Guard
+- **Description**: Variation of half guard where bottom player goes deep underneath opponent, getting their head and shoulders under opponent's hips. One leg still trapped. Extremely effective sweeping position once achieved — uses leverage to off-balance even much larger opponents. Pioneered by Jeff Glover, Jake Shields. Key: get deep under opponent's center of gravity.
+- **Category**: bottom
+- **Gi/NoGi**: universal
+- **Dominance**: neutral (strong sweeping position)
+- **Entries**:
+  - (half_guard, scoot_under_deep, transition)
+  - (reverse_de_la_riva, enter_deep_half, transition)
+  - (z_guard, enter_deep_half, transition)
+  - (closed_guard, dive_to_deep_half, transition)
+  - (back_control_hooks, counter_to_deep_half, escape)
+- **Exits**:
+  - (mount, waiter_sweep, sweep)
+  - (mount, homer_simpson_sweep, sweep)
+  - (mount, deep_half_sweep, sweep)
+  - (back_control_hooks, back_take_from_deep_half, transition)
+  - (single_leg_x, transition_to_SLX, transition)
+  - (x_guard, transition_to_x, transition)
+  - (half_guard, opponent_flattens_you, transition)
+  - (submission, toe_hold, submission)
+  - (submission, kneebar, submission)
+  - (side_control, opponent_passes, pass)
+
+#### 29. z_guard
+- **Name**: Z-Guard / Knee Shield
+- **Description**: Half guard variation where bottom player inserts a knee shield (shin) across opponent's chest/hip, creating a frame that prevents the top player from flattening them. Named for the Z-shape created by the legs. Excellent for maintaining distance and transitioning offensively. Also called knee shield half guard.
+- **Category**: bottom
+- **Gi/NoGi**: universal
+- **Dominance**: neutral
+- **Entries**:
+  - (half_guard, insert_knee_shield, transition)
+  - (open_guard, opponent_passes_to_z, transition)
+  - (closed_guard, open_to_z_guard, transition)
+  - (side_control, recover_z_guard, escape)
+- **Exits**:
+  - (half_guard, opponent_clears_shield, transition)
+  - (deep_half, enter_deep_half, transition)
+  - (butterfly_guard, switch_to_butterfly, transition)
+  - (reverse_de_la_riva, transition_to_RDLR, transition)
+  - (mount, z_guard_sweep, sweep)
+  - (back_control_hooks, back_take, transition)
+  - (submission, kimura, submission)
+  - (submission, omoplata, submission)
+  - (submission, loop_choke, submission)
+  - (side_control, opponent_passes, pass)
+
+#### 30. worm_guard
+- **Name**: Worm Guard
+- **Description**: Gi-only guard created by Keenan Cornelius (2014). Bottom player feeds opponent's own lapel around their shin and grips it with the far hand, threading it under opponent's leg. The lapel wrap creates extreme off-balancing control. Opponent cannot move freely. Opens sweeps, back takes, and transitions to other lapel guards (squid guard, ringworm guard).
+- **Category**: bottom
+- **Gi/NoGi**: gi_only
+- **Dominance**: neutral (strong control)
+- **Entries**:
+  - (open_guard, feed_lapel, transition)
+  - (de_la_riva, feed_lapel_from_DLR, transition)
+  - (closed_guard, open_to_worm, transition)
+  - (spider_guard, transition_to_worm, transition)
+- **Exits**:
+  - (back_control_hooks, worm_guard_back_take, sweep)
+  - (mount, worm_guard_sweep, sweep)
+  - (de_la_riva, remove_lapel_to_DLR, transition)
+  - (x_guard, worm_to_x, transition)
+  - (submission, omoplata, submission)
+  - (submission, worm_guard_sweep_to_armbar, submission)
+  - (side_control, opponent_strips_lapel_and_passes, pass)
+
+#### 31. k_guard
+- **Name**: K-Guard
+- **Description**: Modern open guard developed by Lachlan Giles. Bottom player is on their back with one leg threaded behind opponent's lead leg (similar to DLR) but the other leg is positioned in front, creating a K-shape. Gateway to leg entanglements — primarily targets inside sankaku/saddle for heel hooks. Also allows back takes and sweeps. Nogi focused.
+- **Category**: bottom
+- **Gi/NoGi**: universal (strongest nogi)
+- **Dominance**: neutral
+- **Entries**:
+  - (open_guard, enter_k_guard, transition)
+  - (de_la_riva, transition_to_k_guard, transition)
+  - (reverse_de_la_riva, transition_to_k_guard, transition)
+  - (single_leg_x, transition_to_k_guard, transition)
+  - (half_guard, enter_k_guard, transition)
+  - (closed_guard, open_to_k_guard, transition)
+- **Exits**:
+  - (inside_sankaku, enter_saddle, transition)
+  - (back_control_hooks, k_guard_back_take, transition)
+  - (single_leg_x, enter_SLX, transition)
+  - (fifty_fifty, enter_fifty_fifty, transition)
+  - (submission, heel_hook, submission)
+  - (mount, k_guard_sweep, sweep)
+  - (side_control, opponent_passes, pass)
+
+#### 32. rubber_guard
+- **Name**: Rubber Guard
+- **Description**: Nogi-focused guard (popularized by Eddie Bravo / 10th Planet) where bottom player brings one leg high over opponent's back/neck using flexibility, controlling with shin across opponent's shoulder while gripping own shin. Breaks opponent's posture completely. Sequence: mission control > rubber guard > various attacks. Requires above-average flexibility.
+- **Category**: bottom
+- **Gi/NoGi**: nogi_only (can be used in gi but designed for nogi)
+- **Dominance**: neutral (strong control when established)
+- **Entries**:
+  - (closed_guard, overhook_to_rubber, transition)
+  - (open_guard, rubber_guard_entry, transition)
+  - (half_guard, rubber_guard_from_half, transition)
+- **Exits**:
+  - (submission, triangle_choke, submission)
+  - (submission, omoplata, submission)
+  - (submission, gogoplata, submission)
+  - (submission, armbar, submission)
+  - (submission, invisible_collar_choke, submission)
+  - (closed_guard, lose_rubber_guard, transition)
+  - (open_guard, opponent_postures, transition)
+
+#### 33. fifty_fifty
+- **Name**: 50/50 Guard
+- **Description**: Symmetrical leg entanglement where both players have mirrored leg positions — each has one leg threaded through the other's guard. Neither player has clear positional advantage from the entanglement alone. Heavily used in leg lock exchanges and modern competition. Can be used to stall or to attack heel hooks. Common in ADCC-style nogi.
+- **Category**: bottom
+- **Gi/NoGi**: universal
+- **Dominance**: neutral
+- **Entries**:
+  - (de_la_riva, berimbolo_to_fifty_fifty, transition)
+  - (single_leg_x, transition_to_fifty_fifty, transition)
+  - (inside_sankaku, escape_to_fifty_fifty, transition)
+  - (x_guard, fifty_fifty_entry, transition)
+  - (k_guard, enter_fifty_fifty, transition)
+  - (open_guard, fifty_fifty_entry, transition)
+  - (back_control_hooks, opponent_counters_to_fifty_fifty, escape)
+- **Exits**:
+  - (inside_sankaku, enter_saddle, transition)
+  - (outside_ashi, disentangle_to_outside, transition)
+  - (back_control_hooks, back_take_from_fifty_fifty, transition)
+  - (standing_neutral, stand_up_from_fifty_fifty, transition)
+  - (submission, heel_hook, submission)
+  - (submission, toe_hold, submission)
+  - (submission, kneebar, submission)
+  - (submission, straight_ankle_lock, submission)
+  - (mount, fifty_fifty_sweep, sweep)
+
+#### 34. bottom_turtle
+- **Name**: Turtle (Bottom, Defensive)
+- **Description**: Defensive position on hands and knees with elbows tucked tight, chin down, hips low. Used as a defensive shell when guard is passed or during scrambles. Opponent will try to take back, flatten, or choke. Key defensive priorities: protect neck, keep elbows tight, create opportunities to escape. Not a position to stay in — transition out quickly.
+- **Category**: bottom
+- **Gi/NoGi**: universal
+- **Dominance**: disadvantaged
+- **Entries**:
+  - (side_control, turtle_from_side_control, escape)
+  - (half_guard, turtle_from_half, escape)
+  - (north_south, turtle_escape, escape)
+  - (open_guard, failed_guard_to_turtle, transition)
+  - (standing_neutral, failed_takedown, transition)
+  - (scramble, turtle_during_scramble, transition)
+- **Exits**:
+  - (closed_guard, granby_roll_to_guard, escape)
+  - (open_guard, guard_recovery, escape)
+  - (half_guard, sit_out_to_half, escape)
+  - (butterfly_guard, sit_to_butterfly, escape)
+  - (standing_neutral, stand_up, escape)
+  - (single_leg, sit_out_to_single, escape)
+  - (side_control, sit_out_reversal, escape)
+  - (submission, opponent_choke_from_turtle, submission) — opponent attacks
 
 ---
 
 ### Leg Lock Positions
 
-#### LL01: Standard Ashi Garami (Irimi)
-- **Description**: Inside leg wedged between opponent's legs, outside foot on their hip. Basic leg lock control.
-- **Control points**: Inside knee as wedge, outside foot on hip, control opponent's knee line
-- **Entries from**: Single leg X (BOT08), De La Riva (BOT03), failed guard pass, K-guard (BOT16)
-- **Submissions**: Straight ankle lock (primary, legal at all IBJJF belt levels), toe hold (brown/black)
-- **Transitions to**: Outside ashi (LL02), inside sankaku (LL03), 50/50 (LL05), single leg X (BOT08)
-- **IBJJF legality**: Ankle locks legal at white belt; heel hooks illegal in gi
+#### 35. inside_sankaku
+- **Name**: Inside Sankaku / 411 / Honeyhole
+- **Description**: The most powerful leg lock position in grappling. Attacker's legs form a triangle (sankaku) around opponent's leg, with the attacking leg trapped inside. Also called 411, honeyhole, cross ashi garami, and saddle. Popularized by the Danaher Death Squad. Primary attack: inside heel hook. Secondary attacks: kneebar, toe hold on opposite leg. Extremely difficult to escape once locked.
+- **Category**: leg_lock
+- **Gi/NoGi**: universal (most common nogi)
+- **Dominance**: dominant (for attacker)
+- **Entries**:
+  - (single_leg_x, heel_hook_entry, transition)
+  - (fifty_fifty, enter_saddle, transition)
+  - (k_guard, enter_inside_sankaku, transition)
+  - (half_guard, leg_entry_from_half, transition)
+  - (de_la_riva, inversion_to_sankaku, transition)
+  - (standard_ashi, upgrade_to_sankaku, transition)
+  - (outside_ashi, transition_to_inside, transition)
+  - (back_control_hooks, leg_entanglement, transition)
+  - (bottom_turtle, rolling_entry, transition)
+- **Exits**:
+  - (submission, inside_heel_hook, submission)
+  - (submission, kneebar, submission)
+  - (submission, toe_hold, submission)
+  - (fifty_fifty, opponent_escapes_to_fifty_fifty, escape)
+  - (single_leg_x, opponent_clears_triangle, escape)
+  - (standing_neutral, opponent_stands_and_escapes, escape)
 
-#### LL02: Outside Ashi Garami
-- **Description**: Both legs outside opponent's controlled leg, outside foot on hip. Stronger than standard ashi.
-- **Control points**: Both legs outside, foot on hip, control knee line (knee pointed away from you)
-- **Entries from**: Standard ashi (LL01) by extracting inside leg, SLX (BOT08), standing entry
-- **Submissions**: Outside heel hook (primary), ankle lock, toe hold
-- **Transitions to**: Standard ashi (LL01), inside sankaku (LL03), 50/50 (LL05), back take if opponent turns away
+#### 36. outside_ashi
+- **Name**: Outside Ashi Garami
+- **Description**: Leg entanglement where attacker controls opponent's leg from the outside — both of attacker's legs are on the same (outside) side of the trapped leg. Less controlling than inside sankaku but still threatens heel hooks and toe holds. The "outside" refers to the attacker's hip being on the outside of opponent's hip. Safer entry point that can be upgraded.
+- **Category**: leg_lock
+- **Gi/NoGi**: universal
+- **Dominance**: position_dependent
+- **Entries**:
+  - (single_leg_x, transition_to_outside, transition)
+  - (fifty_fifty, disentangle_to_outside, transition)
+  - (half_guard, outside_entry, transition)
+  - (open_guard, outside_ashi_entry, transition)
+  - (standard_ashi, switch_to_outside, transition)
+  - (scramble, catch_outside_ashi, transition)
+- **Exits**:
+  - (inside_sankaku, upgrade_to_sankaku, transition)
+  - (standard_ashi, switch_to_standard, transition)
+  - (submission, outside_heel_hook, submission)
+  - (submission, toe_hold, submission)
+  - (submission, kneebar, submission)
+  - (standing_neutral, opponent_escapes, escape)
+  - (single_leg_x, back_to_SLX, transition)
 
-#### LL03: Inside Sankaku (411/Honeyhole)
-- **Description**: Legs triangled between opponent's legs from inside. Highest-control leg lock position.
-- **Also known as**: 411, honeyhole, inside heel hook position, saddle (though saddle can refer to cross ashi)
-- **Control points**: Triangle lock between opponent's legs, opponent's knee controlled, free hand blocks far leg
-- **Entries from**: K-guard (BOT16), 50/50 (LL05) by re-positioning, SLX (BOT08), Imanari roll from standing, seated kani basami from butterfly
-- **Submissions**: Inside heel hook (highest percentage), kneebar, toe hold, calf slicer
-- **Transitions to**: Back take if opponent tries to escape, 50/50 (LL05), outside ashi (LL02)
-- **IBJJF legality**: Illegal in gi (reaping); legal in most no-gi rulesets (ADCC, etc.)
+#### 37. standard_ashi
+- **Name**: Standard Ashi Garami
+- **Description**: Basic leg entanglement position. Attacker has outside foot on opponent's hip, inside leg hooks behind opponent's knee. The most fundamental leg lock position — legal at all belt levels (when attacking with straight ankle lock, not reaping). Can be upgraded to more powerful positions. Also called irimi ashi garami.
+- **Category**: leg_lock
+- **Gi/NoGi**: universal
+- **Dominance**: position_dependent
+- **Entries**:
+  - (single_leg_x, transition_to_standard, transition)
+  - (open_guard, standard_ashi_entry, transition)
+  - (closed_guard, ankle_lock_entry, transition)
+  - (butterfly_guard, ashi_entry, transition)
+  - (half_guard, ashi_from_half, transition)
+  - (outside_ashi, switch_to_standard, transition)
+  - (scramble, catch_ashi, transition)
+- **Exits**:
+  - (inside_sankaku, upgrade_to_sankaku, transition)
+  - (outside_ashi, switch_to_outside, transition)
+  - (submission, straight_ankle_lock, submission)
+  - (submission, toe_hold, submission)
+  - (submission, heel_hook, submission)
+  - (submission, calf_slicer, submission)
+  - (standing_neutral, opponent_escapes, escape)
+  - (single_leg_x, back_to_SLX, transition)
 
-#### LL04: Cross Ashi (Saddle)
-- **Description**: Opponent's leg crosses your centerline to far hip. Cross-body control.
-- **Control points**: Opponent's leg across your body, hip control, knee line management
-- **Entries from**: Inside sankaku (LL03) transition, 50/50 (LL05), guard pass defense
-- **Submissions**: Heel hook, kneebar, toe hold
-- **Transitions to**: Inside sankaku (LL03), 50/50 (LL05), back take
+#### 38. saddle
+- **Name**: Saddle / Cross Ashi Garami
+- **Description**: Often used interchangeably with inside sankaku, but specifically refers to the cross ashi configuration WITHOUT the triangle locked. Attacker's legs are crossed (not triangled) around opponent's leg with hips on the inside. Slightly less secure than full inside sankaku but still very strong. Same attacks available. Some systems distinguish saddle (crossed feet) from inside sankaku (triangled legs).
+- **Category**: leg_lock
+- **Gi/NoGi**: universal
+- **Dominance**: dominant (for attacker)
+- **Entries**:
+  - (single_leg_x, cross_to_saddle, transition)
+  - (fifty_fifty, enter_saddle, transition)
+  - (k_guard, enter_saddle, transition)
+  - (half_guard, saddle_entry, transition)
+  - (standard_ashi, upgrade_to_saddle, transition)
+  - (back_control_hooks, leg_entry, transition)
+- **Exits**:
+  - (inside_sankaku, lock_triangle, transition)
+  - (submission, inside_heel_hook, submission)
+  - (submission, kneebar, submission)
+  - (submission, toe_hold, submission)
+  - (fifty_fifty, opponent_escapes, escape)
+  - (standing_neutral, opponent_clears, escape)
 
-#### LL05: 50/50 (Leg Lock Context)
-- **Description**: Symmetrical leg entanglement in leg lock fighting context. Both can attack.
-- **Control points**: Top position advantage, foot grip for heel hook, knee line control
-- **Entries from**: Any ashi garami exchange, berimbolo battles, De La Riva inversions, SLX (BOT08), guard passes
-- **Submissions**: Heel hook, ankle lock, toe hold, kneebar
-- **Transitions to**: Inside sankaku (LL03), outside ashi (LL02), backside 50/50 (LL06), back take via leg drag, sweep to top
-
-#### LL06: Backside 50/50
-- **Description**: 50/50 variant facing away from opponent. Specific entry sequences.
-- **Control points**: Leg entanglement maintained while facing away
-- **Entries from**: 50/50 (LL05) via rotation, guard scrambles
-- **Submissions**: Heel hook (different angle), ankle lock
-- **Transitions to**: 50/50 (LL05), back take, guard recovery
-
-#### LL07: Outside Sankaku
-- **Description**: Triangle legs around opponent's leg from outside. Also called 90-10 (extreme control asymmetry).
-- **Control points**: Inside leg on opponent's torso, outside leg across hips creating triangle
-- **Entries from**: 50/50 (LL05), outside ashi (LL02) by adding triangle
-- **Submissions**: Heel hook, kneebar
-- **Transitions to**: 50/50 (LL05), outside ashi (LL02), back take
-
-#### LL08: Truck
-- **Description**: Figure-four lockdown on opponent's leg from behind, controlling their back/hips.
-- **Control points**: Figure-four on one leg, seatbelt or body control, facing their back
-- **Entries from**: Turtle top (TOP13) by inserting hook and rolling, back mount (TOP10), side control (TOP05) via crab ride
-- **Submissions**: Twister (neck crank), calf slicer, banana split (groin stretch), electric chair
-- **Transitions to**: Back mount (TOP10), inside sankaku (LL03), twister side control, calf slicer finish
-- **System origin**: Eddie Bravo / 10th Planet Jiu-Jitsu
-
----
-
-## Transition Map
-
-### Standing to Ground
-
-| From | To | Technique | Type | Gi/No-Gi | Direction |
-|------|----|-----------|------|----------|-----------|
-| ST01 Standing | ST02-04 Clinch | Grip engagement | Transition | Universal | Bidirectional |
-| ST01 Standing | ST05 Single Leg | Level change + shoot | Takedown | Universal | A->B |
-| ST01 Standing | ST06 Double Leg | Level change + shoot | Takedown | Universal | A->B |
-| ST01 Standing | BOT01 Closed Guard | Guard pull | Guard pull | Universal | A->B |
-| ST01 Standing | BOT03 De La Riva | Guard pull with DLR hook | Guard pull | Universal | A->B |
-| ST01 Standing | BOT09 Butterfly | Sit to butterfly | Guard pull | Universal | A->B |
-| ST01 Standing | BOT20 Seated Guard | Sit down | Guard pull | Universal | A->B |
-| ST02-04 Clinch | ST05 Single Leg | Inside trip/level change | Takedown | Universal | A->B |
-| ST02-04 Clinch | ST06 Double Leg | Level change | Takedown | Universal | A->B |
-| ST02-04 Clinch | TOP05 Side Control | Hip throw (o-goshi) | Takedown | Universal | A->B |
-| ST02-04 Clinch | TOP14 Half Guard | Takedown landing | Takedown | Universal | A->B |
-| ST02-04 Clinch | TR01 Turtle | Snap down | Takedown | Universal | A->B |
-| ST02-04 Clinch | TOP13 Front Headlock | Snap down + sprawl | Takedown | Universal | A->B |
-| ST05 Single Leg | TOP05 Side Control | Trip / run the pipe | Takedown | Universal | A->B |
-| ST05 Single Leg | TOP14 Half Guard | Finish landing in half | Takedown | Universal | A->B |
-| ST05 Single Leg | ST06 Double Leg | Switch to double | Takedown chain | Universal | A->B |
-| ST05 Single Leg | BOT01 Closed Guard | Opponent pulls guard on single leg | Guard pull | Universal | A->B |
-| ST06 Double Leg | TOP05 Side Control | Drive through | Takedown | Universal | A->B |
-| ST06 Double Leg | TOP16 Inside Closed Guard | Opponent closes guard | Takedown | Universal | A->B |
-| ST01 Standing | LL03 Inside Sankaku | Imanari roll | Takedown/Leg lock | No-Gi preferred | A->B |
-
-### Top Position Cycling
-
-| From | To | Technique | Type | Gi/No-Gi | Direction |
-|------|----|-----------|------|----------|-----------|
-| TOP05 Side Control | TOP01 Mount | Knee slide across belly | Transition | Universal | A->B |
-| TOP05 Side Control | TOP07 North-South | Circle hips around head | Transition | Universal | A->B |
-| TOP05 Side Control | TOP08 Knee on Belly | Post knee on stomach | Transition | Universal | A->B |
-| TOP05 Side Control | TOP06 Kesa Gatame | Switch hips | Transition | Universal | Bidirectional |
-| TOP05 Side Control | TOP10 Back Mount | Nearside underhook when opponent turns | Transition | Universal | A->B |
-| TOP05 Side Control | TOP12 Crucifix | When opponent turtles | Transition | Universal | A->B |
-| TOP05 Side Control | TOP13 Front Headlock | Opponent turtles | Transition | Universal | A->B |
-| TOP01 Mount | TOP02 High Mount | Walk knees up | Transition | Universal | A->B |
-| TOP01 Mount | TOP03 S-Mount | Shift to one side | Transition | Universal | A->B |
-| TOP01 Mount | TOP04 Technical Mount | Opponent turns to side | Transition | Universal | A->B |
-| TOP01 Mount | TOP10 Back Mount | Via technical mount hook | Transition | Universal | A->B |
-| TOP01 Mount | TOP05 Side Control | Opponent reversal | Escape (for bottom) | Universal | A->B |
-| TOP02 High Mount | TOP03 S-Mount | Shift weight laterally | Transition | Universal | Bidirectional |
-| TOP04 Technical Mount | TOP10 Back Mount | Insert second hook | Transition | Universal | A->B |
-| TOP04 Technical Mount | TOP01 Mount | Re-establish full mount | Transition | Universal | A->B |
-| TOP08 Knee on Belly | TOP01 Mount | Swing far leg over | Transition | Universal | A->B |
-| TOP08 Knee on Belly | TOP05 Side Control | Drop knee back to mat | Transition | Universal | A->B |
-| TOP08 Knee on Belly | TOP07 North-South | Slide to north-south | Transition | Universal | A->B |
-| TOP08 Knee on Belly | TOP10 Back Mount | Opponent turns away | Transition | Universal | A->B |
-| TOP07 North-South | TOP05 Side Control | Circle back to side | Transition | Universal | A->B |
-| TOP07 North-South | TOP01 Mount | Slide into mount | Transition | Universal | A->B |
-| TOP10 Back Mount | TOP11 Body Triangle | Switch hooks to BT | Transition | Universal | A->B |
-| TOP10 Back Mount | TOP01 Mount | Opponent escapes to flat, re-mount | Transition | Universal | A->B |
-| TOP13 Front Headlock | TOP10 Back Mount | Spin to back, insert hooks | Transition | Universal | A->B |
-| TOP13 Front Headlock | TOP12 Crucifix | Trap arm with legs | Transition | Universal | A->B |
-| TOP13 Front Headlock | TOP05 Side Control | Roll to side control | Transition | Universal | A->B |
-
-### Guard Passing (Top Transitions Through Guard)
-
-| From | To | Technique | Type | Gi/No-Gi | Direction |
-|------|----|-----------|------|----------|-----------|
-| TOP16 Inside Closed Guard | TOP17 Standing in Guard | Stand up to break guard | Transition | Universal | A->B |
-| TOP17 Standing in Guard | TOP05 Side Control | Torreando pass | Guard pass | Universal | A->B |
-| TOP17 Standing in Guard | TOP18 Leg Drag | Leg drag pass | Guard pass | Universal | A->B |
-| TOP17 Standing in Guard | TOP19 Headquarters | Split guard, trap shin | Transition | Universal | A->B |
-| TOP19 Headquarters | TOP05 Side Control | Knee cut pass | Guard pass | Universal | A->B |
-| TOP19 Headquarters | TOP18 Leg Drag | Redirect to leg drag | Guard pass | Universal | A->B |
-| TOP19 Headquarters | TOP01 Mount | Leg pummel to mount | Guard pass | Universal | A->B |
-| TOP19 Headquarters | LL01-LL05 Ashi Garami | Backstep entry | Transition | Universal | A->B |
-| TOP20 Body Lock | TOP05 Side Control | Smash pass | Guard pass | Universal | A->B |
-| TOP20 Body Lock | TOP18 Leg Drag | Body lock to leg drag | Guard pass | Universal | A->B |
-| TOP14 Half Guard Top | TOP05 Side Control | Knee cut / underhook pass | Guard pass | Universal | A->B |
-| TOP14 Half Guard Top | TOP01 Mount | Mount over half guard | Guard pass | Universal | A->B |
-| TOP14 Half Guard Top | TOP10 Back Mount | Backstep to back | Transition | Universal | A->B |
-| TOP18 Leg Drag | TOP05 Side Control | Complete pass | Guard pass | Universal | A->B |
-| TOP18 Leg Drag | TOP10 Back Mount | Opponent turns, take back | Transition | Universal | A->B |
-
-### Sweeps (Bottom to Top)
-
-| From | To | Technique | Type | Gi/No-Gi | Direction |
-|------|----|-----------|------|----------|-----------|
-| BOT01 Closed Guard | TOP01 Mount | Scissor sweep | Sweep | Universal | A->B |
-| BOT01 Closed Guard | TOP01 Mount | Hip bump sweep | Sweep | Universal | A->B |
-| BOT01 Closed Guard | TOP01 Mount | Pendulum/flower sweep | Sweep | Universal | A->B |
-| BOT01 Closed Guard | TOP01 Mount | Elevator sweep | Sweep | Universal | A->B |
-| BOT03 De La Riva | TOP01 Mount | Tomoe nage (overhead) | Sweep | Universal | A->B |
-| BOT03 De La Riva | TOP05 Side Control | Ankle pick sweep | Sweep | Gi preferred | A->B |
-| BOT05 Spider Guard | TOP01 Mount | Overhead sweep | Sweep | Gi-only | A->B |
-| BOT06 Lasso Guard | TOP01 Mount | Lasso overhead sweep | Sweep | Gi-only | A->B |
-| BOT07 X-Guard | TOP01 Mount/Standing | Technical standup sweep | Sweep | Universal | A->B |
-| BOT07 X-Guard | TOP05 Side Control | Ankle pick | Sweep | Universal | A->B |
-| BOT08 Single Leg X | TOP Position | Overhead/ankle pick sweep | Sweep | Universal | A->B |
-| BOT09 Butterfly Guard | TOP01 Mount | Butterfly sweep (hook + UH) | Sweep | Universal | A->B |
-| BOT10 Half Guard | TOP05 Side Control | Old school sweep (UH) | Sweep | Universal | A->B |
-| BOT10 Half Guard | TOP01 Mount | Plan B sweep | Sweep | Universal | A->B |
-| BOT11 Deep Half | TOP01 Mount | Homer Simpson sweep | Sweep | Universal | A->B |
-| BOT11 Deep Half | TOP Position | Waiter sweep | Sweep | Universal | A->B |
-| BOT12 Z-Guard | TOP Position | Hip bump sweep | Sweep | Universal | A->B |
-| BOT14 Worm Guard | TOP Position | Worm sweep (lapel) | Sweep | Gi-only | A->B |
-| BOT17 50/50 | TOP Position | 50/50 sweep (stand + push) | Sweep | Universal | A->B |
-| BOT18 Collar-Sleeve | TOP01 Mount | Overhead sweep | Sweep | Gi preferred | A->B |
-| TR03 Dogfight | TOP05 Side Control | Underhook single leg finish | Sweep | Universal | A->B |
-
-### Escapes (Inferior to Guard Recovery)
-
-| From | To | Technique | Type | Gi/No-Gi | Direction |
-|------|----|-----------|------|----------|-----------|
-| Bottom of TOP01 Mount | BOT10 Half Guard | Elbow-knee escape (shrimp) | Escape | Universal | A->B |
-| Bottom of TOP01 Mount | BOT01 Closed Guard | Trap and roll (upa) | Escape/Sweep | Universal | A->B |
-| Bottom of TOP01 Mount | TR01 Turtle | Failed escape, turtle up | Escape | Universal | A->B |
-| Bottom of TOP05 Side Control | BOT10 Half Guard | Knee-in escape (shrimp) | Escape | Universal | A->B |
-| Bottom of TOP05 Side Control | BOT01 Closed Guard | Full guard recovery | Escape | Universal | A->B |
-| Bottom of TOP05 Side Control | TR01 Turtle | Sit-up escape | Escape | Universal | A->B |
-| Bottom of TOP05 Side Control | BOT02 Open Guard | Ghost escape | Escape | Universal | A->B |
-| Bottom of TOP10 Back Mount | BOT10 Half Guard | Slide to choking side escape | Escape | Universal | A->B |
-| Bottom of TOP10 Back Mount | TOP05 Side Control | Escape to top side control | Escape | Universal | A->B |
-| Bottom of TOP07 North-South | BOT10 Half Guard | Hip escape, insert knee | Escape | Universal | A->B |
-| Bottom of TOP08 Knee on Belly | BOT10 Half Guard | Frame and shrimp | Escape | Universal | A->B |
-| Bottom of TOP08 Knee on Belly | BOT01 Closed Guard | Push knee, close guard | Escape | Universal | A->B |
-| TR01 Turtle | BOT01 Closed Guard | Sit out to guard | Escape | Universal | A->B |
-| TR01 Turtle | BOT02 Open Guard | Granby roll | Escape | Universal | A->B |
-| TR01 Turtle | ST01 Standing | Stand up | Escape | Universal | A->B |
-
-### Guard-to-Guard Transitions (Bottom Chaining)
-
-| From | To | Technique | Type | Gi/No-Gi | Direction |
-|------|----|-----------|------|----------|-----------|
-| BOT01 Closed Guard | BOT02 Open Guard | Guard broken by top player | Forced transition | Universal | A->B |
-| BOT01 Closed Guard | BOT13 Rubber Guard | Climb legs high, control shin | Transition | No-Gi preferred | A->B |
-| BOT02 Open Guard | BOT03 De La Riva | Insert outside hook | Transition | Universal | Bidirectional |
-| BOT02 Open Guard | BOT05 Spider Guard | Feet on biceps + sleeve grips | Transition | Gi-only | Bidirectional |
-| BOT02 Open Guard | BOT09 Butterfly Guard | Insert butterfly hooks | Transition | Universal | Bidirectional |
-| BOT03 De La Riva | BOT04 Reverse DLR | Switch hook from outside to inside | Transition | Universal | Bidirectional |
-| BOT03 De La Riva | BOT07 X-Guard | Dive under opponent | Transition | Universal | A->B |
-| BOT03 De La Riva | BOT08 Single Leg X | Pull leg through | Transition | Universal | A->B |
-| BOT03 De La Riva | BOT11 Deep Half | Dive under to deep half | Transition | Universal | A->B |
-| BOT03 De La Riva | BOT16 K-Guard | Transition legs to K-shape | Transition | Universal | A->B |
-| BOT03 De La Riva | BOT21 Inverted Guard | Inversion (berimbolo entry) | Transition | Universal | A->B |
-| BOT04 Reverse DLR | BOT03 De La Riva | Switch hook back to outside | Transition | Universal | A->B |
-| BOT04 Reverse DLR | BOT11 Deep Half | Dive under | Transition | Universal | A->B |
-| BOT04 Reverse DLR | BOT16 K-Guard | Leg reposition | Transition | Universal | A->B |
-| BOT04 Reverse DLR | TOP10 Back Mount | Kiss of the Dragon inversion | Back take | Universal | A->B |
-| BOT05 Spider Guard | BOT06 Lasso Guard | Thread one leg through arm | Transition | Gi-only | Bidirectional |
-| BOT05 Spider Guard | BOT03 De La Riva | Drop one foot, insert hook | Transition | Gi-only | A->B |
-| BOT05 Spider Guard | BOT18 Collar-Sleeve | Adjust grips | Transition | Gi | Bidirectional |
-| BOT06 Lasso Guard | BOT05 Spider Guard | Remove lasso, return to spider | Transition | Gi-only | Bidirectional |
-| BOT07 X-Guard | BOT08 Single Leg X | Remove one hook | Transition | Universal | Bidirectional |
-| BOT07 X-Guard | BOT16 K-Guard | Reposition feet | Transition | Universal | Bidirectional |
-| BOT08 Single Leg X | BOT07 X-Guard | Add second hook | Transition | Universal | A->B |
-| BOT08 Single Leg X | LL01-LL05 Ashi Garami | Transition to leg lock | Transition | Universal | A->B |
-| BOT08 Single Leg X | BOT09 Butterfly Guard | Retract to butterfly | Transition | Universal | A->B |
-| BOT09 Butterfly Guard | BOT08 Single Leg X | Elevate one hook to SLX | Transition | Universal | A->B |
-| BOT09 Butterfly Guard | BOT07 X-Guard | Dive under opponent | Transition | Universal | A->B |
-| BOT09 Butterfly Guard | BOT10 Half Guard | Lose one hook | Forced transition | Universal | A->B |
-| BOT10 Half Guard | BOT11 Deep Half | Dive under opponent | Transition | Universal | A->B |
-| BOT10 Half Guard | BOT12 Z-Guard | Insert knee shield | Transition | Universal | Bidirectional |
-| BOT10 Half Guard | BOT09 Butterfly Guard | Free trapped leg to butterfly | Transition | Universal | A->B |
-| BOT10 Half Guard | TR03 Dogfight | Underhook + come to knees | Transition | Universal | A->B |
-| BOT10 Half Guard | BOT03 De La Riva | Opponent stands, insert hook | Transition | Universal | A->B |
-| BOT11 Deep Half | BOT07 X-Guard | Opponent stands, switch to X | Transition | Universal | A->B |
-| BOT11 Deep Half | BOT17 50/50 | Exit to 50/50 | Transition | Universal | A->B |
-| BOT11 Deep Half | BOT16 K-Guard | Reposition legs | Transition | Universal | A->B |
-| BOT11 Deep Half | BOT14 Worm Guard | Thread lapel | Transition | Gi-only | A->B |
-| BOT16 K-Guard | LL03 Inside Sankaku | Primary entry | Transition | Universal | A->B |
-| BOT16 K-Guard | BOT07 X-Guard | Reposition to X | Transition | Universal | Bidirectional |
-| BOT16 K-Guard | BOT08 Single Leg X | Reposition to SLX | Transition | Universal | A->B |
-| BOT19 Shin-to-Shin | BOT08 Single Leg X | Elevate to SLX | Transition | Universal | A->B |
-| BOT19 Shin-to-Shin | BOT07 X-Guard | Dive under to X | Transition | Universal | A->B |
-| BOT20 Seated Guard | BOT09 Butterfly Guard | Insert hooks | Transition | Universal | A->B |
-| BOT20 Seated Guard | BOT19 Shin-to-Shin | Engage shin | Transition | Universal | A->B |
-| BOT20 Seated Guard | BOT03 De La Riva | Insert DLR hook | Transition | Universal | A->B |
-
-### Leg Lock Position Transitions
-
-| From | To | Technique | Type | Gi/No-Gi | Direction |
-|------|----|-----------|------|----------|-----------|
-| LL01 Standard Ashi | LL02 Outside Ashi | Extract inside leg to outside | Transition | Universal | A->B |
-| LL01 Standard Ashi | LL03 Inside Sankaku | Thread legs inside | Transition | Universal | A->B |
-| LL01 Standard Ashi | LL05 50/50 | Opponent counter-entangles | Transition | Universal | Bidirectional |
-| LL01 Standard Ashi | BOT08 Single Leg X | Reposition to guard | Transition | Universal | Bidirectional |
-| LL02 Outside Ashi | LL03 Inside Sankaku | Bring legs inside | Transition | Universal | A->B |
-| LL02 Outside Ashi | LL07 Outside Sankaku | Add triangle | Transition | Universal | A->B |
-| LL02 Outside Ashi | LL05 50/50 | Opponent counter-entangles | Transition | Universal | A->B |
-| LL03 Inside Sankaku | LL05 50/50 | Opponent escapes partially | Transition | Universal | A->B |
-| LL03 Inside Sankaku | TOP10 Back Mount | Opponent turns, take back | Transition | Universal | A->B |
-| LL04 Cross Ashi | LL03 Inside Sankaku | Reposition | Transition | Universal | Bidirectional |
-| LL04 Cross Ashi | LL05 50/50 | Slide to 50/50 | Transition | Universal | A->B |
-| LL05 50/50 | LL03 Inside Sankaku | Reposition inside | Transition | Universal | A->B |
-| LL05 50/50 | LL02 Outside Ashi | Extract to outside | Transition | Universal | A->B |
-| LL05 50/50 | LL06 Backside 50/50 | Rotation | Transition | Universal | Bidirectional |
-| LL05 50/50 | TOP10 Back Mount | Berimbolo from 50/50 | Back take | Universal | A->B |
-| LL08 Truck | TOP10 Back Mount | Insert hooks from truck | Transition | Universal | A->B |
-| LL08 Truck | LL03 Inside Sankaku | Reposition to leg lock | Transition | Universal | A->B |
-
-### Submissions by Position
-
-| Position | Submission | Type | Gi/No-Gi |
-|----------|-----------|------|----------|
-| TOP01 Mount | Armbar | Joint lock | Universal |
-| TOP01 Mount | Americana | Joint lock | Universal |
-| TOP01 Mount | Cross collar choke | Choke | Gi-only |
-| TOP01 Mount | Ezekiel choke | Choke | Universal (gi variant different) |
-| TOP01 Mount | Arm triangle | Choke | Universal |
-| TOP01 Mount | Mounted triangle | Choke | Universal |
-| TOP02 High Mount | Armbar | Joint lock | Universal |
-| TOP03 S-Mount | Armbar | Joint lock | Universal |
-| TOP05 Side Control | Americana | Joint lock | Universal |
-| TOP05 Side Control | Kimura | Joint lock | Universal |
-| TOP05 Side Control | Arm triangle (head and arm) | Choke | Universal |
-| TOP05 Side Control | Paper cutter choke | Choke | Gi-only |
-| TOP05 Side Control | Baseball bat choke | Choke | Gi-only |
-| TOP05 Side Control | Bread cutter choke | Choke | Gi-only |
-| TOP07 North-South | North-south choke | Choke | Universal |
-| TOP07 North-South | Kimura | Joint lock | Universal |
-| TOP08 Knee on Belly | Baseball bat choke | Choke | Gi-only |
-| TOP08 Knee on Belly | Far-side armbar | Joint lock | Universal |
-| TOP08 Knee on Belly | Spinning armbar | Joint lock | Universal |
-| TOP10 Back Mount | Rear naked choke | Choke | Universal |
-| TOP10 Back Mount | Bow and arrow choke | Choke | Gi-only |
-| TOP10 Back Mount | Collar choke | Choke | Gi-only |
-| TOP10 Back Mount | Armbar | Joint lock | Universal |
-| TOP12 Crucifix | Crucifix choke | Choke | Universal |
-| TOP12 Crucifix | Armbar (both sides) | Joint lock | Universal |
-| TOP12 Crucifix | Claw choke | Choke | Universal |
-| TOP13 Front Headlock | Guillotine | Choke | Universal |
-| TOP13 Front Headlock | Anaconda choke | Choke | Universal |
-| TOP13 Front Headlock | D'arce choke | Choke | Universal |
-| TOP13 Front Headlock | Clock choke | Choke | Gi-only |
-| BOT01 Closed Guard | Armbar | Joint lock | Universal |
-| BOT01 Closed Guard | Triangle choke | Choke | Universal |
-| BOT01 Closed Guard | Kimura | Joint lock | Universal |
-| BOT01 Closed Guard | Guillotine | Choke | Universal |
-| BOT01 Closed Guard | Omoplata | Joint lock | Universal |
-| BOT01 Closed Guard | Cross collar choke | Choke | Gi-only |
-| BOT05 Spider Guard | Triangle choke | Choke | Gi-only |
-| BOT05 Spider Guard | Omoplata | Joint lock | Gi-only |
-| BOT06 Lasso Guard | Omoplata | Joint lock | Gi-only |
-| BOT06 Lasso Guard | Triangle choke | Choke | Gi-only |
-| BOT09 Butterfly Guard | Guillotine | Choke | Universal |
-| BOT09 Butterfly Guard | Kimura | Joint lock | Universal |
-| BOT13 Rubber Guard | Triangle choke | Choke | No-Gi preferred |
-| BOT13 Rubber Guard | Omoplata | Joint lock | No-Gi preferred |
-| BOT13 Rubber Guard | Gogoplata | Choke | No-Gi preferred |
-| BOT17 50/50 | Heel hook | Joint lock | No-Gi (IBJJF illegal in gi) |
-| BOT17 50/50 | Straight ankle lock | Joint lock | Universal |
-| BOT17 50/50 | Toe hold | Joint lock | Universal (brown+ IBJJF) |
-| LL01 Standard Ashi | Straight ankle lock | Joint lock | Universal |
-| LL01 Standard Ashi | Toe hold | Joint lock | Universal (brown+ IBJJF) |
-| LL02 Outside Ashi | Outside heel hook | Joint lock | No-Gi |
-| LL02 Outside Ashi | Ankle lock | Joint lock | Universal |
-| LL03 Inside Sankaku | Inside heel hook | Joint lock | No-Gi |
-| LL03 Inside Sankaku | Kneebar | Joint lock | Universal (brown+ IBJJF) |
-| LL03 Inside Sankaku | Toe hold | Joint lock | Universal (brown+ IBJJF) |
-| LL03 Inside Sankaku | Calf slicer | Compression | Universal (brown+ IBJJF) |
-| LL04 Cross Ashi | Heel hook | Joint lock | No-Gi |
-| LL04 Cross Ashi | Kneebar | Joint lock | Universal (brown+ IBJJF) |
-| LL08 Truck | Twister | Spine lock | Universal |
-| LL08 Truck | Calf slicer | Compression | Universal (brown+ IBJJF) |
-| LL08 Truck | Banana split | Groin stretch | Universal |
+#### 39. truck
+- **Name**: Truck Position
+- **Description**: Attacker is behind opponent with a lockdown-style leg entanglement (calf ride / twisting leg control). One leg hooks inside opponent's legs from behind, other leg locks it in place. Unique position that threatens both back takes and leg locks simultaneously. Popularized by 10th Planet (Eddie Bravo). Entered from top turtle, crab ride, or back control.
+- **Category**: leg_lock
+- **Gi/NoGi**: universal
+- **Dominance**: dominant (for attacker)
+- **Entries**:
+  - (top_turtle, truck_roll, transition)
+  - (back_control_hooks, calf_ride_to_truck, transition)
+  - (side_control, rolling_entry, transition)
+  - (half_guard, truck_entry, transition)
+- **Exits**:
+  - (back_control_hooks, complete_back_take, transition)
+  - (submission, twister, submission)
+  - (submission, calf_slicer, submission)
+  - (submission, banana_split, submission)
+  - (inside_sankaku, transition_to_sankaku, transition)
+  - (standing_neutral, opponent_escapes, escape)
 
 ---
 
-## Position Hierarchy
+### Transitional Positions
 
-### Dominance Ranking (Most to Least Dominant)
-
-**Tier 1 - Maximum Dominance (4 IBJJF points)**
-1. Back mount with body triangle (TOP11) - highest control, hardest escape
-2. Back mount with hooks (TOP10) - best submission position (RNC)
-3. Mounted crucifix (TOP12) - both arms trapped, near-guaranteed finish
-
-**Tier 2 - High Dominance (4 IBJJF points)**
-4. S-mount (TOP03) - armbar isolation
-5. High mount (TOP02) - arm isolation, bridge neutralized
-6. Full mount (TOP01) - classic dominant position
-7. Technical mount (TOP04) - transitional dominance
-
-**Tier 3 - Strong Control (2-3 IBJJF points)**
-8. Knee on belly (TOP08) - 2 pts, mobile pressure
-9. Side control (TOP05) - 3 pts (as guard pass), strong pin
-10. Kesa gatame (TOP06) - strong pin, less transition options
-11. North-south (TOP07) - good control, fewer submissions
-12. Leg drag control (TOP18) - near-pass, strong pin
-13. Truck (LL08) - back control variant, multiple attacks
-
-**Tier 4 - Moderate Control (0 IBJJF points but advantageous)**
-14. Top turtle / front headlock (TOP13) - submission threats, back take access
-15. Headquarters (TOP19) - passing hub
-16. Top half guard (TOP14) - working to pass
-17. Body lock passing (TOP20) - pressure control
-
-**Tier 5 - Neutral / Guard Positions (0 points, offensive from bottom)**
-18. Inside sankaku / 411 (LL03) - dominant leg lock position
-19. Closed guard (BOT01) - offensive bottom position
-20. Butterfly guard (BOT09) - sweep-heavy
-21. De La Riva guard (BOT03) - sweep and back take threats
-22. Half guard bottom (BOT10) - recovery position with sweep options
-23. X-guard (BOT07) - sweep position
-24. 50/50 (BOT17/LL05) - neutral, both can attack
-25. Z-guard (BOT12) - defensive with attack options
-
-**Tier 6 - Disadvantageous Positions**
-26. Top of closed guard (TOP16) - trapped, must escape guard
-27. Turtle bottom (TR01) - defensive shell, opponent has initiative
-28. Scramble (TR02) - undefined, chaotic
-
-**Tier 7 - Worst Positions (being controlled)**
-29. Bottom of knee on belly - painful, must escape
-30. Bottom of side control - pinned, limited offense
-31. Bottom of north-south - pinned, very limited offense
-32. Bottom of mount - very bad, limited to escapes
-33. Bottom of back mount - worst position, must survive and escape
-
-### IBJJF Point Values Summary
-| Action | Points |
-|--------|--------|
-| Takedown | 2 |
-| Sweep | 2 |
-| Knee on belly | 2 |
-| Guard pass | 3 |
-| Mount | 4 |
-| Back control (hooks or body triangle) | 4 |
-| Submission | Instant win |
-
-All positions must be held for 3 seconds to score.
-
-### ADCC Scoring (No-Gi reference)
-| Action | Points |
-|--------|--------|
-| Takedown to guard | 2 |
-| Clean takedown past guard | 4 |
-| Sweep | 2 (must maintain 3 sec) |
-| Knee on belly | - (not scored separately) |
-| Guard pass | 3 |
-| Mount | 2 |
-| Back mount (with hooks) | 3 |
-| Back mount (body triangle) | 3 |
-
-Note: First half of ADCC matches are points-free (submission only). Points only count in overtime or second half depending on format.
+#### 40. scramble
+- **Name**: Scramble / Transition
+- **Description**: Chaotic transitional state where neither player has an established position. Both players are fighting for dominant position simultaneously. Occurs during failed takedowns, sweep attempts, guard passes, and escapes. Scrambling ability (athleticism, timing, spatial awareness) is a key differentiator at all levels. Not a stable position — resolves quickly into an established position.
+- **Category**: transitional
+- **Gi/NoGi**: universal
+- **Dominance**: neutral
+- **Entries**:
+  - (any_position, failed_technique, transition) — any failed technique can lead to scramble
+  - (standing_neutral, simultaneous_shots, transition)
+  - (half_guard, scramble_from_half, transition)
+  - (bottom_turtle, explosive_escape, escape)
+- **Exits**:
+  - (any_position, win_scramble, transition) — can resolve to any position
+  - (standing_neutral, disengage, transition)
+  - (side_control, win_top, transition)
+  - (back_control_hooks, take_back, transition)
+  - (bottom_turtle, turtle_up, transition)
+  - (single_leg_x, catch_leg, transition)
+  - (standard_ashi, catch_leg, transition)
+  - (closed_guard, pull_guard, transition)
 
 ---
 
-## Common Scramble Pathways
+## Comprehensive Transition Map
 
-### Path 1: Guard Pull to Sweep Chain
+### Legend
+- **Type codes**: SUB = submission, SWP = sweep, ESC = escape, PAS = guard pass, TKD = takedown, TRN = transition
+
+| # | From | To | Technique | Type | Gi/NoGi |
+|---|------|----|-----------|----- |---------|
+| **TAKEDOWNS** | | | | | |
+| 1 | standing_neutral | single_leg | level change shot | TKD | universal |
+| 2 | standing_neutral | double_leg | level change shot | TKD | universal |
+| 3 | standing_neutral | top_turtle | snap down | TKD | universal |
+| 4 | standing_neutral | side_control | hip throw (o goshi) | TKD | universal |
+| 5 | standing_neutral | side_control | double leg finish | TKD | universal |
+| 6 | standing_neutral | side_control | single leg finish | TKD | universal |
+| 7 | clinch | side_control | body lock takedown | TKD | universal |
+| 8 | clinch | top_turtle | arm drag snap down | TKD | universal |
+| 9 | clinch | side_control | inside trip | TKD | universal |
+| 10 | clinch | back_control_hooks | arm drag to back | TKD | universal |
+| 11 | clinch | side_control | foot sweep (de ashi barai) | TKD | universal |
+| 12 | clinch | side_control | uchi mata | TKD | universal |
+| 13 | single_leg | side_control | run the pipe | TKD | universal |
+| 14 | single_leg | top_half_guard | single leg finish | TKD | universal |
+| 15 | double_leg | side_control | drive through | TKD | universal |
+| 16 | double_leg | mount | blast double to mount | TKD | universal |
+| **GUARD PULLS** | | | | | |
+| 17 | standing_neutral | closed_guard | guard pull | TRN | universal |
+| 18 | standing_neutral | open_guard | seated guard pull | TRN | universal |
+| 19 | standing_neutral | butterfly_guard | butterfly guard pull | TRN | universal |
+| 20 | standing_neutral | de_la_riva | sit to DLR | TRN | universal |
+| **GUARD PASSES** | | | | | |
+| 21 | top_closed_guard | headquarters | break guard to HQ | PAS | universal |
+| 22 | top_closed_guard | side_control | stack pass | PAS | universal |
+| 23 | top_closed_guard | top_half_guard | break guard to half | PAS | universal |
+| 24 | headquarters | side_control | knee cut pass | PAS | universal |
+| 25 | headquarters | side_control | toreando pass | PAS | universal |
+| 26 | headquarters | side_control | leg drag pass | PAS | universal |
+| 27 | headquarters | side_control | long step pass | PAS | universal |
+| 28 | headquarters | side_control | stack pass (double under) | PAS | universal |
+| 29 | headquarters | mount | direct mount pass | PAS | universal |
+| 30 | headquarters | knee_on_belly | knee cut to KOB | PAS | universal |
+| 31 | headquarters | back_control_hooks | leg drag to back | PAS | universal |
+| 32 | top_half_guard | side_control | cross face pass | PAS | universal |
+| 33 | top_half_guard | side_control | knee cut from half | PAS | universal |
+| 34 | top_half_guard | mount | mount from half guard | PAS | universal |
+| 35 | top_half_guard | knee_on_belly | pass to KOB | PAS | universal |
+| 36 | top_half_guard | back_control_hooks | opponent gives back | PAS | universal |
+| **POSITION ADVANCES (top)** | | | | | |
+| 37 | side_control | mount | leg swing to mount | TRN | universal |
+| 38 | side_control | knee_on_belly | insert knee | TRN | universal |
+| 39 | side_control | north_south | spin to north south | TRN | universal |
+| 40 | side_control | back_control_hooks | opponent turns away | TRN | universal |
+| 41 | side_control | crucifix | step over arm | TRN | universal |
+| 42 | knee_on_belly | mount | slide to mount | TRN | universal |
+| 43 | knee_on_belly | side_control | settle back | TRN | universal |
+| 44 | knee_on_belly | back_control_hooks | opponent turns away | TRN | universal |
+| 45 | knee_on_belly | north_south | spin to north south | TRN | universal |
+| 46 | north_south | side_control | spin to side control | TRN | universal |
+| 47 | north_south | mount | spin to mount | TRN | universal |
+| 48 | mount | high_mount | walk knees up | TRN | universal |
+| 49 | mount | s_mount | step foot up | TRN | universal |
+| 50 | mount | back_control_hooks | opponent turns to escape | TRN | universal |
+| 51 | high_mount | s_mount | transition to S | TRN | universal |
+| 52 | back_control_hooks | back_control_body_triangle | switch to body triangle | TRN | universal |
+| 53 | back_control_body_triangle | back_control_hooks | switch to hooks | TRN | universal |
+| 54 | top_turtle | back_control_hooks | insert hooks | TRN | universal |
+| 55 | top_turtle | back_control_body_triangle | insert body triangle | TRN | universal |
+| 56 | top_turtle | crucifix | trap arm step over | TRN | universal |
+| 57 | top_turtle | truck | truck roll | TRN | universal |
+| 58 | top_turtle | side_control | flatten out | TRN | universal |
+| **SWEEPS** | | | | | |
+| 59 | closed_guard | mount | hip bump sweep | SWP | universal |
+| 60 | closed_guard | mount | scissor sweep | SWP | universal |
+| 61 | closed_guard | mount | flower sweep / pendulum sweep | SWP | universal |
+| 62 | closed_guard | mount | elevator sweep | SWP | universal |
+| 63 | closed_guard | back_control_hooks | back take from guard | SWP | universal |
+| 64 | butterfly_guard | mount | butterfly hook sweep | SWP | universal |
+| 65 | butterfly_guard | mount | elevator sweep | SWP | universal |
+| 66 | butterfly_guard | back_control_hooks | arm drag to back | SWP | universal |
+| 67 | half_guard | mount | old school sweep | SWP | universal |
+| 68 | half_guard | mount | dogfight sweep | SWP | universal |
+| 69 | half_guard | mount | plan B sweep (underhook) | SWP | universal |
+| 70 | half_guard | back_control_hooks | back take from half | SWP | universal |
+| 71 | deep_half | mount | waiter sweep | SWP | universal |
+| 72 | deep_half | mount | homer simpson sweep | SWP | universal |
+| 73 | deep_half | mount | deep half standard sweep | SWP | universal |
+| 74 | deep_half | back_control_hooks | back take from deep half | SWP | universal |
+| 75 | z_guard | mount | z guard sweep | SWP | universal |
+| 76 | z_guard | back_control_hooks | back take from z guard | SWP | universal |
+| 77 | de_la_riva | back_control_hooks | berimbolo | SWP | universal |
+| 78 | de_la_riva | mount | DLR ankle pick sweep | SWP | universal |
+| 79 | de_la_riva | top_turtle | DLR trip sweep | SWP | universal |
+| 80 | reverse_de_la_riva | back_control_hooks | kiss of the dragon | SWP | universal |
+| 81 | reverse_de_la_riva | mount | RDLR sweep | SWP | universal |
+| 82 | spider_guard | mount | spider sweep | SWP | gi_only |
+| 83 | lasso_guard | mount | balloon sweep | SWP | gi_only |
+| 84 | lasso_guard | mount | tripod sweep | SWP | gi_only |
+| 85 | x_guard | mount | technical standup sweep | SWP | universal |
+| 86 | x_guard | mount | overhead sweep | SWP | universal |
+| 87 | single_leg_x | mount | SLX sweep | SWP | universal |
+| 88 | worm_guard | mount | worm guard sweep | SWP | gi_only |
+| 89 | worm_guard | back_control_hooks | worm guard back take | SWP | gi_only |
+| 90 | fifty_fifty | mount | fifty fifty sweep | SWP | universal |
+| 91 | k_guard | mount | k guard sweep | SWP | universal |
+| 92 | k_guard | back_control_hooks | k guard back take | SWP | universal |
+| 93 | rubber_guard | mount | rubber guard sweep | SWP | nogi_only |
+| **ESCAPES** | | | | | |
+| 94 | mount | half_guard | trap and roll (upa) | ESC | universal |
+| 95 | mount | half_guard | elbow knee escape (shrimp) | ESC | universal |
+| 96 | mount | closed_guard | recover guard | ESC | universal |
+| 97 | side_control | half_guard | shrimp to half guard | ESC | universal |
+| 98 | side_control | closed_guard | shrimp to full guard | ESC | universal |
+| 99 | side_control | bottom_turtle | ghost escape to turtle | ESC | universal |
+| 100 | side_control | standing_neutral | underhook to standup | ESC | universal |
+| 101 | side_control | open_guard | frame and reguard | ESC | universal |
+| 102 | north_south | half_guard | shrimp escape | ESC | universal |
+| 103 | north_south | bottom_turtle | turtle escape | ESC | universal |
+| 104 | knee_on_belly | half_guard | push knee and recover | ESC | universal |
+| 105 | knee_on_belly | open_guard | push knee reguard | ESC | universal |
+| 106 | back_control_hooks | half_guard | escape to half | ESC | universal |
+| 107 | back_control_hooks | closed_guard | escape to guard | ESC | universal |
+| 108 | back_control_hooks | side_control | slide to side escape | ESC | universal |
+| 109 | back_control_body_triangle | half_guard | body triangle escape | ESC | universal |
+| 110 | bottom_turtle | closed_guard | granby roll to guard | ESC | universal |
+| 111 | bottom_turtle | open_guard | sit out to guard | ESC | universal |
+| 112 | bottom_turtle | half_guard | peterson roll | ESC | universal |
+| 113 | bottom_turtle | standing_neutral | stand up escape | ESC | universal |
+| 114 | bottom_turtle | butterfly_guard | sit to butterfly | ESC | universal |
+| 115 | bottom_turtle | single_leg | sit out to single leg | ESC | universal |
+| 116 | crucifix | side_control | roll out of crucifix | ESC | universal |
+| 117 | inside_sankaku | fifty_fifty | boot escape | ESC | universal |
+| 118 | inside_sankaku | standing_neutral | stand and clear | ESC | universal |
+| **GUARD TRANSITIONS (bottom to bottom)** | | | | | |
+| 119 | closed_guard | open_guard | open guard | TRN | universal |
+| 120 | closed_guard | rubber_guard | overhook to mission control | TRN | universal |
+| 121 | open_guard | de_la_riva | hook DLR | TRN | universal |
+| 122 | open_guard | reverse_de_la_riva | hook RDLR | TRN | universal |
+| 123 | open_guard | spider_guard | grip sleeves feet on biceps | TRN | gi_only |
+| 124 | open_guard | butterfly_guard | sit up with hooks | TRN | universal |
+| 125 | open_guard | k_guard | enter K guard | TRN | universal |
+| 126 | open_guard | worm_guard | feed lapel | TRN | gi_only |
+| 127 | open_guard | lasso_guard | insert lasso | TRN | gi_only |
+| 128 | de_la_riva | x_guard | thread to X guard | TRN | universal |
+| 129 | de_la_riva | single_leg_x | enter SLX | TRN | universal |
+| 130 | de_la_riva | reverse_de_la_riva | switch hooks | TRN | universal |
+| 131 | de_la_riva | k_guard | DLR to K guard | TRN | universal |
+| 132 | de_la_riva | worm_guard | feed lapel from DLR | TRN | gi_only |
+| 133 | reverse_de_la_riva | deep_half | enter deep half | TRN | universal |
+| 134 | reverse_de_la_riva | single_leg_x | RDLR to SLX | TRN | universal |
+| 135 | reverse_de_la_riva | k_guard | RDLR to K guard | TRN | universal |
+| 136 | spider_guard | lasso_guard | thread leg for lasso | TRN | gi_only |
+| 137 | spider_guard | de_la_riva | drop to DLR | TRN | gi_only |
+| 138 | lasso_guard | x_guard | lasso to X guard | TRN | gi_only |
+| 139 | butterfly_guard | x_guard | elevator to X guard | TRN | universal |
+| 140 | butterfly_guard | single_leg_x | failed sweep to SLX | TRN | universal |
+| 141 | butterfly_guard | de_la_riva | butterfly to DLR | TRN | universal |
+| 142 | half_guard | deep_half | scoot under | TRN | universal |
+| 143 | half_guard | z_guard | insert knee shield | TRN | universal |
+| 144 | half_guard | butterfly_guard | recover butterfly | TRN | universal |
+| 145 | half_guard | single_leg_x | underhook to SLX | TRN | universal |
+| 146 | half_guard | reverse_de_la_riva | half to RDLR | TRN | universal |
+| 147 | z_guard | deep_half | z guard to deep half | TRN | universal |
+| 148 | z_guard | reverse_de_la_riva | z to RDLR | TRN | universal |
+| 149 | x_guard | single_leg_x | X to SLX | TRN | universal |
+| 150 | single_leg_x | x_guard | SLX to full X | TRN | universal |
+| 151 | k_guard | inside_sankaku | K guard to saddle | TRN | universal |
+| 152 | k_guard | single_leg_x | K guard to SLX | TRN | universal |
+| **LEG LOCK TRANSITIONS** | | | | | |
+| 153 | single_leg_x | inside_sankaku | heel hook entry | TRN | universal |
+| 154 | single_leg_x | outside_ashi | transition to outside | TRN | universal |
+| 155 | single_leg_x | standard_ashi | transition to standard | TRN | universal |
+| 156 | standard_ashi | inside_sankaku | upgrade to sankaku | TRN | universal |
+| 157 | standard_ashi | outside_ashi | switch to outside | TRN | universal |
+| 158 | outside_ashi | inside_sankaku | upgrade to sankaku | TRN | universal |
+| 159 | fifty_fifty | inside_sankaku | enter saddle | TRN | universal |
+| 160 | saddle | inside_sankaku | lock triangle | TRN | universal |
+| 161 | inside_sankaku | fifty_fifty | opponent boot escapes | TRN | universal |
+| 162 | truck | back_control_hooks | complete back take | TRN | universal |
+| 163 | truck | inside_sankaku | truck to sankaku | TRN | universal |
+| **SUBMISSIONS** | | | | | |
+| 164 | mount | submission | armbar | SUB | universal |
+| 165 | mount | submission | americana (keylock) | SUB | universal |
+| 166 | mount | submission | cross collar choke | SUB | gi_only |
+| 167 | mount | submission | ezekiel choke | SUB | universal |
+| 168 | mount | submission | arm triangle (kata gatame) | SUB | universal |
+| 169 | mount | submission | mounted triangle | SUB | universal |
+| 170 | high_mount | submission | armbar | SUB | universal |
+| 171 | high_mount | submission | arm triangle | SUB | universal |
+| 172 | s_mount | submission | armbar | SUB | universal |
+| 173 | side_control | submission | americana | SUB | universal |
+| 174 | side_control | submission | kimura | SUB | universal |
+| 175 | side_control | submission | arm triangle | SUB | universal |
+| 176 | side_control | submission | paper cutter choke | SUB | gi_only |
+| 177 | side_control | submission | baseball bat choke | SUB | gi_only |
+| 178 | side_control | submission | bread cutter choke | SUB | gi_only |
+| 179 | side_control | submission | straight armbar | SUB | universal |
+| 180 | north_south | submission | north south choke | SUB | universal |
+| 181 | north_south | submission | kimura | SUB | universal |
+| 182 | knee_on_belly | submission | armbar | SUB | universal |
+| 183 | knee_on_belly | submission | baseball bat choke | SUB | gi_only |
+| 184 | knee_on_belly | submission | collar choke | SUB | gi_only |
+| 185 | back_control_hooks | submission | rear naked choke | SUB | universal |
+| 186 | back_control_hooks | submission | bow and arrow choke | SUB | gi_only |
+| 187 | back_control_hooks | submission | armbar from back | SUB | universal |
+| 188 | back_control_hooks | submission | short choke (mata leao) | SUB | universal |
+| 189 | back_control_hooks | submission | collar choke from back | SUB | gi_only |
+| 190 | back_control_body_triangle | submission | rear naked choke | SUB | universal |
+| 191 | back_control_body_triangle | submission | body triangle squeeze | SUB | universal |
+| 192 | crucifix | submission | rear naked choke | SUB | universal |
+| 193 | crucifix | submission | armbar | SUB | universal |
+| 194 | top_turtle | submission | guillotine | SUB | universal |
+| 195 | top_turtle | submission | darce choke | SUB | universal |
+| 196 | top_turtle | submission | anaconda choke | SUB | universal |
+| 197 | top_turtle | submission | clock choke | SUB | gi_only |
+| 198 | top_turtle | submission | peruvian necktie | SUB | universal |
+| 199 | top_half_guard | submission | kimura | SUB | universal |
+| 200 | top_half_guard | submission | darce choke | SUB | universal |
+| 201 | top_half_guard | submission | guillotine | SUB | universal |
+| 202 | top_half_guard | submission | americana | SUB | universal |
+| 203 | closed_guard | submission | armbar from guard | SUB | universal |
+| 204 | closed_guard | submission | triangle choke | SUB | universal |
+| 205 | closed_guard | submission | omoplata | SUB | universal |
+| 206 | closed_guard | submission | kimura | SUB | universal |
+| 207 | closed_guard | submission | guillotine | SUB | universal |
+| 208 | closed_guard | submission | cross collar choke | SUB | gi_only |
+| 209 | closed_guard | submission | gogoplata | SUB | universal |
+| 210 | spider_guard | submission | triangle choke | SUB | gi_only |
+| 211 | spider_guard | submission | omoplata | SUB | gi_only |
+| 212 | spider_guard | submission | armbar | SUB | gi_only |
+| 213 | spider_guard | submission | bicep slicer | SUB | gi_only |
+| 214 | lasso_guard | submission | triangle choke | SUB | gi_only |
+| 215 | lasso_guard | submission | omoplata | SUB | gi_only |
+| 216 | lasso_guard | submission | armbar | SUB | gi_only |
+| 217 | butterfly_guard | submission | guillotine | SUB | universal |
+| 218 | butterfly_guard | submission | kimura | SUB | universal |
+| 219 | half_guard | submission | kimura | SUB | universal |
+| 220 | half_guard | submission | guillotine | SUB | universal |
+| 221 | z_guard | submission | kimura | SUB | universal |
+| 222 | z_guard | submission | loop choke | SUB | gi_only |
+| 223 | z_guard | submission | omoplata | SUB | universal |
+| 224 | rubber_guard | submission | triangle choke | SUB | universal |
+| 225 | rubber_guard | submission | omoplata | SUB | universal |
+| 226 | rubber_guard | submission | gogoplata | SUB | universal |
+| 227 | rubber_guard | submission | invisible collar choke | SUB | universal |
+| 228 | de_la_riva | submission | ankle lock | SUB | universal |
+| 229 | de_la_riva | submission | triangle | SUB | universal |
+| 230 | inside_sankaku | submission | inside heel hook | SUB | universal |
+| 231 | inside_sankaku | submission | kneebar | SUB | universal |
+| 232 | inside_sankaku | submission | toe hold | SUB | universal |
+| 233 | outside_ashi | submission | outside heel hook | SUB | universal |
+| 234 | outside_ashi | submission | toe hold | SUB | universal |
+| 235 | outside_ashi | submission | kneebar | SUB | universal |
+| 236 | standard_ashi | submission | straight ankle lock | SUB | universal |
+| 237 | standard_ashi | submission | toe hold | SUB | universal |
+| 238 | standard_ashi | submission | heel hook | SUB | universal |
+| 239 | standard_ashi | submission | calf slicer | SUB | universal |
+| 240 | saddle | submission | inside heel hook | SUB | universal |
+| 241 | saddle | submission | kneebar | SUB | universal |
+| 242 | fifty_fifty | submission | heel hook | SUB | universal |
+| 243 | fifty_fifty | submission | toe hold | SUB | universal |
+| 244 | fifty_fifty | submission | kneebar | SUB | universal |
+| 245 | fifty_fifty | submission | straight ankle lock | SUB | universal |
+| 246 | single_leg_x | submission | straight ankle lock | SUB | universal |
+| 247 | single_leg_x | submission | heel hook | SUB | universal |
+| 248 | single_leg_x | submission | kneebar | SUB | universal |
+| 249 | single_leg_x | submission | toe hold | SUB | universal |
+| 250 | truck | submission | twister | SUB | universal |
+| 251 | truck | submission | calf slicer | SUB | universal |
+| 252 | truck | submission | banana split | SUB | universal |
+| 253 | deep_half | submission | toe hold | SUB | universal |
+| 254 | deep_half | submission | kneebar | SUB | universal |
+| 255 | worm_guard | submission | omoplata | SUB | gi_only |
+| 256 | k_guard | submission | heel hook | SUB | universal |
+
+---
+
+## Position Hierarchy (Dominance Ranking)
+
+From most to least dominant (top player perspective):
+
 ```
-Standing (ST01) -> Guard Pull -> Closed Guard (BOT01) -> Guard Broken -> Open Guard (BOT02)
-  -> De La Riva (BOT03) -> X-Guard (BOT07) -> Sweep -> Top Position
-  OR -> Single Leg X (BOT08) -> Ashi Garami (LL01) -> Heel Hook
+1. back_control_body_triangle  (most dominant)
+2. back_control_hooks
+3. crucifix
+4. s_mount
+5. high_mount
+6. mount
+7. inside_sankaku / saddle (leg lock dominant)
+8. knee_on_belly
+9. truck
+10. north_south
+11. side_control
+12. top_turtle
+13. top_half_guard
+14. headquarters
+15. top_closed_guard (disadvantaged for top player)
 ```
 
-### Path 2: Takedown to Pass to Mount
-```
-Standing (ST01) -> Double Leg (ST06) -> Side Control (TOP05) -> Knee on Belly (TOP08)
-  -> Mount (TOP01) -> High Mount (TOP02) -> S-Mount (TOP03) -> Armbar
-```
+From most to least advantageous (bottom player perspective):
 
-### Path 3: Guard Recovery Chain
 ```
-Bottom of Side Control -> Shrimp -> Half Guard (BOT10) -> Z-Guard (BOT12)
-  -> Opponent stands -> De La Riva (BOT03) -> Reverse DLR (BOT04)
-  -> Kiss of the Dragon -> Back Take (TOP10) -> RNC
-```
-
-### Path 4: Leg Lock Entry Flow
-```
-Seated Guard (BOT20) -> Shin-to-Shin (BOT19) -> Single Leg X (BOT08)
-  -> Standard Ashi (LL01) -> Outside Ashi (LL02) -> Inside Sankaku (LL03)
-  -> Inside Heel Hook
-```
-
-### Path 5: Top Pressure Chain
-```
-Takedown -> Half Guard Top (TOP14) -> Pass via Knee Cut -> Side Control (TOP05)
-  -> North-South (TOP07) -> Kimura grip -> Back to Side Control (TOP05)
-  -> Mount (TOP01) -> Technical Mount (TOP04) -> Back Take (TOP10)
-```
-
-### Path 6: Butterfly Guard Offense
-```
-Butterfly Guard (BOT09) -> Arm Drag -> Back Take (TOP10)
-  OR -> Butterfly Sweep -> Mount (TOP01)
-  OR -> Single Leg X (BOT08) -> X-Guard (BOT07) -> Sweep
-```
-
-### Path 7: Open Guard Flow (Gi)
-```
-Spider Guard (BOT05) -> Broken -> Lasso Guard (BOT06) -> Broken
-  -> De La Riva (BOT03) -> Opponent backs away -> Collar-Sleeve (BOT18)
-  -> Re-engage -> Spider Guard (BOT05) [cyclic retention]
-```
-
-### Path 8: Turtle Scramble
-```
-Guard Pass Defense -> Turtle (TR01) -> Sit Out -> Half Guard (BOT10)
-  OR -> Opponent takes back (TOP10) -> Escape -> Bottom Side Control
-  OR -> Granby Roll -> Open Guard (BOT02) -> Re-engage
-```
-
-### Path 9: Modern No-Gi Flow
-```
-Standing (ST01) -> Arm Drag -> Back Take attempt -> Scramble (TR02)
-  -> Butterfly (BOT09) -> SLX (BOT08) -> K-Guard (BOT16)
-  -> Inside Sankaku (LL03) -> Heel Hook
-  OR -> Opponent defends -> 50/50 (LL05) -> Heel Hook battle
-```
-
-### Path 10: Half Guard Battle
-```
-Half Guard Bottom (BOT10) -> Underhook -> Dogfight (TR03) -> Single Leg -> Top
-  OR -> Deep Half (BOT11) -> Homer Simpson Sweep -> Top
-  OR -> Z-Guard (BOT12) -> Frame -> Recover Full Guard (BOT01)
-  OR -> Opponent crossfaces -> Flatten -> Must re-establish frames -> Escape attempt
+1. deep_half (strong sweeping)
+2. x_guard (strong sweeping)
+3. worm_guard (strong control, gi)
+4. single_leg_x (offensive leg attacks)
+5. closed_guard (classic control)
+6. k_guard (leg lock entries)
+7. butterfly_guard (versatile)
+8. z_guard (good frames)
+9. de_la_riva / RDLR (offensive transitions)
+10. spider_guard / lasso_guard (gi control)
+11. rubber_guard (posture control)
+12. fifty_fifty (neutral)
+13. half_guard (recoverable but pressured)
+14. open_guard (generic, must specialize)
+15. bottom_turtle (defensive only)
 ```
 
 ---
 
-## Research Sources
+## Summary Statistics
 
-- BJJ Graph (bjjgraph.org) - Interactive position knowledge base with 140+ positions
-- Evolve MMA (evolve-mma.com) - Position breakdowns and technique analysis
-- Grapplearts (grapplearts.com) - Crucifix and guard passing analysis
-- FloGrappling (flograppling.com) - Leg entanglement encyclopedia
-- BJJ Fanatics (bjjfanatics.com) - Headquarters, body lock, leg lock instructional content
-- IBJJF Rules - Competition scoring reference
-- 10th Planet Jiu-Jitsu system - Rubber guard, truck, twister references
-- Martial Boss (martialboss.com) - Complete position overview
+- **Total positions**: 40
+- **Standing**: 4
+- **Top**: 13
+- **Bottom**: 17
+- **Leg lock**: 5
+- **Transitional**: 1
+- **Total transitions in map**: 256
+- **Takedowns**: 16
+- **Guard pulls**: 4
+- **Guard passes**: 16
+- **Position advances**: 22
+- **Sweeps**: 35
+- **Escapes**: 25
+- **Guard transitions**: 34
+- **Leg lock transitions**: 11
+- **Submissions**: 93
+
+---
+
+## Sources
+
+- [Evolve MMA - Guard Types](https://evolve-mma.com/blog/10-types-of-bjj-guards-grapplers-should-know/)
+- [BJJ Fanatics - Types of Guard](https://bjjfanatics.com/blogs/news/types-of-guard-in-bjj)
+- [BJJ Graph - Positions and Transitions](https://bjjgraph.org/)
+- [Grapplearts - Guard Glossary](https://www.grapplearts.com/A-Glossary-Of-Guards.pdf)
+- [Evolve MMA - Inside Sankaku / 411](https://evolve-mma.com/blog/ultimate-guide-to-the-inside-sankaku-411-in-bjj/)
+- [Jitseasy - Leglock Positions Guide](https://www.jitseasy.com/a-guide-to-the-main-leglock-positions-ashi-garami-saddle-leg-knot-5050-outside-ashi/)
+- [BJJ Graph - Butterfly Guard](https://bjjgraph.org/Positions/Butterfly-Guard)
+- [Evolve MMA - De La Riva Guard](https://evolve-mma.com/blog/what-is-the-de-la-riva-guard/)
+- [Evolve MMA - Side Control Attacks](https://evolve-mma.com/blog/top-7-bjj-attacks-from-the-side-control-position/)
+- [BJJ Fanatics - Homer Simpson Sweep](https://bjjfanatics.com/blogs/news/the-homer-simpson-sweep-from-deep-half-guard-with-jeff-glover)
+- [Evolve MMA - Dogfight Position](https://evolve-mma.com/blog/understanding-the-dogfight-position-in-bjj/)
+- [Evolve MMA - Turtle Escapes](https://evolve-mma.com/blog/5-best-turtle-escapes-in-bjj/)
+- [BJJ Heroes - Crab Ride](https://www.bjjheroes.com/techniques/crab-ride)
+- [BJJ Heroes - Worm Guard](https://www.bjjheroes.com/techniques/the-worm-guard)
+- [Evolve MMA - Lasso Guard](https://evolve-mma.com/blog/complete-guide-to-the-bjj-lasso-guard/)
+- [Grappling Insider - Fundamental Takedowns](https://grapplinginsider.com/5-fundamental-takedowns-every-grappler-should-know/)
+- [Submeta - K-Guard by Lachlan Giles](https://submeta.io/@lachlangiles/courses/k-guard)
+- [NAGA Fighter - Back Mount Guide](https://www.nagafighter.com/back-mount-in-bjj-master-the-ultimate-dominant-position/)
+- [BJJ Graph - Half Guard](https://bjjgraph.org/Positions/Half-Guard)
+- [Digitsu - Ultimate Guard Guide](https://digitsu.com/a/ultimate-guard-guide-in-bjj-overview-of-the-different-types-of-guards)

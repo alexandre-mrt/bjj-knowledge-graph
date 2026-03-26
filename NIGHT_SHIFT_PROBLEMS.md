@@ -54,3 +54,21 @@ Gubber guard (gi rubber guard from closed guard) is treated as a transition with
 7. Add squid_guard as its own position node in positions.json
 8. Make north_south_choke universal (works in gi too, just classified nogi because research source was Marcelo Garcia nogi context)
 9. Consider adding `lo_guard` as a distinct position (spider-X hybrid) separate from x_guard
+
+## QA Evaluation Issues (2026-03-26)
+
+### UNCERTAINTY: Edge hover tooltip via Puppeteer
+- **Iteration**: QA-1
+- **File**: src/graph.ts:276-288
+- **What I needed**: Visual confirmation that edge hover shows tooltip
+- **What I did**: Verified code exists (mouseenter/mouseleave handlers on linkElements). Could not reproduce hover on thin SVG lines through Puppeteer automation. Manual browser testing recommended.
+- **Confidence**: MEDIUM (code exists and looks correct)
+- **User action needed**: Manually hover an edge in the browser to confirm tooltip appears
+
+### UNCERTAINTY: Node drag via Puppeteer
+- **Iteration**: QA-1
+- **File**: src/graph.ts:345-362
+- **What I needed**: Visual confirmation that node drag works
+- **What I did**: Verified D3 drag behavior code exists with start/drag/end handlers. Could not simulate drag through Puppeteer.
+- **Confidence**: MEDIUM (code exists and looks correct)
+- **User action needed**: Manually drag a node in the browser to confirm repositioning works

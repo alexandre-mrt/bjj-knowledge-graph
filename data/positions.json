@@ -1,322 +1,322 @@
 [
-  {
-    "id": "standing_neutral",
-    "name": "Standing Neutral",
-    "description": "Both players standing with no grips established. Starting position of every match where players jockey for grips and look for takedown or guard pull entries.",
-    "category": "standing",
-    "gi_nogi": "universal",
-    "dominance": "neutral"
-  },
-  {
-    "id": "clinch",
-    "name": "Standing Clinch",
-    "description": "Standing grappling with grips established. Includes over-under, double underhooks, collar tie, bodylock, and gi-specific collar/sleeve grips.",
-    "category": "standing",
-    "gi_nogi": "universal",
-    "dominance": "position_dependent"
-  },
-  {
-    "id": "single_leg",
-    "name": "Single Leg Takedown",
-    "description": "Attacker has hold of one of opponent's legs. Variations include high crotch, low single, and running the pipe.",
-    "category": "standing",
-    "gi_nogi": "universal",
-    "dominance": "dominant"
-  },
-  {
-    "id": "double_leg",
-    "name": "Double Leg Takedown",
-    "description": "Attacker shoots in with level change, grabs both legs behind the thighs, and drives forward or lifts to take opponent down.",
-    "category": "standing",
-    "gi_nogi": "universal",
-    "dominance": "dominant"
-  },
-  {
-    "id": "mount",
-    "name": "Full Mount",
-    "description": "Top player sits astride opponent's torso with knees on either side. One of the two most dominant positions in BJJ worth 4 points IBJJF.",
-    "category": "top",
-    "gi_nogi": "universal",
-    "dominance": "dominant"
-  },
-  {
-    "id": "high_mount",
-    "name": "High Mount",
-    "description": "Variation of mount where top player walks knees up to chest or shoulder level, trapping opponent's arms below the knees. Extremely dominant attacking position.",
-    "category": "top",
-    "gi_nogi": "universal",
-    "dominance": "dominant"
-  },
-  {
-    "id": "s_mount",
-    "name": "S-Mount",
-    "description": "From mount, one leg comes up with foot planted by opponent's head creating an S-shape. Extremely high percentage armbar position with tremendous leverage.",
-    "category": "top",
-    "gi_nogi": "universal",
-    "dominance": "dominant"
-  },
-  {
-    "id": "side_control",
-    "name": "Side Control",
-    "description": "Top player lies perpendicular across opponent's torso chest-to-chest. Control via crossface, underhook, and sprawled legs. Fundamental passing target worth 3 points.",
-    "category": "top",
-    "gi_nogi": "universal",
-    "dominance": "dominant"
-  },
-  {
-    "id": "north_south",
-    "name": "North-South",
-    "description": "Top player lies on opponent rotated 180 degrees with heads pointing opposite directions. Very heavy pressure position with the north-south choke as key attack.",
-    "category": "top",
-    "gi_nogi": "universal",
-    "dominance": "dominant"
-  },
-  {
-    "id": "knee_on_belly",
-    "name": "Knee on Belly",
-    "description": "Top player places one knee on opponent's abdomen while the other foot is posted for base. Extremely uncomfortable pressure position worth 2 points, highly mobile for transitions.",
-    "category": "top",
-    "gi_nogi": "universal",
-    "dominance": "dominant"
-  },
-  {
-    "id": "back_control_hooks",
-    "name": "Back Control with Hooks",
-    "description": "Attacker behind opponent with both hooks inserted inside thighs and seatbelt grip. The most dominant position in BJJ worth 4 points. Primary attack: rear naked choke.",
-    "category": "top",
-    "gi_nogi": "universal",
-    "dominance": "dominant"
-  },
-  {
-    "id": "back_control_body_triangle",
-    "name": "Back Control with Body Triangle",
-    "description": "Back mount with legs forming a figure-four triangle around opponent's torso instead of hooks. Extremely difficult to escape and the body triangle itself can be a submission.",
-    "category": "top",
-    "gi_nogi": "universal",
-    "dominance": "dominant"
-  },
-  {
-    "id": "crucifix",
-    "name": "Crucifix",
-    "description": "Attacker controls both opponent's arms — one trapped between legs, the other by arms. Opens the neck for undefended chokes. Entered commonly from top turtle.",
-    "category": "top",
-    "gi_nogi": "universal",
-    "dominance": "dominant"
-  },
-  {
-    "id": "top_turtle",
-    "name": "Top Turtle / Front Headlock",
-    "description": "Opponent is in turtle position while attacker is on top or to the side. Goal: take the back, flatten opponent, or submit via choke. Common after failed takedowns or guard passes.",
-    "category": "top",
-    "gi_nogi": "universal",
-    "dominance": "dominant"
-  },
-  {
-    "id": "top_half_guard",
-    "name": "Top Half Guard",
-    "description": "Top player inside opponent's half guard with one leg trapped. Key battles include underhook fight, crossface pressure, and knee cut attempts. Transitional position between guard and pass.",
-    "category": "top",
-    "gi_nogi": "universal",
-    "dominance": "position_dependent"
-  },
-  {
-    "id": "top_closed_guard",
-    "name": "Inside Closed Guard (Top)",
-    "description": "Top player inside opponent's closed guard with legs locked behind back. Disadvantageous — must break guard open to pass while maintaining posture against sweeps and submissions.",
-    "category": "top",
-    "gi_nogi": "universal",
-    "dominance": "disadvantaged"
-  },
-  {
-    "id": "headquarters",
-    "name": "Headquarters Position",
-    "description": "Passer has one knee between opponent's legs splitting the guard. Command center from which all passes originate: knee cut, toreando, leg drag, long step, or stack pass.",
-    "category": "top",
-    "gi_nogi": "universal",
-    "dominance": "position_dependent"
-  },
-  {
-    "id": "closed_guard",
-    "name": "Closed Guard",
-    "description": "Bottom player has legs wrapped around opponent's torso with ankles locked. The foundational guard of BJJ providing excellent control, sweeps, and submissions.",
-    "category": "bottom",
-    "gi_nogi": "universal",
-    "dominance": "neutral"
-  },
-  {
-    "id": "open_guard",
-    "name": "Open Guard",
-    "description": "Bottom player on back or seated with legs not locked around opponent, using legs as frames, hooks, and distance managers. Foundation from which all specialized open guards branch.",
-    "category": "bottom",
-    "gi_nogi": "universal",
-    "dominance": "neutral"
-  },
-  {
-    "id": "de_la_riva",
-    "name": "De La Riva Guard",
-    "description": "Bottom player hooks one leg around outside of opponent's lead leg while the other foot pushes on far hip. Named after Ricardo De La Riva. Excellent for sweeping and berimbolo entries.",
-    "category": "bottom",
-    "gi_nogi": "universal",
-    "dominance": "neutral"
-  },
-  {
-    "id": "reverse_de_la_riva",
-    "name": "Reverse De La Riva Guard",
-    "description": "Bottom player hooks inside of opponent's lead leg from the outside, opposite direction from standard DLR. Gateway to kiss of the dragon back take and deep half entries.",
-    "category": "bottom",
-    "gi_nogi": "universal",
-    "dominance": "neutral"
-  },
-  {
-    "id": "spider_guard",
-    "name": "Spider Guard",
-    "description": "Gi-specific guard where bottom player grips both sleeves and places feet on opponent's biceps. Creates a web of control via extended limbs for sweeps and triangle setups.",
-    "category": "bottom",
-    "gi_nogi": "gi_only",
-    "dominance": "neutral"
-  },
-  {
-    "id": "lasso_guard",
-    "name": "Lasso Guard",
-    "description": "Gi-specific guard where bottom player wraps one leg around opponent's arm, threading the shin behind the tricep while gripping the sleeve. Extremely powerful for sweeping.",
-    "category": "bottom",
-    "gi_nogi": "gi_only",
-    "dominance": "neutral"
-  },
-  {
-    "id": "x_guard",
-    "name": "X-Guard",
-    "description": "Bottom player underneath opponent with legs forming an X shape — one foot on far hip, other on near thigh. Popularized by Marcelo Garcia. Extremely powerful sweeping position.",
-    "category": "bottom",
-    "gi_nogi": "universal",
-    "dominance": "neutral"
-  },
-  {
-    "id": "single_leg_x",
-    "name": "Single Leg X / Ashi Garami",
-    "description": "Bottom player controls one of opponent's legs with outside foot on hip and inside hook behind knee. Gateway to both leg locks and sweeps. Central to modern no-gi BJJ.",
-    "category": "bottom",
-    "gi_nogi": "universal",
-    "dominance": "neutral"
-  },
-  {
-    "id": "butterfly_guard",
-    "name": "Butterfly Guard",
-    "description": "Bottom player sits with both feet hooked under opponent's thighs. Popularized by Marcelo Garcia. Extremely versatile for sweeps, back takes via arm drag, and X-guard transitions.",
-    "category": "bottom",
-    "gi_nogi": "universal",
-    "dominance": "neutral"
-  },
-  {
-    "id": "half_guard",
-    "name": "Half Guard",
-    "description": "Bottom player has one of opponent's legs trapped between both legs. Key concepts: get on your side, fight for underhook, use knee shield. Gateway to deep half, dogfight, or back takes.",
-    "category": "bottom",
-    "gi_nogi": "universal",
-    "dominance": "disadvantaged"
-  },
-  {
-    "id": "deep_half",
-    "name": "Deep Half Guard",
-    "description": "Bottom player goes deep underneath opponent with head and shoulders under their hips. Extremely effective sweeping position that uses leverage to off-balance even much larger opponents.",
-    "category": "bottom",
-    "gi_nogi": "universal",
-    "dominance": "neutral"
-  },
-  {
-    "id": "z_guard",
-    "name": "Z-Guard / Knee Shield",
-    "description": "Half guard variation with shin across opponent's chest/hip as a frame, creating a Z-shape. Excellent for maintaining distance and transitioning offensively. Craig Jones' signature guard.",
-    "category": "bottom",
-    "gi_nogi": "universal",
-    "dominance": "neutral"
-  },
-  {
-    "id": "worm_guard",
-    "name": "Worm Guard",
-    "description": "Gi-only guard created by Keenan Cornelius. Bottom player feeds opponent's lapel around their shin creating an unbreakable anchor. Revolutionized competitive gi BJJ from 2014 onward.",
-    "category": "bottom",
-    "gi_nogi": "gi_only",
-    "dominance": "neutral"
-  },
-  {
-    "id": "k_guard",
-    "name": "K-Guard",
-    "description": "Open guard developed by Lachlan Giles with one foot on opponent's hip and knee inside their thigh creating a K-shape. Primary gateway to leg entanglements and heel hook entries.",
-    "category": "bottom",
-    "gi_nogi": "universal",
-    "dominance": "neutral"
-  },
-  {
-    "id": "rubber_guard",
-    "name": "Rubber Guard",
-    "description": "No-gi focused guard popularized by Eddie Bravo where bottom player brings one leg high over opponent's back using flexibility. Breaks posture completely for triangle and omoplata setups.",
-    "category": "bottom",
-    "gi_nogi": "nogi_only",
-    "dominance": "neutral"
-  },
-  {
-    "id": "fifty_fifty",
-    "name": "50/50 Guard",
-    "description": "Symmetrical leg entanglement where both players have mirrored positions. Heavily used in leg lock exchanges and modern competition. Can attack heel hooks or be used to stall.",
-    "category": "bottom",
-    "gi_nogi": "universal",
-    "dominance": "neutral"
-  },
-  {
-    "id": "bottom_turtle",
-    "name": "Turtle (Defensive)",
-    "description": "Defensive position on hands and knees with elbows tucked, chin down. Used as a shell when guard is passed. Must escape quickly — not a position to stay in.",
-    "category": "bottom",
-    "gi_nogi": "universal",
-    "dominance": "disadvantaged"
-  },
-  {
-    "id": "inside_sankaku",
-    "name": "Inside Sankaku / 411 / Honeyhole",
-    "description": "The most powerful leg lock position. Attacker's legs form a triangle around opponent's leg. Also called 411, honeyhole, or saddle. Primary attack: inside heel hook.",
-    "category": "leg_lock",
-    "gi_nogi": "universal",
-    "dominance": "dominant"
-  },
-  {
-    "id": "outside_ashi",
-    "name": "Outside Ashi Garami",
-    "description": "Leg entanglement where attacker controls opponent's leg from the outside. Less controlling than inside sankaku but still threatens heel hooks and toe holds. Can be upgraded.",
-    "category": "leg_lock",
-    "gi_nogi": "universal",
-    "dominance": "position_dependent"
-  },
-  {
-    "id": "standard_ashi",
-    "name": "Standard Ashi Garami",
-    "description": "The most fundamental leg lock position with outside foot on hip and inside hook behind knee. Legal at all belt levels with straight ankle lock. Can be upgraded to more powerful positions.",
-    "category": "leg_lock",
-    "gi_nogi": "universal",
-    "dominance": "position_dependent"
-  },
-  {
-    "id": "saddle",
-    "name": "Saddle / Cross Ashi",
-    "description": "Cross ashi configuration with crossed feet around opponent's leg. Slightly less secure than full inside sankaku but same attacks available. Often used interchangeably with inside sankaku.",
-    "category": "leg_lock",
-    "gi_nogi": "universal",
-    "dominance": "dominant"
-  },
-  {
-    "id": "truck",
-    "name": "Truck Position",
-    "description": "Attacker behind opponent with lockdown-style leg entanglement from behind. Threatens both back takes and leg locks simultaneously. Popularized by Eddie Bravo and 10th Planet.",
-    "category": "leg_lock",
-    "gi_nogi": "universal",
-    "dominance": "dominant"
-  },
-  {
-    "id": "scramble",
-    "name": "Scramble",
-    "description": "Chaotic transitional state where neither player has an established position. Both fight for dominance simultaneously. Resolves quickly into an established position.",
-    "category": "transitional",
-    "gi_nogi": "universal",
-    "dominance": "neutral"
-  }
+	{
+		"id": "standing_neutral",
+		"name": "Standing Neutral",
+		"description": "Both players standing with no grips established. Starting position of every match where players jockey for grips and look for takedown or guard pull entries.",
+		"category": "standing",
+		"gi_nogi": "universal",
+		"dominance": "neutral"
+	},
+	{
+		"id": "clinch",
+		"name": "Standing Clinch",
+		"description": "Standing grappling with grips established. Includes over-under, double underhooks, collar tie, bodylock, and gi-specific collar/sleeve grips.",
+		"category": "standing",
+		"gi_nogi": "universal",
+		"dominance": "position_dependent"
+	},
+	{
+		"id": "single_leg",
+		"name": "Single Leg Takedown",
+		"description": "Attacker has hold of one of opponent's legs. Variations include high crotch, low single, and running the pipe.",
+		"category": "standing",
+		"gi_nogi": "universal",
+		"dominance": "dominant"
+	},
+	{
+		"id": "double_leg",
+		"name": "Double Leg Takedown",
+		"description": "Attacker shoots in with level change, grabs both legs behind the thighs, and drives forward or lifts to take opponent down.",
+		"category": "standing",
+		"gi_nogi": "universal",
+		"dominance": "dominant"
+	},
+	{
+		"id": "mount",
+		"name": "Full Mount",
+		"description": "Top player sits astride opponent's torso with knees on either side. One of the two most dominant positions in BJJ worth 4 points IBJJF.",
+		"category": "top",
+		"gi_nogi": "universal",
+		"dominance": "dominant"
+	},
+	{
+		"id": "high_mount",
+		"name": "High Mount",
+		"description": "Variation of mount where top player walks knees up to chest or shoulder level, trapping opponent's arms below the knees. Extremely dominant attacking position.",
+		"category": "top",
+		"gi_nogi": "universal",
+		"dominance": "dominant"
+	},
+	{
+		"id": "s_mount",
+		"name": "S-Mount",
+		"description": "From mount, one leg comes up with foot planted by opponent's head creating an S-shape. Extremely high percentage armbar position with tremendous leverage.",
+		"category": "top",
+		"gi_nogi": "universal",
+		"dominance": "dominant"
+	},
+	{
+		"id": "side_control",
+		"name": "Side Control",
+		"description": "Top player lies perpendicular across opponent's torso chest-to-chest. Control via crossface, underhook, and sprawled legs. Fundamental passing target worth 3 points.",
+		"category": "top",
+		"gi_nogi": "universal",
+		"dominance": "dominant"
+	},
+	{
+		"id": "north_south",
+		"name": "North-South",
+		"description": "Top player lies on opponent rotated 180 degrees with heads pointing opposite directions. Very heavy pressure position with the north-south choke as key attack.",
+		"category": "top",
+		"gi_nogi": "universal",
+		"dominance": "dominant"
+	},
+	{
+		"id": "knee_on_belly",
+		"name": "Knee on Belly",
+		"description": "Top player places one knee on opponent's abdomen while the other foot is posted for base. Extremely uncomfortable pressure position worth 2 points, highly mobile for transitions.",
+		"category": "top",
+		"gi_nogi": "universal",
+		"dominance": "dominant"
+	},
+	{
+		"id": "back_control_hooks",
+		"name": "Back Control with Hooks",
+		"description": "Attacker behind opponent with both hooks inserted inside thighs and seatbelt grip. The most dominant position in BJJ worth 4 points. Primary attack: rear naked choke.",
+		"category": "top",
+		"gi_nogi": "universal",
+		"dominance": "dominant"
+	},
+	{
+		"id": "back_control_body_triangle",
+		"name": "Back Control with Body Triangle",
+		"description": "Back mount with legs forming a figure-four triangle around opponent's torso instead of hooks. Extremely difficult to escape and the body triangle itself can be a submission.",
+		"category": "top",
+		"gi_nogi": "universal",
+		"dominance": "dominant"
+	},
+	{
+		"id": "crucifix",
+		"name": "Crucifix",
+		"description": "Attacker controls both opponent's arms — one trapped between legs, the other by arms. Opens the neck for undefended chokes. Entered commonly from top turtle.",
+		"category": "top",
+		"gi_nogi": "universal",
+		"dominance": "dominant"
+	},
+	{
+		"id": "top_turtle",
+		"name": "Top Turtle / Front Headlock",
+		"description": "Opponent is in turtle position while attacker is on top or to the side. Goal: take the back, flatten opponent, or submit via choke. Common after failed takedowns or guard passes.",
+		"category": "top",
+		"gi_nogi": "universal",
+		"dominance": "dominant"
+	},
+	{
+		"id": "top_half_guard",
+		"name": "Top Half Guard",
+		"description": "Top player inside opponent's half guard with one leg trapped. Key battles include underhook fight, crossface pressure, and knee cut attempts. Transitional position between guard and pass.",
+		"category": "top",
+		"gi_nogi": "universal",
+		"dominance": "position_dependent"
+	},
+	{
+		"id": "top_closed_guard",
+		"name": "Inside Closed Guard (Top)",
+		"description": "Top player inside opponent's closed guard with legs locked behind back. Disadvantageous — must break guard open to pass while maintaining posture against sweeps and submissions.",
+		"category": "top",
+		"gi_nogi": "universal",
+		"dominance": "disadvantaged"
+	},
+	{
+		"id": "headquarters",
+		"name": "Headquarters Position",
+		"description": "Passer has one knee between opponent's legs splitting the guard. Command center from which all passes originate: knee cut, toreando, leg drag, long step, or stack pass.",
+		"category": "top",
+		"gi_nogi": "universal",
+		"dominance": "position_dependent"
+	},
+	{
+		"id": "closed_guard",
+		"name": "Closed Guard",
+		"description": "Bottom player has legs wrapped around opponent's torso with ankles locked. The foundational guard of BJJ providing excellent control, sweeps, and submissions.",
+		"category": "bottom",
+		"gi_nogi": "universal",
+		"dominance": "neutral"
+	},
+	{
+		"id": "open_guard",
+		"name": "Open Guard",
+		"description": "Bottom player on back or seated with legs not locked around opponent, using legs as frames, hooks, and distance managers. Foundation from which all specialized open guards branch.",
+		"category": "bottom",
+		"gi_nogi": "universal",
+		"dominance": "neutral"
+	},
+	{
+		"id": "de_la_riva",
+		"name": "De La Riva Guard",
+		"description": "Bottom player hooks one leg around outside of opponent's lead leg while the other foot pushes on far hip. Named after Ricardo De La Riva. Excellent for sweeping and berimbolo entries.",
+		"category": "bottom",
+		"gi_nogi": "universal",
+		"dominance": "neutral"
+	},
+	{
+		"id": "reverse_de_la_riva",
+		"name": "Reverse De La Riva Guard",
+		"description": "Bottom player hooks inside of opponent's lead leg from the outside, opposite direction from standard DLR. Gateway to kiss of the dragon back take and deep half entries.",
+		"category": "bottom",
+		"gi_nogi": "universal",
+		"dominance": "neutral"
+	},
+	{
+		"id": "spider_guard",
+		"name": "Spider Guard",
+		"description": "Gi-specific guard where bottom player grips both sleeves and places feet on opponent's biceps. Creates a web of control via extended limbs for sweeps and triangle setups.",
+		"category": "bottom",
+		"gi_nogi": "gi_only",
+		"dominance": "neutral"
+	},
+	{
+		"id": "lasso_guard",
+		"name": "Lasso Guard",
+		"description": "Gi-specific guard where bottom player wraps one leg around opponent's arm, threading the shin behind the tricep while gripping the sleeve. Extremely powerful for sweeping.",
+		"category": "bottom",
+		"gi_nogi": "gi_only",
+		"dominance": "neutral"
+	},
+	{
+		"id": "x_guard",
+		"name": "X-Guard",
+		"description": "Bottom player underneath opponent with legs forming an X shape — one foot on far hip, other on near thigh. Popularized by Marcelo Garcia. Extremely powerful sweeping position.",
+		"category": "bottom",
+		"gi_nogi": "universal",
+		"dominance": "neutral"
+	},
+	{
+		"id": "single_leg_x",
+		"name": "Single Leg X / Ashi Garami",
+		"description": "Bottom player controls one of opponent's legs with outside foot on hip and inside hook behind knee. Gateway to both leg locks and sweeps. Central to modern no-gi BJJ.",
+		"category": "bottom",
+		"gi_nogi": "universal",
+		"dominance": "neutral"
+	},
+	{
+		"id": "butterfly_guard",
+		"name": "Butterfly Guard",
+		"description": "Bottom player sits with both feet hooked under opponent's thighs. Popularized by Marcelo Garcia. Extremely versatile for sweeps, back takes via arm drag, and X-guard transitions.",
+		"category": "bottom",
+		"gi_nogi": "universal",
+		"dominance": "neutral"
+	},
+	{
+		"id": "half_guard",
+		"name": "Half Guard",
+		"description": "Bottom player has one of opponent's legs trapped between both legs. Key concepts: get on your side, fight for underhook, use knee shield. Gateway to deep half, dogfight, or back takes.",
+		"category": "bottom",
+		"gi_nogi": "universal",
+		"dominance": "disadvantaged"
+	},
+	{
+		"id": "deep_half",
+		"name": "Deep Half Guard",
+		"description": "Bottom player goes deep underneath opponent with head and shoulders under their hips. Extremely effective sweeping position that uses leverage to off-balance even much larger opponents.",
+		"category": "bottom",
+		"gi_nogi": "universal",
+		"dominance": "neutral"
+	},
+	{
+		"id": "z_guard",
+		"name": "Z-Guard / Knee Shield",
+		"description": "Half guard variation with shin across opponent's chest/hip as a frame, creating a Z-shape. Excellent for maintaining distance and transitioning offensively. Craig Jones' signature guard.",
+		"category": "bottom",
+		"gi_nogi": "universal",
+		"dominance": "neutral"
+	},
+	{
+		"id": "worm_guard",
+		"name": "Worm Guard",
+		"description": "Gi-only guard created by Keenan Cornelius. Bottom player feeds opponent's lapel around their shin creating an unbreakable anchor. Revolutionized competitive gi BJJ from 2014 onward.",
+		"category": "bottom",
+		"gi_nogi": "gi_only",
+		"dominance": "neutral"
+	},
+	{
+		"id": "k_guard",
+		"name": "K-Guard",
+		"description": "Open guard developed by Lachlan Giles with one foot on opponent's hip and knee inside their thigh creating a K-shape. Primary gateway to leg entanglements and heel hook entries.",
+		"category": "bottom",
+		"gi_nogi": "universal",
+		"dominance": "neutral"
+	},
+	{
+		"id": "rubber_guard",
+		"name": "Rubber Guard",
+		"description": "No-gi focused guard popularized by Eddie Bravo where bottom player brings one leg high over opponent's back using flexibility. Breaks posture completely for triangle and omoplata setups.",
+		"category": "bottom",
+		"gi_nogi": "nogi_only",
+		"dominance": "neutral"
+	},
+	{
+		"id": "fifty_fifty",
+		"name": "50/50 Guard",
+		"description": "Symmetrical leg entanglement where both players have mirrored positions. Heavily used in leg lock exchanges and modern competition. Can attack heel hooks or be used to stall.",
+		"category": "bottom",
+		"gi_nogi": "universal",
+		"dominance": "neutral"
+	},
+	{
+		"id": "bottom_turtle",
+		"name": "Turtle (Defensive)",
+		"description": "Defensive position on hands and knees with elbows tucked, chin down. Used as a shell when guard is passed. Must escape quickly — not a position to stay in.",
+		"category": "bottom",
+		"gi_nogi": "universal",
+		"dominance": "disadvantaged"
+	},
+	{
+		"id": "inside_sankaku",
+		"name": "Inside Sankaku / 411 / Honeyhole",
+		"description": "The most powerful leg lock position. Attacker's legs form a triangle around opponent's leg. Also called 411, honeyhole, or saddle. Primary attack: inside heel hook.",
+		"category": "leg_lock",
+		"gi_nogi": "universal",
+		"dominance": "dominant"
+	},
+	{
+		"id": "outside_ashi",
+		"name": "Outside Ashi Garami",
+		"description": "Leg entanglement where attacker controls opponent's leg from the outside. Less controlling than inside sankaku but still threatens heel hooks and toe holds. Can be upgraded.",
+		"category": "leg_lock",
+		"gi_nogi": "universal",
+		"dominance": "position_dependent"
+	},
+	{
+		"id": "standard_ashi",
+		"name": "Standard Ashi Garami",
+		"description": "The most fundamental leg lock position with outside foot on hip and inside hook behind knee. Legal at all belt levels with straight ankle lock. Can be upgraded to more powerful positions.",
+		"category": "leg_lock",
+		"gi_nogi": "universal",
+		"dominance": "position_dependent"
+	},
+	{
+		"id": "saddle",
+		"name": "Saddle / Cross Ashi",
+		"description": "Cross ashi configuration with crossed feet around opponent's leg. Slightly less secure than full inside sankaku but same attacks available. Often used interchangeably with inside sankaku.",
+		"category": "leg_lock",
+		"gi_nogi": "universal",
+		"dominance": "dominant"
+	},
+	{
+		"id": "truck",
+		"name": "Truck Position",
+		"description": "Attacker behind opponent with lockdown-style leg entanglement from behind. Threatens both back takes and leg locks simultaneously. Popularized by Eddie Bravo and 10th Planet.",
+		"category": "leg_lock",
+		"gi_nogi": "universal",
+		"dominance": "dominant"
+	},
+	{
+		"id": "scramble",
+		"name": "Scramble",
+		"description": "Chaotic transitional state where neither player has an established position. Both fight for dominance simultaneously. Resolves quickly into an established position.",
+		"category": "transitional",
+		"gi_nogi": "universal",
+		"dominance": "neutral"
+	}
 ]
