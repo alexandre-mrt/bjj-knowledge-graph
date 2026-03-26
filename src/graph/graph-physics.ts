@@ -164,7 +164,7 @@ export function applyForceLayout(state: GraphState): void {
 			"charge",
 			d3.forceManyBody<GraphNode>().strength(CHARGE_STRENGTH).distanceMax(CHARGE_DISTANCE_MAX),
 		)
-		.force("center", d3.forceCenter(width, height).strength(CENTER_STRENGTH))
+		.force("center", d3.forceCenter(width / 2, height / 2).strength(CENTER_STRENGTH))
 		.force("cluster", forceCluster(clusterCenters, CLUSTER_STRENGTH))
 		.alpha(0.8)
 		.restart();
