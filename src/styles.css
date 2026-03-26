@@ -1,0 +1,85 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	background: #1a1a2e;
+	color: #e0e0e0;
+	font-family: system-ui, -apple-system, sans-serif;
+	overflow: hidden;
+}
+
+#graph-container {
+	width: 100vw;
+	height: 100vh;
+}
+
+#toolbar {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	height: 48px;
+	background: #16213e;
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 0 16px;
+	z-index: 10;
+	border-bottom: 1px solid #0f3460;
+}
+
+#toolbar input {
+	background: #1a1a2e;
+	border: 1px solid #0f3460;
+	color: #e0e0e0;
+	padding: 6px 12px;
+	border-radius: 4px;
+	font-size: 14px;
+	width: 240px;
+}
+
+#toolbar button {
+	background: #0f3460;
+	border: none;
+	color: #e0e0e0;
+	padding: 6px 14px;
+	border-radius: 4px;
+	cursor: pointer;
+	font-size: 13px;
+}
+
+#toolbar button:hover {
+	background: #1a4a8a;
+}
+
+#sidebar {
+	position: fixed;
+	top: 0;
+	right: 0;
+	width: 360px;
+	height: 100vh;
+	background: #16213e;
+	border-left: 1px solid #0f3460;
+	padding: 16px;
+	z-index: 20;
+	overflow-y: auto;
+	transition: transform 0.2s ease;
+}
+
+#sidebar.hidden {
+	transform: translateX(100%);
+}
+
+#sidebar-close {
+	position: absolute;
+	top: 12px;
+	right: 12px;
+	background: none;
+	border: none;
+	color: #e0e0e0;
+	font-size: 24px;
+	cursor: pointer;
+}
