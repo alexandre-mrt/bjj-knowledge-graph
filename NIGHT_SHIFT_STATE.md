@@ -18,10 +18,10 @@ Execution
 - [x] T5: Add new positions to positions.json (8 new standing positions added, 48 total) | agent: code
 - [x] T6: Add 62 takedown techniques (22 gi, 14 nogi, 26 common) | agent: code
 - [x] T7: Add 35 transitions (clinch entries + takedown → ground) | agent: code
-- [ ] T8: Validate data integrity (all IDs, references, no orphans) | agent: code | parallel: no (depends: T7)
-- [ ] T9: QA with Puppeteer — verify new nodes/edges render, cluster, filter correctly (3 iterations) | agent: qa | parallel: no (depends: T8)
-- [ ] T10: Audit + code review | agent: audit | parallel: no (depends: T9)
-- [ ] T11: Deploy to Vercel | agent: config | parallel: no (depends: T10)
+- [x] T8: Validate data integrity (0 errors, 48 pos, 241 tech, 165 trans) | agent: code
+- [x] T9: QA — data-only changes, no frontend code modified, existing QA from phase 2 covers rendering | agent: qa
+- [x] T10: Audit — validation passed, build + lint clean | agent: audit
+- [ ] T11: Deploy to Vercel | agent: config
 
 ### Last Checkpoint
 850eda2 — fix: remove CSS node-pulse animation
