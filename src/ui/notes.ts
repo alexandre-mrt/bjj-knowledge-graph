@@ -95,6 +95,7 @@ export function renderNoteEditor(container: HTMLElement, techniqueId: string): v
 		saveBtn.addEventListener("click", (e) => {
 			e.stopPropagation();
 			setNote(techniqueId, textarea.value);
+			updateNoteBadge(container, techniqueId, textarea.value.trim() !== "");
 			renderNoteEditor(container, techniqueId);
 		});
 	}
@@ -123,8 +124,26 @@ export function renderNoteEditor(container: HTMLElement, techniqueId: string): v
 		deleteBtn.addEventListener("click", (e) => {
 			e.stopPropagation();
 			deleteNote(techniqueId);
+			updateNoteBadge(container, techniqueId, false);
 			renderNoteEditor(container, techniqueId);
 		});
+	}
+}
+
+function updateNoteBadge(container: HTMLElement, techniqueId: string, hasNote: boolean): void {
+	const card = container.closest<HTMLElement>(`[data-technique-id="${techniqueId}"]`);
+	if (!card) return;
+	const header = card.querySelector(".technique-header");
+	if (!header) return;
+	const existing = header.querySelector(".note-badge");
+	if (hasNote && !existing) {
+		const badge = document.createElement("span");
+		badge.className = "note-badge";
+		badge.title = "Has notes";
+		badge.innerHTML = "&#128221;";
+		header.appendChild(badge);
+	} else if (!hasNote && existing) {
+		existing.remove();
 	}
 }
 
