@@ -47,17 +47,33 @@ const TYPE_ORDER: TechniqueType[] = [
 
 let currentData: GraphData | null = null;
 let onTechniqueClick: ((techniqueId: string) => void) | null = null;
+let onPositionNavigate: ((positionId: string) => void) | null = null;
+let currentPositionId: string | null = null;
 
 export function initSidebar(
 	data: GraphData,
 	techClickHandler?: (techniqueId: string) => void,
+	positionNavigateHandler?: (positionId: string) => void,
 ): void {
 	currentData = data;
 	onTechniqueClick = techClickHandler ?? null;
+	onPositionNavigate = positionNavigateHandler ?? null;
 
 	const closeBtn = document.getElementById("sidebar-close");
 	if (closeBtn) {
 		closeBtn.addEventListener("click", closeSidebar);
+	}
+
+	// Delegated click handler for technique links
+	const content = document.getElementById("sidebar-content");
+	if (content) {
+		content.addEventListener("click", (event) => {
+			const link = (event.target as HTMLElement).closest<HTMLAnchorElement>(".technique-link");
+			if (!link) return;
+			event.preventDefault();
+			event.stopPropagation();
+			handleTechniqueLinkClick(link);
+		});
 	}
 
 	// Click outside to close (including SVG background)
@@ -84,6 +100,7 @@ export function openSidebar(positionId: string): void {
 	const position = currentData.positions.find((p) => p.id === positionId);
 	if (!position) return;
 
+	currentPositionId = positionId;
 	const techniques = currentData.techniques.filter((t) => t.fromPosition === positionId);
 	const sidebar = document.getElementById("sidebar");
 	const content = document.getElementById("sidebar-content");
@@ -236,23 +253,13 @@ function toggleTechniqueDetails(card: HTMLElement, tech: Technique): void {
 		let detailsHTML = buildVideoPlayer(tech);
 
 		if (tech.counters && tech.counters.length > 0) {
-			const counterNames = tech.counters
-				.map((cid) => {
-					const ct = currentData?.techniques.find((t) => t.id === cid);
-					return escapeHtml(ct ? ct.name : cid);
-				})
-				.join(", ");
-			detailsHTML += `<p class="detail-item"><strong>Counters:</strong> ${counterNames}</p>`;
+			const counterLinks = tech.counters.map((cid) => buildTechniqueLink(cid)).join(", ");
+			detailsHTML += `<p class="detail-item"><strong>Counters:</strong> ${counterLinks}</p>`;
 		}
 
 		if (tech.attackChains && tech.attackChains.length > 0) {
-			const chainNames = tech.attackChains
-				.map((cid) => {
-					const ct = currentData?.techniques.find((t) => t.id === cid);
-					return escapeHtml(ct ? ct.name : cid);
-				})
-				.join(" → ");
-			detailsHTML += `<p class="detail-item"><strong>Attack chain:</strong> ${chainNames}</p>`;
+			const chainLinks = tech.attackChains.map((cid) => buildTechniqueLink(cid)).join(" &rarr; ");
+			detailsHTML += `<p class="detail-item"><strong>Attack chain:</strong> ${chainLinks}</p>`;
 
 			if (onTechniqueClick) {
 				detailsHTML += `<button class="flow-chain-btn">Show chain in flow mode</button>`;
@@ -282,6 +289,41 @@ function toggleTechniqueDetails(card: HTMLElement, tech: Technique): void {
 		if (notesEl) {
 			notesEl.innerHTML = "";
 		}
+	}
+}
+
+// === Technique link helpers ===
+
+function buildTechniqueLink(techniqueId: string): string {
+	const tech = currentData?.techniques.find((t) => t.id === techniqueId);
+	if (!tech) return escapeHtml(techniqueId);
+
+	return `<a class="technique-link" data-technique-id="${escapeHtml(tech.id)}" data-position-id="${escapeHtml(tech.fromPosition)}">${escapeHtml(tech.name)}</a>`;
+}
+
+function handleTechniqueLinkClick(link: HTMLAnchorElement): void {
+	const positionId = link.dataset.positionId;
+	const techniqueId = link.dataset.techniqueId;
+	if (!positionId || !techniqueId) return;
+
+	if (positionId === currentPositionId) {
+		// Same position: scroll to the technique card and flash it
+		const card = document.querySelector<HTMLElement>(
+			`.technique-card[data-technique-id="${CSS.escape(techniqueId)}"]`,
+		);
+		if (card) {
+			card.scrollIntoView({ behavior: "smooth", block: "center" });
+			card.classList.remove("flash-highlight");
+			// Force reflow to restart animation
+			void card.offsetWidth;
+			card.classList.add("flash-highlight");
+			card.addEventListener("animationend", () => card.classList.remove("flash-highlight"), {
+				once: true,
+			});
+		}
+	} else if (onPositionNavigate) {
+		// Different position: navigate the graph to that node
+		onPositionNavigate(positionId);
 	}
 }
 
