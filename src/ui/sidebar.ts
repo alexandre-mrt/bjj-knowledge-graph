@@ -1,22 +1,244 @@
-import type { Position } from "../data-loader";
+import type { GraphData, Position, Technique, TechniqueType } from "../types";
+import { THEME, TYPE_COLORS } from "../types";
+import { getNote, renderNoteEditor } from "./notes";
 
-export function openSidebar(position: Position): void {
+const DIFFICULTY_COLORS: Record<string, string> = {
+	beginner: "#22c55e",
+	intermediate: "#eab308",
+	advanced: "#ef4444",
+};
+
+const TYPE_ORDER: TechniqueType[] = [
+	"submission",
+	"sweep",
+	"escape",
+	"pass",
+	"takedown",
+	"transition",
+];
+
+let currentData: GraphData | null = null;
+let onTechniqueClick: ((techniqueId: string) => void) | null = null;
+
+export function initSidebar(
+	data: GraphData,
+	techClickHandler?: (techniqueId: string) => void,
+): void {
+	currentData = data;
+	onTechniqueClick = techClickHandler ?? null;
+
+	const closeBtn = document.getElementById("sidebar-close");
+	if (closeBtn) {
+		closeBtn.addEventListener("click", closeSidebar);
+	}
+
+	// Click outside to close
+	document.addEventListener("click", (event) => {
+		const sidebar = document.getElementById("sidebar");
+		const target = event.target as HTMLElement;
+		if (
+			sidebar &&
+			!sidebar.classList.contains("hidden") &&
+			!sidebar.contains(target) &&
+			!target.closest(".node-group") &&
+			!target.closest("#toolbar")
+		) {
+			closeSidebar();
+		}
+	});
+}
+
+export function openSidebar(positionId: string): void {
+	if (!currentData) return;
+
+	const position = currentData.positions.find((p) => p.id === positionId);
+	if (!position) return;
+
+	const techniques = currentData.techniques.filter((t) => t.fromPosition === positionId);
 	const sidebar = document.getElementById("sidebar");
 	const content = document.getElementById("sidebar-content");
 	if (!sidebar || !content) return;
 
-	content.innerHTML = `
-		<h2>${position.name}</h2>
-		<p>${position.description ?? "No description available."}</p>
-		<p><strong>Category:</strong> ${position.category}</p>
-		<p><strong>Gi:</strong> ${position.gi ? "Yes" : "No"} | <strong>No-Gi:</strong> ${position.noGi ? "Yes" : "No"}</p>
-	`;
-
+	content.innerHTML = buildSidebarHTML(position, techniques);
 	sidebar.classList.remove("hidden");
+
+	// Attach technique expand handlers
+	attachTechniqueHandlers(content, techniques);
 }
 
 export function closeSidebar(): void {
 	const sidebar = document.getElementById("sidebar");
 	if (!sidebar) return;
 	sidebar.classList.add("hidden");
+}
+
+function buildSidebarHTML(position: Position, techniques: Technique[]): string {
+	const giTag = position.gi && position.noGi ? "Universal" : position.gi ? "Gi" : "No-Gi";
+
+	let html = `
+		<div class="sidebar-header">
+			<h2 class="sidebar-title">${position.name}</h2>
+			<span class="category-badge" style="background:${getCategoryBg(position.category)}">${position.category}</span>
+		</div>
+		<p class="sidebar-desc">${position.description ?? "No description available."}</p>
+		<div class="sidebar-meta">
+			<span class="meta-tag">${giTag}</span>
+			${position.dominance ? `<span class="meta-tag dominance">${position.dominance}</span>` : ""}
+		</div>
+		<hr class="sidebar-divider" />
+		<h3 class="sidebar-section-title">Techniques (${techniques.length})</h3>
+	`;
+
+	// Group by type
+	const grouped = groupByType(techniques);
+
+	for (const type of TYPE_ORDER) {
+		const group = grouped.get(type);
+		if (!group || group.length === 0) continue;
+
+		const color = TYPE_COLORS[type] ?? THEME.textMuted;
+		html += `
+			<div class="technique-group">
+				<h4 class="technique-group-title" style="color:${color}">
+					${capitalize(type)}s (${group.length})
+				</h4>
+		`;
+
+		for (const tech of group) {
+			const hasNote = getNote(tech.id) !== null;
+			html += buildTechniqueCard(tech, hasNote);
+		}
+
+		html += "</div>";
+	}
+
+	return html;
+}
+
+function buildTechniqueCard(tech: Technique, hasNote: boolean): string {
+	const diffColor = DIFFICULTY_COLORS[tech.difficulty ?? ""] ?? THEME.textMuted;
+	const giTag = tech.gi && tech.noGi ? "Universal" : tech.gi ? "Gi" : "No-Gi";
+
+	return `
+		<div class="technique-card" data-technique-id="${tech.id}">
+			<div class="technique-header">
+				<span class="technique-name">${tech.name}</span>
+				${hasNote ? '<span class="note-badge" title="Has notes">&#128221;</span>' : ""}
+			</div>
+			<p class="technique-desc">${tech.description ?? ""}</p>
+			<div class="technique-tags">
+				${tech.difficulty ? `<span class="diff-badge" style="border-color:${diffColor};color:${diffColor}">${tech.difficulty}</span>` : ""}
+				<span class="gi-tag">${giTag}</span>
+				${tech.style ? `<span class="style-tag">${tech.style}</span>` : ""}
+				${tech.famousFor ? `<span class="famous-tag">${tech.famousFor}</span>` : ""}
+			</div>
+			<div class="technique-details hidden" data-details-for="${tech.id}"></div>
+			<div class="technique-notes" data-notes-for="${tech.id}"></div>
+		</div>
+	`;
+}
+
+function attachTechniqueHandlers(container: HTMLElement, techniques: Technique[]): void {
+	const cards = container.querySelectorAll<HTMLElement>(".technique-card");
+
+	for (const card of cards) {
+		const techId = card.dataset.techniqueId;
+		if (!techId) continue;
+
+		const tech = techniques.find((t) => t.id === techId);
+		if (!tech) continue;
+
+		card.addEventListener("click", (e) => {
+			e.stopPropagation();
+			toggleTechniqueDetails(card, tech);
+		});
+	}
+}
+
+function toggleTechniqueDetails(card: HTMLElement, tech: Technique): void {
+	const detailsEl = card.querySelector<HTMLElement>(`[data-details-for="${tech.id}"]`);
+	const notesEl = card.querySelector<HTMLElement>(`[data-notes-for="${tech.id}"]`);
+	if (!detailsEl) return;
+
+	const isHidden = detailsEl.classList.contains("hidden");
+
+	if (isHidden) {
+		// Build details content
+		let detailsHTML = "";
+
+		if (tech.counters && tech.counters.length > 0) {
+			const counterNames = tech.counters
+				.map((cid) => {
+					const ct = currentData?.techniques.find((t) => t.id === cid);
+					return ct ? ct.name : cid;
+				})
+				.join(", ");
+			detailsHTML += `<p class="detail-item"><strong>Counters:</strong> ${counterNames}</p>`;
+		}
+
+		if (tech.attackChains && tech.attackChains.length > 0) {
+			const chainNames = tech.attackChains
+				.map((cid) => {
+					const ct = currentData?.techniques.find((t) => t.id === cid);
+					return ct ? ct.name : cid;
+				})
+				.join(" → ");
+			detailsHTML += `<p class="detail-item"><strong>Attack chain:</strong> ${chainNames}</p>`;
+
+			if (onTechniqueClick) {
+				detailsHTML += `<button class="flow-chain-btn" data-chain='${JSON.stringify(tech.attackChains)}'>Show chain in flow mode</button>`;
+			}
+		}
+
+		detailsEl.innerHTML = detailsHTML;
+		detailsEl.classList.remove("hidden");
+
+		// Render notes section
+		if (notesEl) {
+			renderNoteEditor(notesEl, tech.id);
+		}
+
+		// Attach flow chain button
+		const chainBtn = detailsEl.querySelector<HTMLElement>(".flow-chain-btn");
+		if (chainBtn && onTechniqueClick) {
+			const handler = onTechniqueClick;
+			chainBtn.addEventListener("click", (e) => {
+				e.stopPropagation();
+				handler(tech.id);
+			});
+		}
+	} else {
+		detailsEl.classList.add("hidden");
+		detailsEl.innerHTML = "";
+		if (notesEl) {
+			notesEl.innerHTML = "";
+		}
+	}
+}
+
+// === Helpers ===
+
+function groupByType(techniques: Technique[]): Map<TechniqueType, Technique[]> {
+	const map = new Map<TechniqueType, Technique[]>();
+	for (const tech of techniques) {
+		const existing = map.get(tech.type) ?? [];
+		existing.push(tech);
+		map.set(tech.type, existing);
+	}
+	return map;
+}
+
+function capitalize(s: string): string {
+	return s.charAt(0).toUpperCase() + s.slice(1);
+}
+
+function getCategoryBg(category: string): string {
+	const colors: Record<string, string> = {
+		standing: "rgba(255,255,255,0.2)",
+		top: "rgba(245,158,11,0.3)",
+		bottom: "rgba(6,182,212,0.3)",
+		leg_lock: "rgba(239,68,68,0.3)",
+		transitional: "rgba(156,163,175,0.3)",
+	};
+	return colors[category] ?? colors.transitional;
 }

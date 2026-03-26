@@ -1,12 +1,21 @@
-import * as d3 from "d3";
 import { loadGraphData } from "./data-loader";
-import { initGraph } from "./graph";
+import {
+	applyFilters,
+	getCurrentLayout,
+	highlightChain,
+	highlightNode,
+	initGraph,
+	resetHighlights,
+	switchLayout,
+} from "./graph";
 import { initFilters } from "./ui/filters";
+import { activateChainFromTechnique, initFlowMode } from "./ui/flow-mode";
+import { initLegend } from "./ui/legend";
+import { initMinimap } from "./ui/minimap";
 import { initSearch } from "./ui/search";
+import { closeSidebar, initSidebar, openSidebar } from "./ui/sidebar";
 
 async function init(): Promise<void> {
-	console.log(`BJJ Knowledge Graph — D3 v${d3.version}`);
-
 	const data = await loadGraphData();
 
 	const container = document.getElementById("graph-container");
@@ -14,11 +23,70 @@ async function init(): Promise<void> {
 		throw new Error("Missing #graph-container element");
 	}
 
-	initGraph(container, data);
-	initFilters();
-	initSearch(data);
+	// Init graph with node click handler
+	initGraph(container, data, (nodeId) => {
+		openSidebar(nodeId);
+		highlightNode(nodeId);
+	});
 
-	console.log("App initialized");
+	// Init sidebar with technique-to-flow handler
+	initSidebar(data, (techniqueId) => {
+		closeSidebar();
+		activateChainFromTechnique(techniqueId);
+	});
+
+	// Init filters
+	initFilters((filters) => {
+		applyFilters(filters);
+	});
+
+	// Init search
+	initSearch(data, (id, kind) => {
+		if (!id) {
+			resetHighlights();
+			return;
+		}
+
+		if (kind === "position") {
+			highlightNode(id);
+			openSidebar(id);
+		} else {
+			// Find the position for this technique
+			const tech = data.techniques.find((t) => t.id === id);
+			if (tech) {
+				highlightNode(tech.fromPosition);
+				openSidebar(tech.fromPosition);
+			}
+		}
+	});
+
+	// Init flow mode
+	initFlowMode(
+		data,
+		(nodeIds, linkIds) => {
+			highlightChain(nodeIds, linkIds);
+		},
+		() => {
+			resetHighlights();
+		},
+	);
+
+	// Layout toggle
+	const layoutBtn = document.getElementById("layout-toggle");
+	if (layoutBtn) {
+		layoutBtn.addEventListener("click", () => {
+			const current = getCurrentLayout();
+			const next = current === "force" ? "hierarchical" : "force";
+			switchLayout(next);
+			layoutBtn.textContent = next === "force" ? "Force Layout" : "Hierarchy Layout";
+		});
+	}
+
+	// Init legend and minimap
+	initLegend();
+	initMinimap();
+
+	console.log("BJJ Knowledge Graph initialized");
 }
 
 init().catch((err) => console.error("Failed to initialize:", err));

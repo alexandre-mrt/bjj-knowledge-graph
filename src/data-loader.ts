@@ -1,36 +1,102 @@
-export interface Position {
+import type { GraphData, Position, Technique, Transition } from "./types";
+
+// === Raw JSON types (snake_case from data files) ===
+
+interface RawPosition {
 	id: string;
 	name: string;
 	category: string;
 	description?: string;
-	gi: boolean;
-	noGi: boolean;
+	gi_nogi: string;
+	dominance?: string;
 }
 
-export interface Technique {
+interface RawTechnique {
 	id: string;
 	name: string;
-	type: "submission" | "sweep" | "escape" | "pass" | "takedown" | "transition";
-	fromPosition: string;
-	toPosition?: string;
+	type: string;
+	from_position: string;
+	to_position?: string | null;
 	description?: string;
-	practitioners?: string[];
-	gi: boolean;
-	noGi: boolean;
+	gi_nogi: string;
+	difficulty?: string;
+	style?: string;
+	counters?: string[];
+	famous_for?: string;
+	video_keywords?: string;
+	attack_chains?: string[];
 }
 
-export interface Transition {
+interface RawTransition {
 	id: string;
-	from: string;
-	to: string;
-	techniques: string[];
+	from_position: string;
+	to_position: string;
+	technique_ids: string[];
+	primary_type?: string;
+	gi_nogi?: string;
+	bidirectional?: boolean;
 }
 
-export interface GraphData {
-	positions: Position[];
-	techniques: Technique[];
-	transitions: Transition[];
+// === Mappers ===
+
+function giNogiFlags(value: string): { gi: boolean; noGi: boolean } {
+	switch (value) {
+		case "gi_only":
+			return { gi: true, noGi: false };
+		case "nogi_only":
+			return { gi: false, noGi: true };
+		default:
+			return { gi: true, noGi: true };
+	}
 }
+
+function mapPosition(raw: RawPosition): Position {
+	const flags = giNogiFlags(raw.gi_nogi);
+	return {
+		id: raw.id,
+		name: raw.name,
+		category: raw.category as Position["category"],
+		description: raw.description,
+		gi: flags.gi,
+		noGi: flags.noGi,
+		dominance: raw.dominance,
+	};
+}
+
+function mapTechnique(raw: RawTechnique): Technique {
+	const flags = giNogiFlags(raw.gi_nogi);
+	return {
+		id: raw.id,
+		name: raw.name,
+		type: raw.type as Technique["type"],
+		fromPosition: raw.from_position,
+		toPosition: raw.to_position ?? undefined,
+		description: raw.description,
+		famousFor: raw.famous_for,
+		gi: flags.gi,
+		noGi: flags.noGi,
+		difficulty: raw.difficulty,
+		style: raw.style,
+		counters: raw.counters,
+		attackChains: raw.attack_chains,
+		videoKeywords: raw.video_keywords,
+		giNogi: raw.gi_nogi,
+	};
+}
+
+function mapTransition(raw: RawTransition): Transition {
+	return {
+		id: raw.id,
+		from: raw.from_position,
+		to: raw.to_position,
+		techniqueIds: raw.technique_ids,
+		primaryType: raw.primary_type,
+		giNogi: raw.gi_nogi,
+		bidirectional: raw.bidirectional,
+	};
+}
+
+// === Loader ===
 
 async function fetchJson<T>(path: string): Promise<T> {
 	const response = await fetch(path);
@@ -41,11 +107,21 @@ async function fetchJson<T>(path: string): Promise<T> {
 }
 
 export async function loadGraphData(): Promise<GraphData> {
-	const [positions, techniques, transitions] = await Promise.all([
-		fetchJson<Position[]>("/positions.json").catch(() => [] as Position[]),
-		fetchJson<Technique[]>("/techniques.json").catch(() => [] as Technique[]),
-		fetchJson<Transition[]>("/transitions.json").catch(() => [] as Transition[]),
+	const [rawPositions, rawTechGi, rawTechNogi, rawTechCommon, rawTransitions] = await Promise.all([
+		fetchJson<RawPosition[]>("/positions.json"),
+		fetchJson<RawTechnique[]>("/techniques-gi.json"),
+		fetchJson<RawTechnique[]>("/techniques-nogi.json"),
+		fetchJson<RawTechnique[]>("/techniques-common.json"),
+		fetchJson<RawTransition[]>("/transitions.json"),
 	]);
+
+	const positions = rawPositions.map(mapPosition);
+	const techniques = [
+		...rawTechGi.map(mapTechnique),
+		...rawTechNogi.map(mapTechnique),
+		...rawTechCommon.map(mapTechnique),
+	];
+	const transitions = rawTransitions.map(mapTransition);
 
 	console.log(
 		`Loaded: ${positions.length} positions, ${techniques.length} techniques, ${transitions.length} transitions`,
