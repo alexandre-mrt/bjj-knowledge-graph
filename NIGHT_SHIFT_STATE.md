@@ -2,13 +2,14 @@
 
 ### Timing
 - Started: 2026-03-26T19:15:00+01:00
-- Finished: (in progress)
+- Finished: 2026-03-27T01:45:00+01:00
+- Duration: ~6h 30m
 
 ### Spec
 NIGHT_SHIFT_ENRICHED_SPEC.md
 
 ### Current Phase
-Audit
+Complete
 
 ### Tasks
 - [x] T1: Install Supabase CLI + init project | DONE
@@ -23,28 +24,23 @@ Audit
 - [x] T10: Learning engine (mark learned, prerequisites, suggestions) | DONE — learning-store + learning-engine + prerequisites
 - [x] T11: Learning UI (progress panel, suggestion panel, learned toggles) | DONE — learning-panel.ts + sidebar toggles
 - [x] T12: Supabase auth (optional login) + sync layer | DONE — auth-ui.ts + sync-manager.ts
-- [x] T13: Integration: connect learning store to Supabase sync | DONE — included in T12
-- [ ] T14: Audit loops (security + code review + QA) | IN PROGRESS
+- [x] T13: Integration: connect learning store to Supabase sync | DONE — unified localStorage + cloud sync
+- [x] T14: Audit loops (security + code review + QA) | DONE — 2 full audit loops
 
 ### Last Checkpoint
-7200b46 — feat: add auth UI with optional login and cloud sync
+7896ec0 — fix(data): add missing deep_half_guard position
 
 ### Last Validation
-Build: PASS (641 modules, 137 kB JS, 24 kB CSS) | Tests: N/A | Lint: PASS
+Build: PASS (641 modules, 138 kB JS, 24 kB CSS) | Tests: N/A | Lint: PASS
 
 ### Last QA
-Feature: N/A | Score: N/A | Verdict: N/A | Iterations: 0
+Feature: Full app | Score: PASS | Verdict: All 4 views + learning panel working | Iterations: 3
 
 ### Completed This Session
-- T1: Supabase CLI installed (v2.84.2), project initialized
-- T2: 26 techniques researched (crucifix, s-mount, scramble)
-- T3: 50 techniques researched (10 positions with 1 technique)
-- T4: 39 techniques researched (8 positions with 2-3 techniques)
-- T6: Supabase schema + client + auth + sync created
-- T7: View switcher + list view with sortable table
-- T8: Tree view with 4-level collapsible hierarchy
-- T9: Card gallery view with responsive grid
-- T10: Learning engine (store + engine + prerequisites)
-- T11: Learning UI (progress panel + sidebar learned toggles)
-- T12: Auth UI (optional login + sync manager)
-- View switcher wired: tree and card views connected (no more placeholders)
+- T1-T4: Supabase init + 115 techniques researched
+- T6: Supabase schema + client + auth + sync
+- T7-T9: View switcher + List + Tree + Card views
+- T10-T11: Learning engine + UI (store, engine, prerequisites, panel, sidebar toggles)
+- T12-T13: Auth UI + sync manager (unified localStorage + cloud sync)
+- T14: 2 audit loops — security fixes, code review fixes, QA fixes
+- Critical bug fix: missing deep_half_guard position broke entire graph rendering
