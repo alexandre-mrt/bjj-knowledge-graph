@@ -50,7 +50,11 @@ export function switchView(viewName: ViewName): void {
 
 	switch (viewName) {
 		case "graph":
-			renderGraphView(container);
+			try {
+				renderGraphView(container);
+			} catch (e) {
+				console.error("Graph render failed:", e);
+			}
 			break;
 		case "list":
 			renderListViewWrapper(container);
