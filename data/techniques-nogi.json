@@ -922,7 +922,7 @@
 		"famous_for": "Vlad Koulikov",
 		"video_keywords": "russian tie snap down no-gi BJJ",
 		"attack_chains": ["high_elbow_guillotine", "front_headlock_go_behind", "darce_choke"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=pTbiUDyFDQE"
 	},
 	{
 		"id": "russian_tie_go_behind",
@@ -938,7 +938,7 @@
 		"famous_for": "Vlad Koulikov",
 		"video_keywords": "russian tie go behind back take no-gi",
 		"attack_chains": ["body_lock_takedown", "mat_return"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=s_-YrNG94t4"
 	},
 	{
 		"id": "russian_tie_to_single",
@@ -954,7 +954,7 @@
 		"famous_for": "Vlad Koulikov",
 		"video_keywords": "russian tie single leg takedown no-gi",
 		"attack_chains": ["double_leg_finish", "ankle_pick"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=-BcOLgsS-lM"
 	},
 	{
 		"id": "body_lock_takedown_nogi",
@@ -970,7 +970,7 @@
 		"famous_for": "Gordon Ryan",
 		"video_keywords": "body lock takedown Gordon Ryan system no-gi",
 		"attack_chains": ["body_lock_pass", "body_lock_to_back"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=AigpFh-yDkk"
 	},
 	{
 		"id": "snap_down_nogi",
@@ -991,7 +991,7 @@
 			"anaconda_choke",
 			"front_headlock_go_behind"
 		],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=zGngLeJz-UY"
 	},
 	{
 		"id": "front_headlock_go_behind",
@@ -1023,7 +1023,7 @@
 		"famous_for": "Marcelo Garcia",
 		"video_keywords": "arm drag single leg Marcelo Garcia ADCC",
 		"attack_chains": ["arm_drag_standing", "single_leg_finish_to_side_control", "ankle_pick"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=eFRDsBeHfr4"
 	},
 	{
 		"id": "duck_under",
@@ -1071,7 +1071,7 @@
 		"famous_for": "Ryan Hall",
 		"video_keywords": "imanari roll heel hook no-gi ADCC",
 		"attack_chains": ["inside_heel_hook", "outside_heel_hook", "kneebar"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=iByvUzTk4Ko"
 	},
 	{
 		"id": "mat_return",
@@ -1087,7 +1087,7 @@
 		"famous_for": "Gordon Ryan",
 		"video_keywords": "mat return rear body lock back take no-gi",
 		"attack_chains": ["rnc", "body_triangle_squeeze"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=KgdKjHONiWU"
 	},
 	{
 		"id": "underhook_to_body_lock",
@@ -1103,7 +1103,7 @@
 		"famous_for": "Gordon Ryan",
 		"video_keywords": "underhook body lock transition no-gi clinch",
 		"attack_chains": ["body_lock_takedown_nogi", "body_lock_to_back"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=V4cxh_H7x6o"
 	},
 	{
 		"id": "russian_tie_roll",
@@ -1119,7 +1119,7 @@
 		"famous_for": "Vlad Koulikov",
 		"video_keywords": "russian tie roll no-gi takedown",
 		"attack_chains": ["inside_heel_hook", "single_leg_finish_to_side_control"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=f75R8BLVIhw"
 	},
 	{
 		"id": "flying_triangle_entry",
@@ -1135,7 +1135,7 @@
 		"famous_for": "Ryan Hall",
 		"video_keywords": "flying triangle entry BJJ no-gi submission",
 		"attack_chains": ["armbar_from_guard", "omoplata"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=astW1NvfOzI"
 	},
 	{
 		"id": "seated_guard_pull",
@@ -1151,7 +1151,7 @@
 		"famous_for": "Gordon Ryan",
 		"video_keywords": "seated guard pull butt scoot nogi Gordon Ryan",
 		"attack_chains": ["butterfly_hook_sweep", "arm_drag_to_back", "slx_sweep"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=SIe3OnvXGz4"
 	},
 	{
 		"id": "guard_pull_to_leg_entangle",
@@ -1167,7 +1167,7 @@
 		"famous_for": "Craig Jones",
 		"video_keywords": "guard pull leg entanglement ashi garami Craig Jones nogi",
 		"attack_chains": ["inside_heel_hook", "slx_sweep", "slx_to_ashi_hierarchy"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=AjzkgEu56iM"
 	},
 	{
 		"id": "guard_pull_to_k_guard",
@@ -1183,7 +1183,7 @@
 		"famous_for": "Lachlan Giles",
 		"video_keywords": "guard pull K guard Lachlan Giles nogi entry",
 		"attack_chains": ["k_guard_to_fifty_fifty", "inside_heel_hook", "slx_sweep"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=-0BnL1xQRT8"
 	},
 	{
 		"id": "crucifix_neck_crank",
@@ -1215,7 +1215,7 @@
 		"famous_for": "Milton Vieira",
 		"video_keywords": "scramble anaconda choke nogi Milton Vieira",
 		"attack_chains": ["scramble_darce_choke"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=OWVMvV4gmIo"
 	},
 	{
 		"id": "scramble_darce_choke",
@@ -1231,7 +1231,7 @@
 		"famous_for": "Joe D'Arce",
 		"video_keywords": "scramble darce choke nogi Joe D'Arce",
 		"attack_chains": ["scramble_anaconda_choke"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=pnTyJySBBYA"
 	},
 	{
 		"id": "scramble_leg_lock_entry",
@@ -1279,7 +1279,7 @@
 		"famous_for": null,
 		"video_keywords": "back clinch lift and return takedown wrestling MMA",
 		"attack_chains": [],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=yhj0c_7QZOA"
 	},
 	{
 		"id": "bt_short_choke",
@@ -1311,7 +1311,7 @@
 		"famous_for": null,
 		"video_keywords": "rear triangle body triangle back control nogi",
 		"attack_chains": ["bt_rnc_body_triangle", "bt_armbar_body_triangle"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=-7CBjfVMgPo"
 	},
 	{
 		"id": "outside_ashi_kneebar",
@@ -1327,7 +1327,7 @@
 		"famous_for": null,
 		"video_keywords": "outside ashi kneebar leg lock Danaher",
 		"attack_chains": ["outside_heel_hook", "outside_ashi_toe_hold"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=iByvUzTk4Ko"
 	},
 	{
 		"id": "outside_ashi_toe_hold",
@@ -1343,7 +1343,7 @@
 		"famous_for": null,
 		"video_keywords": "outside ashi toe hold leg lock",
 		"attack_chains": ["outside_heel_hook", "outside_ashi_kneebar"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=DazX6FHV14I"
 	},
 	{
 		"id": "outside_ashi_to_saddle",
@@ -1359,7 +1359,7 @@
 		"famous_for": null,
 		"video_keywords": "outside ashi to saddle cross ashi transition leg lock",
 		"attack_chains": ["inside_heel_hook_saddle"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=K5XhO7o5QN0"
 	},
 	{
 		"id": "outside_ashi_to_5050",
@@ -1391,7 +1391,7 @@
 		"famous_for": null,
 		"video_keywords": "saddle kneebar cross ashi leg lock Danaher",
 		"attack_chains": ["inside_heel_hook_saddle", "saddle_toe_hold"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=dIt0EnHvHJA"
 	},
 	{
 		"id": "saddle_toe_hold",
@@ -1455,7 +1455,7 @@
 		"famous_for": "Marcelo Garcia",
 		"video_keywords": "front headlock high elbow guillotine nogi Marcelo Garcia",
 		"attack_chains": ["front_headlock_guillotine"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=XCiRr7TW2bk"
 	},
 	{
 		"id": "front_headlock_darce_choke",
@@ -1471,7 +1471,7 @@
 		"famous_for": null,
 		"video_keywords": "front headlock darce choke standing nogi",
 		"attack_chains": ["front_headlock_guillotine", "front_headlock_anaconda_choke"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=wtgggEGnMOo"
 	},
 	{
 		"id": "front_headlock_anaconda_choke",
@@ -1487,7 +1487,7 @@
 		"famous_for": null,
 		"video_keywords": "front headlock anaconda choke standing nogi",
 		"attack_chains": ["front_headlock_guillotine", "front_headlock_darce_choke"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=OWVMvV4gmIo"
 	},
 	{
 		"id": "ashi_to_inside_sankaku",
@@ -1503,7 +1503,7 @@
 		"famous_for": null,
 		"video_keywords": "ashi garami to inside sankaku 411 transition Danaher",
 		"attack_chains": ["inside_heel_hook"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=iByvUzTk4Ko"
 	},
 	{
 		"id": "ashi_to_outside_ashi",
@@ -1535,7 +1535,7 @@
 		"famous_for": null,
 		"video_keywords": "ashi garami kneebar leg lock Danaher",
 		"attack_chains": ["inside_heel_hook", "toe_hold"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=iByvUzTk4Ko"
 	},
 	{
 		"id": "inside_sankaku_toe_hold",
@@ -1599,7 +1599,7 @@
 		"famous_for": null,
 		"video_keywords": "inside sankaku escape boot leg lock defense",
 		"attack_chains": [],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=JbPGumWod1Y"
 	},
 	{
 		"id": "inside_sankaku_backside_5050",
@@ -1631,7 +1631,7 @@
 		"famous_for": "Eddie Bravo",
 		"video_keywords": "rubber guard triangle 10th Planet Eddie Bravo",
 		"attack_chains": ["rubber_guard_omoplata"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=RJ7Iutti8cY"
 	},
 	{
 		"id": "rubber_guard_omoplata",
@@ -1663,7 +1663,7 @@
 		"famous_for": "Eddie Bravo",
 		"video_keywords": "rubber guard dead orchard 10th Planet Eddie Bravo",
 		"attack_chains": ["rubber_guard_omoplata", "rubber_guard_triangle"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=9zIkHpp4c-8"
 	},
 	{
 		"id": "rubber_guard_crackhead_control",
@@ -1679,7 +1679,7 @@
 		"famous_for": "Eddie Bravo",
 		"video_keywords": "rubber guard crackhead control back take 10th Planet",
 		"attack_chains": ["rnc"],
-		"video_url": null
+		"video_url": "https://www.youtube.com/watch?v=f7wsG-nDdrI"
 	},
 	{
 		"id": "rubber_guard_kung_fu_move",
