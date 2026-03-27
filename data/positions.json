@@ -98,7 +98,7 @@
 	{
 		"id": "crucifix",
 		"name": "Crucifix",
-		"description": "Attacker controls both opponent's arms — one trapped between legs, the other by arms. Opens the neck for undefended chokes. Entered commonly from top turtle.",
+		"description": "Attacker controls both opponent's arms \u2014 one trapped between legs, the other by arms. Opens the neck for undefended chokes. Entered commonly from top turtle.",
 		"category": "top",
 		"gi_nogi": "universal",
 		"dominance": "dominant"
@@ -122,7 +122,7 @@
 	{
 		"id": "top_closed_guard",
 		"name": "Inside Closed Guard (Top)",
-		"description": "Top player inside opponent's closed guard with legs locked behind back. Disadvantageous — must break guard open to pass while maintaining posture against sweeps and submissions.",
+		"description": "Top player inside opponent's closed guard with legs locked behind back. Disadvantageous \u2014 must break guard open to pass while maintaining posture against sweeps and submissions.",
 		"category": "top",
 		"gi_nogi": "universal",
 		"dominance": "disadvantaged"
@@ -186,7 +186,7 @@
 	{
 		"id": "x_guard",
 		"name": "X-Guard",
-		"description": "Bottom player underneath opponent with legs forming an X shape — one foot on far hip, other on near thigh. Popularized by Marcelo Garcia. Extremely powerful sweeping position.",
+		"description": "Bottom player underneath opponent with legs forming an X shape \u2014 one foot on far hip, other on near thigh. Popularized by Marcelo Garcia. Extremely powerful sweeping position.",
 		"category": "bottom",
 		"gi_nogi": "universal",
 		"dominance": "neutral"
@@ -266,7 +266,7 @@
 	{
 		"id": "bottom_turtle",
 		"name": "Turtle (Defensive)",
-		"description": "Defensive position on hands and knees with elbows tucked, chin down. Used as a shell when guard is passed. Must escape quickly — not a position to stay in.",
+		"description": "Defensive position on hands and knees with elbows tucked, chin down. Used as a shell when guard is passed. Must escape quickly \u2014 not a position to stay in.",
 		"category": "bottom",
 		"gi_nogi": "universal",
 		"dominance": "disadvantaged"
@@ -381,6 +381,14 @@
 		"description": "Transitional state between standing and guard where the practitioner actively sits to establish a guard position. The most common BJJ-specific way to initiate ground fighting, bypassing the takedown exchange entirely.",
 		"category": "transitional",
 		"gi_nogi": "universal",
+		"dominance": "neutral"
+	},
+	{
+		"id": "deep_half_guard",
+		"name": "Deep Half Guard",
+		"category": "bottom",
+		"description": "A variation of half guard where the bottom player underhooks deeply and gets underneath their opponent, often used for sweeps and back takes.",
+		"gi_nogi": "both",
 		"dominance": "neutral"
 	}
 ]
