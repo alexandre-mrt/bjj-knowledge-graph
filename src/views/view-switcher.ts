@@ -1,7 +1,9 @@
 import { applyFilters, initGraph } from "../graph";
 import type { ActiveFilters, GraphData, OnNodeClick } from "../types";
 import { renderMobileLearningView } from "../ui/mobile/learning-mobile";
-import { renderCardView } from "./card-view";
+import { enableCardViewSwipe, enableLongPressLearn } from "../ui/mobile/gesture-integration";
+import { isTouchDevice } from "../utils/mobile";
+import { CATEGORY_ORDER, type CategoryTab, renderCardView } from "./card-view";
 import { renderListView } from "./list-view";
 import { renderMobileCardView } from "./mobile-card-view";
 import { renderMobileListView } from "./mobile-list-view";
@@ -22,6 +24,8 @@ let activeView: ViewName = "graph";
 let storedData: GraphData | null = null;
 let storedCallbacks: ViewSwitcherCallbacks | null = null;
 let mobileMode = false;
+let activeCategory: CategoryTab = null;
+let gestureCleanup: (() => void) | null = null;
 
 // === Public API ===
 
@@ -48,6 +52,9 @@ export function setMobileMode(enabled: boolean): void {
 export function switchView(viewName: ViewName): void {
 	if (!storedData || !storedCallbacks) return;
 
+	// Clean up previous gesture handlers
+	cleanupGestures();
+
 	// Graph view is not available on mobile -- redirect to cards
 	const resolvedView = mobileMode && viewName === "graph" ? "cards" : viewName;
 
@@ -57,6 +64,11 @@ export function switchView(viewName: ViewName): void {
 	activeView = finalView;
 	updateViewButtons(finalView);
 	updateGraphControlsVisibility(finalView);
+
+	// Reset category when leaving cards view
+	if (finalView !== "cards") {
+		activeCategory = null;
+	}
 
 	const container = document.getElementById("graph-container");
 	if (!container) return;
@@ -224,10 +236,77 @@ function renderTreeViewWrapper(container: HTMLElement): void {
 function renderCardViewWrapper(container: HTMLElement): void {
 	if (!storedData || !storedCallbacks) return;
 
+	const data = storedData;
 	const filters = storedCallbacks.getActiveFilters();
-	renderCardView(container, storedData, filters, (positionId) => {
-		storedCallbacks?.onNodeClick(positionId);
-	});
+
+	renderCardView(
+		container,
+		data,
+		filters,
+		(positionId) => {
+			storedCallbacks?.onNodeClick(positionId);
+		},
+		{
+			activeCategory,
+			onCategoryChange: (category) => {
+				activeCategory = category;
+				cleanupGestures();
+				container.innerHTML = "";
+				renderCardViewWrapper(container);
+			},
+		},
+	);
+
+	// Attach gesture handlers on touch devices (desktop card view with touch)
+	if (isTouchDevice()) {
+		const cleanups: Array<() => void> = [];
+
+		cleanups.push(
+			enableCardViewSwipe(container, (direction) => {
+				activeCategory = getAdjacentCategory(activeCategory, direction);
+				cleanupGestures();
+				container.innerHTML = "";
+				renderCardViewWrapper(container);
+				scrollActiveTabIntoView(container);
+			}),
+		);
+
+		cleanups.push(enableLongPressLearn(container, data));
+
+		gestureCleanup = () => {
+			for (const fn of cleanups) fn();
+		};
+	}
+}
+
+// === Gesture helpers ===
+
+function cleanupGestures(): void {
+	if (gestureCleanup) {
+		gestureCleanup();
+		gestureCleanup = null;
+	}
+}
+
+/** All tab options: null (All), then each category in order */
+const TAB_ORDER: readonly CategoryTab[] = [null, ...CATEGORY_ORDER];
+
+function getAdjacentCategory(current: CategoryTab, direction: "next" | "prev"): CategoryTab {
+	const currentIndex = TAB_ORDER.indexOf(current);
+	const idx = currentIndex === -1 ? 0 : currentIndex;
+
+	if (direction === "next") {
+		return TAB_ORDER[(idx + 1) % TAB_ORDER.length];
+	}
+	const prevIdx = idx - 1 < 0 ? TAB_ORDER.length - 1 : idx - 1;
+	return TAB_ORDER[prevIdx];
+}
+
+function scrollActiveTabIntoView(container: HTMLElement): void {
+	const activeTab = container.querySelector(".card-category-tab.active");
+	if (activeTab) {
+		activeTab.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
+	}
 }
 
 // === DOM helpers ===

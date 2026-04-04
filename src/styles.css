@@ -1910,49 +1910,58 @@ body {
 	}
 
 	.card-view {
-		padding: 60px 12px 12px;
+		padding: 12px 12px 12px;
 	}
 }
 
-/* === Mobile Responsive (<768px) === */
-@media (max-width: 767px) {
-	#toolbar {
-		display: none;
-	}
+/* Category tabs for card view */
+.card-category-tabs {
+	display: flex;
+	gap: 4px;
+	padding: 60px 12px 8px;
+	overflow-x: auto;
+	-webkit-overflow-scrolling: touch;
+	scrollbar-width: none;
+	white-space: nowrap;
+	background: var(--bg, #1a1a2e);
+	position: sticky;
+	top: 0;
+	z-index: 10;
+}
 
-	#sidebar {
-		display: none;
-	}
+.card-category-tabs::-webkit-scrollbar {
+	display: none;
+}
 
-	.view-switcher {
-		display: none;
-	}
+.card-category-tab {
+	background: transparent;
+	color: var(--text-muted, #8892b0);
+	border: none;
+	border-bottom: 2px solid transparent;
+	padding: 8px 14px;
+	font-size: 0.85rem;
+	font-weight: 600;
+	cursor: pointer;
+	transition: color 0.2s, border-bottom-color 0.2s;
+	white-space: nowrap;
+	flex-shrink: 0;
+}
 
-	#legend {
-		display: none;
-	}
+.card-category-tab:hover {
+	color: var(--text, #e0e0e0);
+}
 
-	#minimap {
-		display: none;
-	}
+.card-category-tab.active {
+	color: var(--text, #e0e0e0);
+	border-bottom-color: var(--accent, #e94560);
+}
 
-	#flow-panel {
-		display: none;
-	}
+/* When tabs are present, card-view no longer needs top padding */
+.card-category-tabs + .card-view {
+	padding-top: 12px;
+}
 
-	.graph-controls {
-		display: none;
-	}
-
-	body {
-		overflow: auto;
-		height: 100svh;
-	}
-
-	#graph-container {
-		position: relative;
-		width: 100%;
-		height: auto;
-		min-height: calc(100svh - 56px - env(safe-area-inset-bottom, 0px));
-	}
+/* Toast for gesture feedback */
+.gesture-toast {
+	pointer-events: none;
 }
