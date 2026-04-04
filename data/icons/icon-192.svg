@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <rect width="192" height="192" rx="32" fill="#1a1a2e"/>
+  <rect x="6" y="6" width="180" height="180" rx="28" fill="none" stroke="#e94560" stroke-width="4"/>
+  <!-- Stylized grappling figures forming a circle -->
+  <g transform="translate(96,96)">
+    <!-- Belt circle -->
+    <circle cx="0" cy="0" r="50" fill="none" stroke="#e94560" stroke-width="6" stroke-linecap="round"/>
+    <!-- Upper figure -->
+    <circle cx="-12" cy="-35" r="10" fill="#e94560"/>
+    <path d="M-12,-25 C-12,-10 -20,0 -30,10" stroke="#e94560" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M-12,-25 C-5,-15 5,-10 15,-5" stroke="#e94560" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <!-- Lower figure -->
+    <circle cx="12" cy="15" r="10" fill="#16213e"/>
+    <circle cx="12" cy="15" r="10" fill="none" stroke="#e94560" stroke-width="2"/>
+    <path d="M12,25 C12,35 20,40 30,42" stroke="#e94560" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M12,25 C5,35 -5,38 -15,38" stroke="#e94560" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <!-- Connection between figures (grappling grip) -->
+    <path d="M0,-15 C5,-5 8,0 8,8" stroke="#e94560" stroke-width="4" stroke-linecap="round" fill="none" stroke-dasharray="2,4"/>
+  </g>
+  <!-- BJJ text -->
+  <text x="96" y="168" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="22" fill="#e94560" letter-spacing="4">BJJ</text>
+</svg>
