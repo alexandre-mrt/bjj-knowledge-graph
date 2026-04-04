@@ -1,0 +1,122 @@
+/* === Bottom Navigation Bar (Mobile) === */
+
+.bottom-nav {
+	position: fixed;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	height: 56px;
+	padding-bottom: env(safe-area-inset-bottom, 0px);
+	background: var(--surface);
+	border-top: 1px solid var(--primary);
+	display: flex;
+	align-items: center;
+	justify-content: space-evenly;
+	z-index: 40;
+}
+
+/* Hide on desktop */
+@media (min-width: 768px) {
+	.bottom-nav {
+		display: none;
+	}
+}
+
+/* === Tab Button === */
+
+.bottom-nav-tab {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	min-width: 64px;
+	min-height: 48px;
+	padding: 4px 12px;
+	border: none;
+	background: transparent;
+	cursor: pointer;
+	position: relative;
+	-webkit-tap-highlight-color: transparent;
+	transition: color 0.2s ease;
+}
+
+/* Icon */
+.bottom-nav-tab .bottom-nav-icon {
+	width: 24px;
+	height: 24px;
+	color: var(--text-muted);
+	transition: color 0.2s ease;
+}
+
+/* Label */
+.bottom-nav-label {
+	font-size: 11px;
+	line-height: 1;
+	margin-top: 2px;
+	color: var(--text-muted);
+	transition: color 0.2s ease;
+}
+
+/* Active state */
+.bottom-nav-tab.active .bottom-nav-icon {
+	color: var(--accent);
+}
+
+.bottom-nav-tab.active .bottom-nav-label {
+	color: var(--accent);
+}
+
+/* Active indicator dot */
+.bottom-nav-tab.active::after {
+	content: "";
+	position: absolute;
+	bottom: 2px;
+	left: 50%;
+	transform: translateX(-50%);
+	width: 4px;
+	height: 4px;
+	border-radius: 50%;
+	background: var(--accent);
+}
+
+/* Press feedback */
+.bottom-nav-tab:active {
+	opacity: 0.7;
+}
+
+/* === Search Button === */
+
+.bottom-nav-search {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 48px;
+	min-height: 48px;
+	padding: 4px;
+	border: none;
+	background: transparent;
+	cursor: pointer;
+	-webkit-tap-highlight-color: transparent;
+	transition: color 0.2s ease;
+}
+
+.bottom-nav-search .bottom-nav-icon {
+	width: 24px;
+	height: 24px;
+	color: var(--text-muted);
+	transition: color 0.2s ease;
+}
+
+.bottom-nav-search:active {
+	opacity: 0.7;
+}
+
+.bottom-nav-search:active .bottom-nav-icon {
+	color: var(--accent);
+}
+
+/* === Hidden state === */
+
+.bottom-nav.hidden {
+	display: none;
+}
