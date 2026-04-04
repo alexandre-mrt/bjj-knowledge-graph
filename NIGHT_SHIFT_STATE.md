@@ -9,45 +9,49 @@
 NIGHT_SHIFT_ENRICHED_SPEC.md
 
 ### Current Phase
-Executing — Wave 1
+Wave 4 — Stability Gate (Audit Loops)
 
 ### Tasks
 
 #### Wave 1 — Scaffolding (parallel)
-- [ ] T1: Create CLAUDE.md + branch + .gitignore update + init.sh
-- [ ] T2: Mobile detection utility (src/utils/mobile.ts) — viewport, touch, matchMedia
-- [ ] T3: PWA manifest + icons generation (manifest.json, icons, meta tags)
+- [x] T1: Create CLAUDE.md + branch + .gitignore update + init.sh
+- [x] T2: Mobile detection utility (src/utils/mobile.ts) — viewport, touch, matchMedia
+- [x] T3: PWA manifest + icons generation (manifest.json, icons, meta tags)
 
 #### Wave 2 — Core Mobile Components (parallel, depends on T2)
-- [ ] T4: Bottom sheet component (src/ui/mobile/bottom-sheet.ts) — draggable, 3 snap points, touch gestures
-- [ ] T5: Bottom navigation bar (src/ui/mobile/bottom-nav.ts) — 4 tabs: Cards, List, Tree, Learn
-- [ ] T6: Card view mobile optimization — full-width cards, category tabs, tap-to-expand
-- [ ] T7: List view mobile optimization — collapsible sections, sticky search, filter chips
-- [ ] T8: Mobile search overlay (src/ui/mobile/search-overlay.ts) — full-screen, recent searches, autocomplete
-- [ ] T9: Learning panel mobile — progress summary, suggested techniques, mark-as-learned
+- [x] T4: Bottom sheet component (src/ui/mobile/bottom-sheet.ts) — 425 lines, 4 snap points, Pointer Events
+- [x] T5: Bottom navigation bar (src/ui/mobile/bottom-nav.ts) — 126 lines, 4 tabs + search
+- [x] T6: Card view mobile (src/views/mobile-card-view.ts) — 429 lines, category tabs, accordion
+- [x] T7: List view mobile (src/views/mobile-list-view.ts) — 451 lines, sticky search, collapsible
+- [x] T8: Mobile search overlay (src/ui/mobile/search-overlay.ts) — 450 lines, recent searches
+- [x] T9: Learning panel mobile (src/ui/mobile/learning-mobile.ts) — 303 lines, SVG progress
 
 #### Wave 3 — Integration (depends on Wave 2)
-- [ ] T10: Responsive CSS overhaul (src/styles.css + src/mobile.css) — media queries, safe-area, 100dvh, 44px targets
-- [ ] T11: Main.ts mobile routing — detect mobile, default card view, wire bottom nav + bottom sheet + search
-- [ ] T12: PWA service worker + offline caching (vite-plugin-pwa config)
-- [ ] T13: Touch gestures — swipe for category tabs, bottom sheet drag improvements
+- [x] T10: Responsive CSS overhaul (src/mobile.css) — media queries, safe-area, 100dvh, 44px targets
+- [x] T11: Main.ts mobile routing — initMobileApp/initDesktopApp, bottom sheet, view-switcher with setMobileMode
+- [x] T12: PWA service worker + offline caching (vite-plugin-pwa, generateSW, CacheFirst for data)
+- [x] T13: Touch gestures (src/utils/gestures.ts + gesture-integration.ts) — swipe, long-press-to-learn
 
-#### Wave 4 — Audit & Deploy
-- [ ] T14: Audit loop 1 — security + code review + readability + full-app QA
-- [ ] T15: Audit loop 2 — fix issues from loop 1 + re-verify
-- [ ] T16: Audit loop 3 — final pass + visual verification on mobile viewports
-- [ ] T17: Deploy to Vercel (vercel --prod)
+#### Wave 4 — Stability Gate & Deploy
+- [ ] T14: Stability gate audit loops (3 consecutive clean passes required)
+- [ ] T15: Deploy to Vercel (vercel --prod)
 
-### Audit Loops Completed: 0
+### Audit Loops Total: 0
+### Consecutive Clean Passes: 0/3
 
 ### Last Checkpoint
-— (no commits yet this session)
+b34092b — style: biome lint fix (import order)
 
 ### Last Validation
-— (not yet run)
+Build: PASS (661 modules, 177.24 kB JS, 43.27 kB CSS) | PWA: sw.js + workbox (19 precache, 527 KiB) | Lint: PASS
 
 ### Last QA
 — (not yet run)
 
 ### Completed This Session
-(none yet)
+- T1-T3: Wave 1 scaffolding
+- T4-T9: Wave 2 mobile components
+- T10: Responsive CSS (117 lines) — mobile.css with media queries, utility classes
+- T11: Mobile routing (372 lines) — main.ts + view-switcher.ts with mobile/desktop branching
+- T12: PWA service worker — vite-plugin-pwa, offline caching, CSP updated
+- T13: Touch gestures (219+162 lines) — swipe navigation, long-press learn
