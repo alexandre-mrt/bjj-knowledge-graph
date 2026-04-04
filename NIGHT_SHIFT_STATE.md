@@ -1,46 +1,53 @@
 ## Night Shift State
 
 ### Timing
-- Started: 2026-03-26T19:15:00+01:00
-- Finished: 2026-03-27T01:45:00+01:00
-- Duration: ~6h 30m
+- Started: 2026-04-04T23:00:00+02:00
+- Finished: —
+- Duration: —
 
 ### Spec
 NIGHT_SHIFT_ENRICHED_SPEC.md
 
 ### Current Phase
-Complete
+Executing — Wave 1
 
 ### Tasks
-- [x] T1: Install Supabase CLI + init project | DONE
-- [x] T2: Research + add techniques for empty positions (crucifix, s-mount, scramble) | DONE — 26 techniques
-- [x] T3: Research + add techniques for 1-technique positions (10 positions) | DONE — 50 techniques
-- [x] T4: Research + add techniques for 2-3 technique positions (8 positions) | DONE — 39 techniques
-- [ ] T5: Research + add techniques for 4-5 technique positions (12 positions) | SKIPPED — deprioritized
-- [x] T6: Supabase schema + client setup | DONE — migration + client + auth + sync modules
-- [x] T7: View switcher + List view | DONE — view-switcher.ts + list-view.ts + toolbar update
-- [x] T8: Tree view | DONE — 4-level collapsible hierarchy
-- [x] T9: Card gallery view | DONE — responsive grid grouped by position
-- [x] T10: Learning engine (mark learned, prerequisites, suggestions) | DONE — learning-store + learning-engine + prerequisites
-- [x] T11: Learning UI (progress panel, suggestion panel, learned toggles) | DONE — learning-panel.ts + sidebar toggles
-- [x] T12: Supabase auth (optional login) + sync layer | DONE — auth-ui.ts + sync-manager.ts
-- [x] T13: Integration: connect learning store to Supabase sync | DONE — unified localStorage + cloud sync
-- [x] T14: Audit loops (security + code review + QA) | DONE — 2 full audit loops
+
+#### Wave 1 — Scaffolding (parallel)
+- [ ] T1: Create CLAUDE.md + branch + .gitignore update + init.sh
+- [ ] T2: Mobile detection utility (src/utils/mobile.ts) — viewport, touch, matchMedia
+- [ ] T3: PWA manifest + icons generation (manifest.json, icons, meta tags)
+
+#### Wave 2 — Core Mobile Components (parallel, depends on T2)
+- [ ] T4: Bottom sheet component (src/ui/mobile/bottom-sheet.ts) — draggable, 3 snap points, touch gestures
+- [ ] T5: Bottom navigation bar (src/ui/mobile/bottom-nav.ts) — 4 tabs: Cards, List, Tree, Learn
+- [ ] T6: Card view mobile optimization — full-width cards, category tabs, tap-to-expand
+- [ ] T7: List view mobile optimization — collapsible sections, sticky search, filter chips
+- [ ] T8: Mobile search overlay (src/ui/mobile/search-overlay.ts) — full-screen, recent searches, autocomplete
+- [ ] T9: Learning panel mobile — progress summary, suggested techniques, mark-as-learned
+
+#### Wave 3 — Integration (depends on Wave 2)
+- [ ] T10: Responsive CSS overhaul (src/styles.css + src/mobile.css) — media queries, safe-area, 100dvh, 44px targets
+- [ ] T11: Main.ts mobile routing — detect mobile, default card view, wire bottom nav + bottom sheet + search
+- [ ] T12: PWA service worker + offline caching (vite-plugin-pwa config)
+- [ ] T13: Touch gestures — swipe for category tabs, bottom sheet drag improvements
+
+#### Wave 4 — Audit & Deploy
+- [ ] T14: Audit loop 1 — security + code review + readability + full-app QA
+- [ ] T15: Audit loop 2 — fix issues from loop 1 + re-verify
+- [ ] T16: Audit loop 3 — final pass + visual verification on mobile viewports
+- [ ] T17: Deploy to Vercel (vercel --prod)
+
+### Audit Loops Completed: 0
 
 ### Last Checkpoint
-7896ec0 — fix(data): add missing deep_half_guard position
+— (no commits yet this session)
 
 ### Last Validation
-Build: PASS (641 modules, 138 kB JS, 24 kB CSS) | Tests: N/A | Lint: PASS
+— (not yet run)
 
 ### Last QA
-Feature: Full app | Score: PASS | Verdict: All 4 views + learning panel working | Iterations: 3
+— (not yet run)
 
 ### Completed This Session
-- T1-T4: Supabase init + 115 techniques researched
-- T6: Supabase schema + client + auth + sync
-- T7-T9: View switcher + List + Tree + Card views
-- T10-T11: Learning engine + UI (store, engine, prerequisites, panel, sidebar toggles)
-- T12-T13: Auth UI + sync manager (unified localStorage + cloud sync)
-- T14: 2 audit loops — security fixes, code review fixes, QA fixes
-- Critical bug fix: missing deep_half_guard position broke entire graph rendering
+(none yet)

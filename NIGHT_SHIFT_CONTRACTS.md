@@ -1,95 +1,79 @@
-# Sprint Contracts
+# Sprint Contracts — 2026-04-04
 
-## T7: View Switcher + List View
-
-### Acceptance Criteria
-1. Toolbar shows view switcher buttons: Graph | List | Tree | Cards
-2. Clicking "List" replaces the graph with a sortable table of all techniques
-3. Table columns: Technique Name, Position, Type, Difficulty, Gi/NoGi
-4. Clicking a column header sorts the table by that column
-5. Existing filters (gi/nogi toggle, technique type checkboxes) apply to the list view
-6. Clicking a technique row opens the sidebar with details
-7. Clicking "Graph" switches back to the force-directed graph (no data loss)
-
-### How to Test
-- URL: http://localhost:5173
-- Steps: toolbar → click "List" → verify table renders → sort by columns → apply gi filter → click technique → verify sidebar
-- Edge cases: switch views rapidly, apply filters then switch view
-
-### Pass Threshold
-- All acceptance criteria met
-- Weighted QA score >= 4.0/5
-
-## T8: Tree View
+## T4: Bottom Sheet
 
 ### Acceptance Criteria
-1. Clicking "Tree" shows a hierarchical tree of positions → technique types → techniques
-2. Tree is collapsible (click category to expand/collapse)
-3. Root nodes are position categories (Standing, Top, Bottom, Leg Lock, Transitional)
-4. Second level: individual positions
-5. Third level: technique types (Submission, Sweep, Escape, Pass, Takedown)
-6. Leaf nodes: individual techniques with name and difficulty
-7. Filters apply to tree view
+- [ ] Draggable bottom sheet appears when a position/technique is selected on mobile
+- [ ] 3 snap points: peek (80px visible), half (50% viewport), full (90% viewport)
+- [ ] Smooth touch drag with momentum/velocity-based snapping
+- [ ] Backdrop overlay when sheet is half/full (tap backdrop to collapse)
+- [ ] Sheet content: position name, description, technique list, learning toggles
+- [ ] Swipe down from peek to dismiss completely
+- [ ] No interference with page scrolling when sheet is collapsed
+- [ ] Content inside sheet scrolls independently when at full snap
 
-### How to Test
-- URL: http://localhost:5173
-- Steps: toolbar → click "Tree" → expand categories → verify hierarchy → collapse/expand
-
-### Pass Threshold
-- All acceptance criteria met
-- Weighted QA score >= 4.0/5
-
-## T9: Card Gallery View
+## T5: Bottom Navigation Bar
 
 ### Acceptance Criteria
-1. Clicking "Cards" shows technique cards in a responsive grid
-2. Cards grouped by position with position name as header
-3. Each card shows: technique name, type badge, difficulty badge, gi/nogi tags
-4. Cards have hover effect and clicking opens sidebar
-5. Filters apply to card view (hide non-matching cards)
-6. Responsive: 4 cols on desktop, 2 on tablet, 1 on mobile
+- [ ] Fixed at bottom of screen on mobile (<768px)
+- [ ] 4 tabs: Cards (grid icon), List (list icon), Tree (tree icon), Learn (book icon)
+- [ ] Active tab highlighted with color + indicator
+- [ ] Tab switch triggers view change (same data, different layout)
+- [ ] Safe-area padding on iPhone (notch/home indicator)
+- [ ] Hidden on desktop
+- [ ] Search icon triggers search overlay (not a tab — icon in top right or integrated in nav)
 
-### How to Test
-- URL: http://localhost:5173
-- Steps: toolbar → click "Cards" → verify grid → hover cards → click card → verify sidebar
-
-### Pass Threshold
-- All acceptance criteria met
-- Weighted QA score >= 4.0/5
-
-## T11: Learning UI
+## T6: Card View Mobile
 
 ### Acceptance Criteria
-1. Each technique (in sidebar or any view) has a "Mark as Learned" toggle
-2. Learned techniques show a visual indicator (checkmark, different color)
-3. A progress panel shows % mastery per position category (pie/bar chart)
-4. A "Suggested Next" panel shows 3-5 recommended techniques to learn
-5. Suggestions include reasoning ("You've mastered X, try Y next because...")
-6. Progress persists on page reload (localStorage)
-7. Progress panel accessible from toolbar or sidebar
+- [ ] Full-width cards on mobile (no grid)
+- [ ] Horizontal scrollable category tabs at top (Standing, Top, Bottom, Leg Lock, Transitional)
+- [ ] Tap card shows position summary + technique count
+- [ ] Tap card opens bottom sheet with full details
+- [ ] Cards show: position name, category color, technique count, dominance indicator
+- [ ] Smooth scroll, no jank
+- [ ] Gi/No-Gi filter accessible via horizontal chips below category tabs
 
-### How to Test
-- URL: http://localhost:5173
-- Steps: mark 5 techniques as learned → check progress panel → verify suggestions update → reload page → verify persistence
-
-### Pass Threshold
-- All acceptance criteria met
-- Weighted QA score >= 4.0/5
-
-## T12: Supabase Auth + Sync
+## T7: List View Mobile
 
 ### Acceptance Criteria
-1. Optional "Sign In" button in toolbar
-2. GitHub OAuth or email/password login via Supabase Auth
-3. After login, localStorage data syncs to Supabase
-4. Cross-device: login on another device shows same progress
-5. Logout returns to anonymous mode (localStorage only)
-6. No forced login — app works fully without auth
+- [ ] Positions grouped by category with collapsible headers
+- [ ] Tap header to expand/collapse technique list
+- [ ] Sticky search bar at top
+- [ ] Horizontal scrollable filter chips (Gi/No-Gi, technique type)
+- [ ] Each technique row: name, type badge, difficulty indicator
+- [ ] Tap technique opens bottom sheet with details
+- [ ] Smooth expand/collapse animations
 
-### How to Test
-- URL: http://localhost:5173
-- Steps: use app anonymously → mark techniques → sign in → verify sync → sign out → verify local data retained
+## T8: Mobile Search Overlay
 
-### Pass Threshold
-- All acceptance criteria met
-- Weighted QA score >= 4.0/5
+### Acceptance Criteria
+- [ ] Full-screen overlay triggered by search icon
+- [ ] Large search input with clear button (X)
+- [ ] Results appear as you type (debounced 200ms)
+- [ ] Shows positions AND techniques in results
+- [ ] Each result: name, type badge, category tag
+- [ ] Tap result opens bottom sheet with details
+- [ ] Recent searches stored in localStorage (max 10)
+- [ ] Close overlay with back button or X
+
+## T9: Learning Panel Mobile
+
+### Acceptance Criteria
+- [ ] Dedicated "Learn" tab in bottom nav
+- [ ] Progress summary at top: overall %, per-category bars
+- [ ] "Suggested next" section: horizontal scrollable technique cards
+- [ ] Each suggestion card: technique name, from position, difficulty, type
+- [ ] Tap suggestion opens bottom sheet with details
+- [ ] Mark as learned: tap checkbox in bottom sheet detail view
+- [ ] Progress persists in localStorage (existing learning-store.ts)
+
+## T12: PWA Service Worker
+
+### Acceptance Criteria
+- [ ] App installable (Add to Home Screen prompt on supported browsers)
+- [ ] Manifest with correct name, icons, theme
+- [ ] All JSON data files cached for offline use
+- [ ] App shell (HTML, CSS, JS) cached
+- [ ] Works fully offline after first visit
+- [ ] Update notification when new version available
