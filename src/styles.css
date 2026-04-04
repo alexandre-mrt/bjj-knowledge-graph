@@ -1911,3 +1911,46 @@ body {
 		padding: 60px 12px 12px;
 	}
 }
+
+/* === Mobile Responsive (<768px) === */
+@media (max-width: 767px) {
+	#toolbar {
+		display: none;
+	}
+
+	#sidebar {
+		display: none;
+	}
+
+	.view-switcher {
+		display: none;
+	}
+
+	#legend {
+		display: none;
+	}
+
+	#minimap {
+		display: none;
+	}
+
+	#flow-panel {
+		display: none;
+	}
+
+	.graph-controls {
+		display: none;
+	}
+
+	body {
+		overflow: auto;
+		height: 100svh;
+	}
+
+	#graph-container {
+		position: relative;
+		width: 100%;
+		height: auto;
+		min-height: calc(100svh - 56px - env(safe-area-inset-bottom, 0px));
+	}
+}

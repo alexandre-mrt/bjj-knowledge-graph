@@ -1,0 +1,64 @@
+/* === Mobile-specific Styles ===
+ *
+ * Applied via the `.is-mobile` class on <html>, set by initMobileDetection().
+ * Component-specific CSS is imported by each component's .ts file.
+ */
+
+/* --- Body padding for bottom nav --- */
+.is-mobile body {
+	overflow: auto;
+	padding-bottom: calc(56px + env(safe-area-inset-bottom, 0px));
+}
+
+/* --- Graph container: relative flow instead of absolute overlay --- */
+.is-mobile #graph-container {
+	position: relative;
+	width: 100%;
+	height: auto;
+	min-height: calc(100svh - 56px - env(safe-area-inset-bottom, 0px));
+	top: auto;
+	left: auto;
+}
+
+/* --- Touch target normalization (44px minimum per Apple HIG) --- */
+.is-mobile button,
+.is-mobile a,
+.is-mobile [role="button"] {
+	min-height: 44px;
+	min-width: 44px;
+}
+
+/* --- Safe area insets on edge elements --- */
+.is-mobile #bottom-nav {
+	padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* --- Smooth scrolling --- */
+.is-mobile html {
+	scroll-behavior: smooth;
+}
+
+/* --- Touch scroll optimization on scrollable containers --- */
+.is-mobile .mcv-container,
+.is-mobile .mobile-list-view,
+.is-mobile .learning-mobile,
+.is-mobile .bottom-sheet-body,
+.is-mobile .search-overlay-content {
+	-webkit-overflow-scrolling: touch;
+}
+
+/* --- Prevent text selection on interactive elements --- */
+.is-mobile .bottom-nav-tab,
+.is-mobile .mcv-tab,
+.is-mobile .mcv-chip,
+.is-mobile .mlist-chip {
+	user-select: none;
+	-webkit-user-select: none;
+}
+
+/* --- Tap highlight removal for cleaner touch feedback --- */
+.is-mobile button,
+.is-mobile a,
+.is-mobile [role="button"] {
+	-webkit-tap-highlight-color: transparent;
+}
