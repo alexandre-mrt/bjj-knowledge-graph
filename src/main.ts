@@ -280,8 +280,8 @@ function buildTechniqueRow(tech: Technique): string {
 
 	row += "</div>";
 
-	// Video link
-	if (tech.videoUrl) {
+	// Video link (validate URL scheme to prevent javascript: injection)
+	if (tech.videoUrl && isSafeUrl(tech.videoUrl)) {
 		row += `<a href="${escapeHtml(tech.videoUrl)}" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:4px;font-size:0.75rem;color:var(--accent);text-decoration:none">Watch video &#8599;</a>`;
 	}
 

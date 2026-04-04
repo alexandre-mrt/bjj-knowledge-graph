@@ -208,10 +208,9 @@ function renderResults(results: readonly SearchEntry[], query: string): void {
 	resultsSectionEl.innerHTML = results.map(renderResultRow).join("");
 	resultsSectionEl.classList.remove("hidden");
 
-	// Bind click handlers via event delegation
-	resultsSectionEl.addEventListener("click", handleResultClick, {
-		once: true,
-	});
+	// Bind click handlers via persistent event delegation
+	resultsSectionEl.removeEventListener("click", handleResultClick);
+	resultsSectionEl.addEventListener("click", handleResultClick);
 }
 
 function renderResultRow(entry: SearchEntry): string {
@@ -222,7 +221,7 @@ function renderResultRow(entry: SearchEntry): string {
 	return `
 		<div class="search-overlay-result"
 			 data-id="${escapeHtml(entry.id)}"
-			 data-kind="${entry.kind}"
+			 data-kind="${escapeHtml(entry.kind)}"
 			 data-name="${escapeHtml(entry.name)}">
 			<span class="search-overlay-badge"
 				  style="background:${bgColor};color:${textColor}">
@@ -238,13 +237,7 @@ function renderResultRow(entry: SearchEntry): string {
 
 function handleResultClick(e: Event): void {
 	const target = (e.target as HTMLElement).closest<HTMLElement>(".search-overlay-result");
-	if (!target) {
-		// Re-bind if click was not on a result
-		resultsSectionEl?.addEventListener("click", handleResultClick, {
-			once: true,
-		});
-		return;
-	}
+	if (!target) return;
 
 	const id = target.dataset.id;
 	const kind = target.dataset.kind as "position" | "technique" | undefined;
@@ -287,8 +280,8 @@ function isValidRecentSearch(item: unknown): item is RecentSearch {
 function saveRecentSearches(searches: readonly RecentSearch[]): void {
 	try {
 		localStorage.setItem(STORAGE_KEY, JSON.stringify(searches));
-	} catch {
-		// localStorage may be full or unavailable; silently skip
+	} catch (e) {
+		console.warn("Failed to save recent searches:", e);
 	}
 }
 
@@ -371,7 +364,7 @@ function renderRecentItem(entry: RecentSearch): string {
 	return `
 		<div class="search-overlay-recent-item"
 			 data-id="${escapeHtml(entry.id)}"
-			 data-kind="${entry.kind}">
+			 data-kind="${escapeHtml(entry.kind)}">
 			<span class="search-overlay-recent-icon">${CLOCK_SVG}</span>
 			<span class="search-overlay-recent-text">${escapeHtml(entry.query)}</span>
 			<button class="search-overlay-recent-remove" aria-label="Remove" type="button">

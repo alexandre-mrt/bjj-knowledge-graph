@@ -1,7 +1,7 @@
 import { applyFilters, initGraph } from "../graph";
 import type { ActiveFilters, GraphData, OnNodeClick } from "../types";
-import { renderMobileLearningView } from "../ui/mobile/learning-mobile";
 import { enableCardViewSwipe, enableLongPressLearn } from "../ui/mobile/gesture-integration";
+import { renderMobileLearningView } from "../ui/mobile/learning-mobile";
 import { isTouchDevice } from "../utils/mobile";
 import { CATEGORY_ORDER, type CategoryTab, renderCardView } from "./card-view";
 import { renderListView } from "./list-view";

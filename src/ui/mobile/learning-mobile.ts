@@ -27,6 +27,7 @@ const CIRCLE_CIRCUMFERENCE = 2 * Math.PI * CIRCLE_RADIUS;
 // === State ===
 
 let activeCategoryFilter: string | null = null;
+let unsubscribeOnChange: (() => void) | null = null;
 
 // === Main export ===
 
@@ -36,6 +37,12 @@ export function renderMobileLearningView(
 	onPositionClick: (positionId: string) => void,
 ): void {
 	activeCategoryFilter = null;
+
+	// Clean up previous listener to prevent memory leak
+	if (unsubscribeOnChange) {
+		unsubscribeOnChange();
+		unsubscribeOnChange = null;
+	}
 
 	const wrapper = document.createElement("div");
 	wrapper.className = "learning-mobile";
@@ -66,7 +73,7 @@ export function renderMobileLearningView(
 	}
 
 	render();
-	onChange(render);
+	unsubscribeOnChange = onChange(render);
 }
 
 // === Filter logic ===
