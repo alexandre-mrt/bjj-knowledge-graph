@@ -1,6 +1,6 @@
 import { isLearned, markLearned, unmarkLearned } from "../../learning";
 import type { GraphData } from "../../types";
-import { THEME, escapeHtml } from "../../types";
+import { THEME } from "../../types";
 import { onLongPress, onSwipe } from "../../utils/gestures";
 
 // === Constants ===
@@ -66,10 +66,10 @@ export function enableLongPressLearn(container: HTMLElement, data: GraphData): (
 
 		if (learned) {
 			unmarkLearned(techniqueId);
-			showToast(`"${escapeHtml(technique.name)}" unmarked`, container);
+			showToast(`"${technique.name}" unmarked`, container);
 		} else {
 			markLearned(techniqueId);
-			showToast(`"${escapeHtml(technique.name)}" marked as learned`, container);
+			showToast(`"${technique.name}" marked as learned`, container);
 		}
 	});
 }

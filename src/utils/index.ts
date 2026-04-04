@@ -10,13 +10,9 @@ export {
 } from "./mobile";
 
 export {
-	type LongPressCallback,
-	type LongPressOptions,
-	type SwipeCallback,
-	type SwipeDirection,
-	type SwipeOptions,
-	LongPressDetector,
-	SwipeDetector,
-	attachLongPress,
-	attachSwipe,
+	type GestureOptions,
+	type LongPressEvent,
+	type SwipeEvent,
+	onLongPress,
+	onSwipe,
 } from "./gestures";

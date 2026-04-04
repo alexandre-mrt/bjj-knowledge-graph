@@ -48,8 +48,7 @@ const CLOSE_SVG =
 const CLOCK_SVG =
 	'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>';
 
-const SMALL_CLOSE_SVG =
-	'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18"/><path d="M6 6l12 12"/></svg>';
+const SMALL_CLOSE_SVG = CLOSE_SVG;
 
 // === Public API ===
 
@@ -400,7 +399,7 @@ function buildSearchIndex(data: GraphData): readonly SearchEntry[] {
 		id: p.id,
 		name: p.name,
 		kind: "position" as const,
-		extra: capitalize(p.category.replace("_", " ")),
+		extra: capitalize(p.category.replace(/_/g, " ")),
 		badgeColor: CATEGORY_COLORS[p.category as PositionCategory] ?? "#9ca3af",
 	}));
 

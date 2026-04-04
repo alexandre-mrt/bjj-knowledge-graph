@@ -125,7 +125,7 @@ function renderPanelContent(): void {
 			CATEGORY_COLORS[entry.label as keyof typeof CATEGORY_COLORS] ?? "var(--text-muted)";
 		html += `
 			<div class="learning-progress-row">
-				<span class="learning-progress-label">${escapeHtml(capitalize(entry.label.replace("_", " ")))}</span>
+				<span class="learning-progress-label">${escapeHtml(capitalize(entry.label.replace(/_/g, " ")))}</span>
 				<span class="learning-progress-count">${entry.learned}/${entry.total}</span>
 				${buildProgressBar(entry.percent, color)}
 			</div>
