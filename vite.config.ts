@@ -1,8 +1,6 @@
 import { defineConfig } from "vite";
 import { VitePWA } from "vite-plugin-pwa";
 
-const THIRTY_DAYS_IN_SECONDS = 60 * 60 * 24 * 30;
-
 export default defineConfig({
 	root: "src",
 	publicDir: "../data",
@@ -15,7 +13,10 @@ export default defineConfig({
 	},
 	plugins: [
 		VitePWA({
+			strategies: "generateSW",
 			registerType: "autoUpdate",
+			injectRegister: false,
+			manifest: false,
 			includeAssets: [
 				"icons/icon-192.svg",
 				"icons/icon-512.svg",
@@ -25,7 +26,6 @@ export default defineConfig({
 				"techniques-nogi.json",
 				"transitions.json",
 			],
-			manifest: false,
 			workbox: {
 				globPatterns: ["**/*.{js,css,html,svg,json}"],
 				cleanupOutdatedCaches: true,
@@ -36,10 +36,31 @@ export default defineConfig({
 						urlPattern: /\.json$/,
 						handler: "CacheFirst",
 						options: {
-							cacheName: "bjj-data-cache",
+							cacheName: "bjj-data-v1",
 							expiration: {
 								maxEntries: 10,
-								maxAgeSeconds: THIRTY_DAYS_IN_SECONDS,
+								maxAgeSeconds: 60 * 60 * 24 * 30,
+							},
+						},
+					},
+					{
+						urlPattern: /\.(js|css|html)$/,
+						handler: "NetworkFirst",
+						options: {
+							cacheName: "bjj-app-shell",
+							expiration: {
+								maxAgeSeconds: 60 * 60 * 24 * 7,
+							},
+						},
+					},
+					{
+						urlPattern: /^https:\/\/fonts\.(?:googleapis|gstatic)\.com\/.*/,
+						handler: "StaleWhileRevalidate",
+						options: {
+							cacheName: "google-fonts",
+							expiration: {
+								maxEntries: 20,
+								maxAgeSeconds: 60 * 60 * 24 * 365,
 							},
 						},
 					},

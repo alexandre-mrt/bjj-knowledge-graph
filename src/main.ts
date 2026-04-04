@@ -8,6 +8,7 @@ import {
 	switchLayout,
 } from "./graph";
 import { isLearned, markLearned, unmarkLearned } from "./learning";
+import { registerPWA } from "./pwa-register";
 import { syncAfterLearn, syncAfterUnlearn } from "./supabase/sync-manager";
 import { initSyncManager } from "./supabase/sync-manager";
 import type { GraphData, Technique, TechniqueType } from "./types";
@@ -357,6 +358,9 @@ async function init(): Promise<void> {
 	// Init cloud sync and auth UI (shared between mobile & desktop)
 	initSyncManager();
 	initAuthUI();
+
+	// Register PWA service worker for offline support
+	registerPWA();
 
 	console.log(`BJJ Knowledge Graph initialized (${isMobile() ? "mobile" : "desktop"})`);
 }
