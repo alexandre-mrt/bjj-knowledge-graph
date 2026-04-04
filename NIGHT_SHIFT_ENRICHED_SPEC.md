@@ -1,49 +1,109 @@
-# Night Shift Enriched Spec — 2026-03-26
+# Night Shift Enriched Spec — 2026-04-04
 
 ## Original spec
 
-### T1: Research & add more techniques for all positions
-- Audit current data files to find positions with few/no techniques
-- Research and add missing techniques (submissions, sweeps, escapes, transitions) for underrepresented positions
-- Update `data/positions.json`, `data/techniques-*.json`, `data/transitions.json`
-- Ensure all new techniques have proper metadata (difficulty, gi/nogi, famous_for, counters, attack_chains)
+Create a fully mobile-optimized version of the BJJ Knowledge Graph app. The app currently works on desktop with D3.js graph, list, tree, and card views. On mobile, the D3 graph is unusable and the UI is not responsive. Make it phone-friendly with the best possible UX for learning BJJ on a phone.
 
-### T2: Alternative presentation views beyond the force-directed graph
-- Add a list/table view with sortable columns (position, type, difficulty, gi/nogi)
-- Add a tree view showing technique hierarchies per position
-- Add a card gallery view showing technique cards grouped by position
-- Add view switcher in toolbar (Graph | List | Tree | Cards)
-- All views should respect existing filters (gi/nogi, technique types)
-
-### T3: Learning path suggestion system
-- User marks techniques as "learned" (checkbox/toggle)
-- Based on learned techniques, suggest what to learn next using prerequisites logic
-- Progress tracker showing % mastery per position category
-- Store learning state in Supabase
-
-### T4: Supabase backend integration
-- Set up Supabase project from scratch
-- Schema: users, learned_techniques, learning_goals, user_preferences
-- Auth with email/password or GitHub OAuth
-- API layer to sync learning progress
+### Current State
+- Vanilla TypeScript + D3.js + Vite, deployed on Vercel (prj_DJaKNZQyjaug7EvrZ8gfhSmo2jfc)
+- 4 views: Graph (D3 force), List, Tree, Cards
+- Sidebar: 380px fixed, overlaps on mobile
+- Card view has some responsive CSS but incomplete
+- Touch: pinch zoom works on graph, but UX is poor on small screens
+- Data: 40+ positions, 400+ techniques, 200+ transitions in JSON files
+- Learning engine with localStorage progress tracking
+- Supabase optional for cloud sync
+- Build: Vite 6, bun, biome
+- 32 TypeScript files in src/, 1913 lines CSS
 
 ## Clarifications from pre-flight
 
-- **Supabase**: Create from scratch using CLI (`supabase init` + `supabase link`). CLI not installed yet — install first.
-- **Views**: Full-page switch. One view at a time (Graph | List | Tree | Cards) via toolbar switcher.
-- **Auth**: localStorage first (anonymous mode). Login optional for cross-device sync. No mandatory auth.
-- **Priorities**: ALL tasks are must-haves. Multi-night if needed.
-- **Research**: WebSearch for all technique research, like existing data was built.
-- **Technique gaps**: 3 positions with ZERO techniques (Crucifix, S-Mount, Scramble). 30 positions with ≤5 techniques.
+### Scope
+- **Deployment**: Same Vercel project — responsive design auto-activates on small screens
+- **D3 Graph on mobile**: Completely hidden. Only Card, List, Tree views + Learning on mobile
+- **PWA level**: Full — manifest + service worker + offline JSON caching + install prompt + icons
+- **Priority**: Everything is must-have (bottom sheet, cards, list, search, learning, PWA, swipe)
+- **Desktop**: Must remain 100% intact — all mobile changes are additive
 
-## Data inventory
-- 48 positions, 251 techniques, 172 transitions
-- Empty positions: crucifix, s_mount, scramble
-- Severely underrepresented (1 technique): back_clinch, back_control_body_triangle, bottom_turtle, single_leg, double_leg, high_mount, double_underhooks, outside_ashi, saddle, front_headlock_standing
-- Underrepresented (2-3): north_south, standard_ashi, inside_sankaku, rubber_guard, top_closed_guard, open_guard, lasso_guard, reverse_de_la_riva
+### Tech decisions
+- Stay vanilla TypeScript + D3.js (no React/Vue/framework additions)
+- Mobile detection: viewport width (<768px) + matchMedia listener
+- Bottom sheet: custom vanilla TS implementation with touch gesture handling
+- Service worker: vite-plugin-pwa (Workbox under the hood) for automatic precaching
+- CSS: mobile-first media queries, 100dvh, safe-area-inset-*, touch targets 44px min
 
-## Tech stack
-- TypeScript 5 + Vite 6 + D3 7 + vanilla DOM
-- bun (package manager), Biome (linter)
-- Deploy: Vercel
-- No routing, no framework — all vanilla
+### Testing
+- Build must pass (bun run build)
+- Lint must pass (bunx biome check --write .)
+- Visual verification on mobile viewports (375px, 390px, 412px)
+- Functional QA via Playwright/puppeteer on mobile viewport
+- All desktop functionality preserved
+
+### Do NOT
+- Don't add React, Vue, or any UI framework
+- Don't break existing desktop layout/interactions
+- Don't modify the data files (positions.json, techniques-*.json, transitions.json)
+- Don't change the Supabase schema
+- Don't remove the D3 graph — just hide it on mobile
+
+## Mobile Architecture
+
+### Layout (mobile <768px)
+```
++---------------------------+
+|     Status Bar (safe)      |
++---------------------------+
+|  Category Tabs (scroll)    |  <-- horizontal scrollable tabs
++---------------------------+
+|                            |
+|    Main Content Area       |  <-- Card/List/Tree view
+|    (scrollable)            |
+|                            |
+|                            |
++---------------------------+
+| +-- Bottom Sheet --------+ |  <-- draggable, snap: peek/half/full
+| | Position details        | |
+| | Techniques list         | |
+| | Learning progress       | |
+| +------------------------+ |
++---------------------------+
+| Cards  List  Tree  Learn   |  <-- Bottom nav (4 tabs)
++---------------------------+
+```
+
+### Layout (desktop >=768px) — UNCHANGED
+```
++------------------------------------------+
+|  Toolbar (search, filters, view toggle)   |
++------------------------------+-----------+
+|                               |  Sidebar  |
+|   Graph / List / Tree / Cards |  380px    |
+|   (main content)              |  Details  |
+|                               |           |
++------------------------------+-----------+
+```
+
+### Component mapping (mobile vs desktop)
+| Desktop Component | Mobile Replacement |
+|---|---|
+| Top toolbar | Bottom navigation bar |
+| Sidebar (380px) | Bottom sheet (draggable) |
+| View toggle buttons | Bottom nav tabs |
+| Search input | Full-screen search overlay |
+| Filter dropdowns | Horizontal scrollable chips |
+| D3 Graph view | Hidden (card view default) |
+| Learning panel | Dedicated tab in bottom nav |
+
+### PWA Requirements
+- `manifest.json`: name, short_name, icons (192x192, 512x512), theme_color, background_color, display: standalone
+- Service worker: precache all JSON data files + app shell (HTML, CSS, JS)
+- Offline fallback: app works fully offline with cached data
+- iOS: apple-mobile-web-app-capable, apple-touch-icon, viewport-fit=cover
+- Safe areas: env(safe-area-inset-top/bottom/left/right) on all edge elements
+
+### Touch Interactions
+- Swipe left/right on category tabs to switch categories
+- Drag bottom sheet up/down with snap points
+- Tap card to expand techniques
+- Long press technique to mark as learned
+- All touch targets minimum 44x44px

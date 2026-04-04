@@ -1,41 +1,51 @@
-## Night Shift Plan — 2026-03-26
+## Night Shift Plan — 2026-04-04
 
 ### Objective
-Add 100+ techniques to underrepresented positions, build 3 alternative views (list/tree/cards), implement a learning path system with progress tracking, and integrate Supabase backend for persistence.
+Create a fully mobile-optimized version of the BJJ Knowledge Graph. Add responsive design, bottom sheet navigation, bottom nav bar, PWA support, and deploy to the same Vercel project. Desktop must remain 100% intact.
 
 ### Architecture
+- Mobile detection via matchMedia (<768px) + touch capability
+- D3 Graph hidden on mobile, Card view as default
+- Bottom sheet replaces sidebar for position/technique details
+- Bottom nav bar with 4 tabs: Cards, List, Tree, Learn
+- Full-screen search overlay on mobile
+- PWA with service worker for offline usage
+- All new mobile components in src/ui/mobile/ directory
+- Mobile-specific CSS in src/mobile.css (imported in main)
+- No new frameworks — vanilla TS only
 
-Current: static JSON data → D3 graph → vanilla UI
-Target: static JSON data → D3 graph + 3 new views → learning engine → Supabase sync
+### Task List
 
-New modules:
-- `src/views/` — list-view.ts, tree-view.ts, card-view.ts, view-switcher.ts
-- `src/learning/` — learning-engine.ts, learning-store.ts, learning-ui.ts
-- `src/supabase/` — client.ts, auth.ts, sync.ts
-- `src/supabase/migrations/` — SQL schema
+#### Wave 1 — Scaffolding (T1, T2, T3 — parallel)
+- T1: CLAUDE.md + git branch + .gitignore + init.sh
+- T2: Mobile detection utility — viewport width, touch detection, matchMedia listener, reactive state
+- T3: PWA manifest + icons — manifest.json, 192x192 + 512x512 SVG icons, meta tags in index.html
 
-View switcher replaces content of #graph-container with the active view.
+#### Wave 2 — Core Components (T4-T9 — parallel, all depend on T2)
+- T4: Bottom sheet — draggable overlay, 3 snap points (peek 80px, half 50vh, full 90vh), touch gesture handler, backdrop, CSS transitions
+- T5: Bottom nav bar — fixed bottom, 4 tabs with icons + labels, active state indicator, safe-area padding
+- T6: Card view mobile — full-width cards, horizontal category tabs at top, tap-to-expand with technique list, smooth animations
+- T7: List view mobile — grouped by position, collapsible sections, sticky search bar, horizontal scrollable filter chips
+- T8: Search overlay — full-screen modal, search input with clear button, recent searches (localStorage), autocomplete results, large touch targets
+- T9: Learning panel mobile — progress bars by category, suggested techniques as horizontal scroll cards, mark-as-learned with tap
 
-### Tasks (ordered by dependency)
+#### Wave 3 — Integration (T10-T13 — partial parallel)
+- T10: CSS overhaul — mobile-first media queries, safe-area-inset, 100dvh, min touch targets, dark theme mobile variants
+- T11: Main.ts routing — mobile detection on load, default to card view, wire all mobile components, hide desktop-only elements
+- T12: PWA service worker — vite-plugin-pwa, precache JSON + app shell, offline fallback
+- T13: Touch gestures — horizontal swipe for category tabs, long-press for mark-as-learned
 
-1. [T1] Install Supabase CLI + init project — agent: night-coder — can_parallel: yes — has_ui: no
-2. [T2] Research + add techniques for empty positions (crucifix, s-mount, scramble) — agent: research — can_parallel: yes — has_ui: no
-3. [T3] Research + add techniques for 1-technique positions (10 positions) — agent: research — can_parallel: yes — has_ui: no
-4. [T4] Research + add techniques for 2-3 technique positions (8 positions) — agent: research — can_parallel: yes — has_ui: no
-5. [T5] Research + add techniques for 4-5 technique positions (12 positions) — agent: research — can_parallel: yes — has_ui: no
-6. [T6] Supabase schema (migrations) + client setup — agent: night-coder — can_parallel: yes — has_ui: no — depends: T1
-7. [T7] View switcher + List view — agent: night-coder — can_parallel: yes — has_ui: yes
-8. [T8] Tree view — agent: night-coder — can_parallel: yes — has_ui: yes
-9. [T9] Card gallery view — agent: night-coder — can_parallel: yes — has_ui: yes
-10. [T10] Learning engine (mark learned, prerequisites, suggestions) — agent: night-coder — can_parallel: yes — has_ui: no
-11. [T11] Learning UI (progress panel, suggestion panel, learned toggles) — agent: night-coder — depends: T10 — has_ui: yes
-12. [T12] Supabase auth (optional login) + sync layer — agent: night-coder — depends: T6 — has_ui: yes
-13. [T13] Integration: connect learning store to Supabase sync — agent: night-coder — depends: T10, T12 — has_ui: no
-14. [T14] Audit loops (security + code review + QA) — agent: mixed — depends: all above
+#### Wave 4 — Audit & Deploy (T14-T17 — sequential)
+- T14: Audit loop 1 — 5 parallel agents (security, code, readability, research, QA)
+- T15: Audit loop 2 — fix issues + re-verify
+- T16: Audit loop 3 — final pass + visual screenshots
+- T17: Deploy vercel --prod
 
-### Pre-made decisions
-- View switcher: full-page swap, not split. Graph container gets cleared/rebuilt per view.
-- Learning store: localStorage adapter first, Supabase adapter layered on top.
-- Auth: optional. Anonymous users get localStorage. Logged-in users get cloud sync.
-- Technique research: parallel batches by position group, WebSearch for each.
-- No router library: simple state + DOM swap for views.
+### Pre-made Decisions
+1. Mobile breakpoint: 768px (standard tablet/phone split)
+2. Bottom sheet snap points: 80px peek, 50vh half, 90vh full
+3. Card view as default mobile view (most natural for browsing positions)
+4. PWA icons: generated SVG-based (BJJ-themed, dark background)
+5. New mobile components in src/ui/mobile/ to keep desktop code untouched
+6. Mobile CSS in separate file (src/mobile.css) imported conditionally
+7. No swipe between views (bottom nav is cleaner) — swipe only for category tabs within card view

@@ -1,9 +1,9 @@
-# Night Shift Problems — 2026-03-26
+# Night Shift Problems — 2026-04-04
 
 > Items that need your attention. Run `grep -r "NIGHT-SHIFT-REVIEW" .` to find marked code.
 
 ## Summary
-- 0 uncertainties
+- 0 uncertainties logged
 - 0 tasks blocked
 - 0 fixes failed
 - 0 assumptions made

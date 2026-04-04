@@ -1,0 +1,224 @@
+/* === Mobile Learning View === */
+
+.learning-mobile {
+	padding: 16px;
+	padding-bottom: 80px;
+	overflow-y: auto;
+	-webkit-overflow-scrolling: touch;
+}
+
+/* === Overall Progress Card === */
+
+.lm-progress-card {
+	background: var(--surface);
+	border-radius: 16px;
+	padding: 24px;
+	text-align: center;
+}
+
+.lm-circle-container {
+	width: 120px;
+	height: 120px;
+	margin: 0 auto 12px;
+}
+
+.lm-circle-svg {
+	width: 100%;
+	height: 100%;
+}
+
+.lm-circle-bg {
+	fill: none;
+	stroke: var(--primary);
+	stroke-width: 8;
+}
+
+.lm-circle-fill {
+	fill: none;
+	stroke: var(--accent);
+	stroke-width: 8;
+	stroke-linecap: round;
+	transition: stroke-dashoffset 0.4s ease;
+}
+
+.lm-circle-text-count {
+	fill: var(--text);
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.lm-circle-text-percent {
+	fill: var(--text-muted);
+	font-size: 11px;
+}
+
+.lm-level-pills {
+	display: flex;
+	gap: 8px;
+	overflow-x: auto;
+	-webkit-overflow-scrolling: touch;
+	margin-top: 16px;
+	padding: 2px;
+	justify-content: center;
+	flex-wrap: wrap;
+}
+
+.lm-level-pill {
+	min-height: 44px;
+	padding: 10px 16px;
+	border-radius: 22px;
+	border: 1px solid var(--primary);
+	background: var(--bg);
+	color: var(--text-muted);
+	font-size: 13px;
+	font-weight: 500;
+	cursor: pointer;
+	white-space: nowrap;
+	flex-shrink: 0;
+	transition: background 0.2s, color 0.2s, border-color 0.2s;
+	-webkit-tap-highlight-color: transparent;
+}
+
+.lm-level-pill[aria-pressed="true"] {
+	background: var(--accent);
+	color: #fff;
+	border-color: var(--accent);
+}
+
+/* === Sections === */
+
+.lm-section {
+	margin-top: 24px;
+}
+
+.lm-section-title {
+	font-size: 16px;
+	font-weight: 600;
+	color: var(--text);
+	margin-bottom: 12px;
+}
+
+/* === Progress Bars (Category + Type) === */
+
+.lm-progress-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 12px;
+	min-height: 44px;
+	cursor: pointer;
+	-webkit-tap-highlight-color: transparent;
+}
+
+.lm-progress-row[aria-pressed="true"] {
+	opacity: 1;
+}
+
+.lm-progress-row[aria-pressed="false"] {
+	opacity: 0.5;
+}
+
+.lm-progress-label {
+	flex: 1;
+	font-size: 14px;
+	color: var(--text);
+	min-width: 0;
+}
+
+.lm-progress-count {
+	font-size: 13px;
+	color: var(--text-muted);
+	flex-shrink: 0;
+}
+
+.lm-bar-track {
+	width: 100%;
+	height: 8px;
+	border-radius: 4px;
+	background: var(--primary);
+	overflow: hidden;
+}
+
+.lm-bar-fill {
+	height: 100%;
+	border-radius: 4px;
+	transition: width 0.4s ease;
+}
+
+/* === Suggestions Carousel === */
+
+.lm-suggestions-scroll {
+	display: flex;
+	gap: 12px;
+	overflow-x: auto;
+	-webkit-overflow-scrolling: touch;
+	scroll-snap-type: x mandatory;
+	padding-bottom: 4px;
+}
+
+.lm-suggestions-scroll::-webkit-scrollbar {
+	height: 4px;
+}
+
+.lm-suggestions-scroll::-webkit-scrollbar-track {
+	background: transparent;
+}
+
+.lm-suggestions-scroll::-webkit-scrollbar-thumb {
+	background: var(--primary);
+	border-radius: 2px;
+}
+
+.lm-suggestion-card {
+	min-width: 240px;
+	flex-shrink: 0;
+	background: var(--surface);
+	border-radius: 12px;
+	padding: 16px;
+	cursor: pointer;
+	scroll-snap-align: start;
+	min-height: 44px;
+	-webkit-tap-highlight-color: transparent;
+	transition: transform 0.15s ease;
+}
+
+.lm-suggestion-card:active {
+	transform: scale(0.97);
+}
+
+.lm-suggestion-name {
+	font-size: 15px;
+	font-weight: 600;
+	color: var(--text);
+	margin-bottom: 4px;
+}
+
+.lm-suggestion-position {
+	font-size: 13px;
+	color: var(--text-muted);
+	margin-bottom: 6px;
+}
+
+.lm-suggestion-reason {
+	font-size: 12px;
+	color: var(--text-muted);
+	margin-bottom: 8px;
+}
+
+.lm-suggestion-badge {
+	display: inline-block;
+	font-size: 11px;
+	font-weight: 600;
+	padding: 3px 8px;
+	border-radius: 4px;
+}
+
+/* === Empty State === */
+
+.lm-empty {
+	text-align: center;
+	color: var(--text-muted);
+	font-size: 14px;
+	padding: 24px 16px;
+}

@@ -1,0 +1,113 @@
+/* === Bottom Sheet (Mobile) === */
+
+.bottom-sheet {
+	position: fixed;
+	inset: 0;
+	z-index: 50;
+	pointer-events: none;
+}
+
+/* Backdrop */
+.bottom-sheet-backdrop {
+	position: absolute;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.5);
+	opacity: 0;
+	transition: opacity 0.3s ease;
+	pointer-events: none;
+}
+
+.bottom-sheet.open .bottom-sheet-backdrop {
+	opacity: 1;
+	pointer-events: auto;
+}
+
+/* Container */
+.bottom-sheet-container {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	max-height: 90vh;
+	max-width: 100vw;
+	background: var(--surface, #16213e);
+	border-top-left-radius: 16px;
+	border-top-right-radius: 16px;
+	transform: translateY(100%);
+	transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+	pointer-events: auto;
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+	will-change: transform;
+}
+
+/* Handle */
+.bottom-sheet-handle {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 12px 0 4px;
+	cursor: grab;
+	flex-shrink: 0;
+	touch-action: none;
+}
+
+.bottom-sheet-handle-bar {
+	width: 40px;
+	height: 4px;
+	background: var(--text-muted, #8892b0);
+	border-radius: 2px;
+}
+
+/* Header */
+.bottom-sheet-header {
+	padding: 4px 16px 12px;
+	cursor: grab;
+	flex-shrink: 0;
+	touch-action: none;
+}
+
+.bottom-sheet-title {
+	font-size: 18px;
+	font-weight: 600;
+	color: var(--text, #e0e0e0);
+	margin: 0;
+	line-height: 1.3;
+}
+
+.bottom-sheet-subtitle {
+	font-size: 13px;
+	color: var(--text-muted, #8892b0);
+	display: block;
+	margin-top: 2px;
+}
+
+/* Body */
+.bottom-sheet-body {
+	flex: 1;
+	overflow-y: auto;
+	overflow-x: hidden;
+	-webkit-overflow-scrolling: touch;
+	padding: 0 16px 16px;
+	padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+}
+
+/* Dragging state: disable transition for immediate feedback */
+.bottom-sheet-container.dragging {
+	transition: none;
+}
+
+/* Collapsed state: hide entirely */
+.bottom-sheet.collapsed {
+	pointer-events: none;
+}
+
+.bottom-sheet.collapsed .bottom-sheet-backdrop {
+	opacity: 0;
+	pointer-events: none;
+}
+
+.bottom-sheet.collapsed .bottom-sheet-container {
+	transform: translateY(100%);
+}

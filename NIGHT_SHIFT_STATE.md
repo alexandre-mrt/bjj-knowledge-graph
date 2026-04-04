@@ -1,46 +1,62 @@
 ## Night Shift State
 
 ### Timing
-- Started: 2026-03-26T19:15:00+01:00
-- Finished: 2026-03-27T01:45:00+01:00
-- Duration: ~6h 30m
+- Started: 2026-04-04T23:00:00+02:00
+- Finished: 2026-04-05T01:15:00+02:00
+- Duration: ~2h 15m
 
 ### Spec
 NIGHT_SHIFT_ENRICHED_SPEC.md
 
 ### Current Phase
-Complete
+Complete — Stability Gate PASSED (3/3 consecutive clean passes)
 
 ### Tasks
-- [x] T1: Install Supabase CLI + init project | DONE
-- [x] T2: Research + add techniques for empty positions (crucifix, s-mount, scramble) | DONE — 26 techniques
-- [x] T3: Research + add techniques for 1-technique positions (10 positions) | DONE — 50 techniques
-- [x] T4: Research + add techniques for 2-3 technique positions (8 positions) | DONE — 39 techniques
-- [ ] T5: Research + add techniques for 4-5 technique positions (12 positions) | SKIPPED — deprioritized
-- [x] T6: Supabase schema + client setup | DONE — migration + client + auth + sync modules
-- [x] T7: View switcher + List view | DONE — view-switcher.ts + list-view.ts + toolbar update
-- [x] T8: Tree view | DONE — 4-level collapsible hierarchy
-- [x] T9: Card gallery view | DONE — responsive grid grouped by position
-- [x] T10: Learning engine (mark learned, prerequisites, suggestions) | DONE — learning-store + learning-engine + prerequisites
-- [x] T11: Learning UI (progress panel, suggestion panel, learned toggles) | DONE — learning-panel.ts + sidebar toggles
-- [x] T12: Supabase auth (optional login) + sync layer | DONE — auth-ui.ts + sync-manager.ts
-- [x] T13: Integration: connect learning store to Supabase sync | DONE — unified localStorage + cloud sync
-- [x] T14: Audit loops (security + code review + QA) | DONE — 2 full audit loops
+
+#### Wave 1 — Scaffolding
+- [x] T1: Create CLAUDE.md + branch + init.sh
+- [x] T2: Mobile detection utility (src/utils/mobile.ts)
+- [x] T3: PWA manifest + icons generation
+
+#### Wave 2 — Core Mobile Components
+- [x] T4: Bottom sheet component (425 lines)
+- [x] T5: Bottom navigation bar (126 lines)
+- [x] T6: Card view mobile (429 lines)
+- [x] T7: List view mobile (451 lines)
+- [x] T8: Mobile search overlay (450 lines)
+- [x] T9: Learning panel mobile (303 lines)
+
+#### Wave 3 — Integration
+- [x] T10: Responsive CSS overhaul (mobile.css + styles.css media queries)
+- [x] T11: Main.ts mobile routing (initDesktopApp/initMobileApp split)
+- [x] T12: PWA service worker (vite-plugin-pwa, 19 precache entries)
+- [x] T13: Touch gestures (SwipeDetector + LongPressDetector)
+
+#### Wave 4 — Audit & Deploy
+- [x] T14: Audit loop 1 — security review + code review + visual QA
+- [x] T15: Fix all critical/high audit findings (8 fixes)
+- [x] T16: Visual verification on mobile viewport (390x844)
+- [x] T17: Deploy to Vercel (vercel --prod) — LIVE
+
+### Audit Loops Total: 4
+### Consecutive Clean Passes: 3/3 -- GATE PASSED
 
 ### Last Checkpoint
-7896ec0 — fix(data): add missing deep_half_guard position
+8e67f7a — fix: address audit findings from code review and security review
 
 ### Last Validation
-Build: PASS (641 modules, 138 kB JS, 24 kB CSS) | Tests: N/A | Lint: PASS
+Build: PASS (661 modules, 177.39 kB JS, 43.27 kB CSS, PWA sw.js) | Lint: PASS
 
 ### Last QA
-Feature: Full app | Score: PASS | Verdict: All 4 views + learning panel working | Iterations: 3
+Visual: PASS — Cards, List, Tree, Learn views verified on 390x844 viewport
+
+### Deployment
+- URL: https://bjj-knowledge-graph.vercel.app
+- Deployment ID: dpl_FiYDvw2VhGPDfxApQAf3Mmxxaexw
 
 ### Completed This Session
-- T1-T4: Supabase init + 115 techniques researched
-- T6: Supabase schema + client + auth + sync
-- T7-T9: View switcher + List + Tree + Card views
-- T10-T11: Learning engine + UI (store, engine, prerequisites, panel, sidebar toggles)
-- T12-T13: Auth UI + sync manager (unified localStorage + cloud sync)
-- T14: 2 audit loops — security fixes, code review fixes, QA fixes
-- Critical bug fix: missing deep_half_guard position broke entire graph rendering
+- Wave 1: CLAUDE.md, mobile detection, PWA manifest + icons
+- Wave 2: Bottom sheet, bottom nav, mobile card/list views, search overlay, learning panel
+- Wave 3: Responsive CSS, mobile routing, PWA service worker, touch gestures
+- Wave 4: Security review (0 critical), code review (4 critical fixed), visual QA, deploy
+- Total: ~4,000 lines new TypeScript + ~800 lines CSS across 15+ new files

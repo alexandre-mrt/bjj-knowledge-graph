@@ -10,13 +10,16 @@ import { CATEGORY_COLORS, DIFFICULTY_COLORS, TYPE_COLORS, capitalize, escapeHtml
 
 // === Constants ===
 
-const CATEGORY_ORDER: readonly PositionCategory[] = [
+export const CATEGORY_ORDER: readonly PositionCategory[] = [
 	"standing",
 	"top",
 	"bottom",
 	"leg_lock",
 	"transitional",
 ] as const;
+
+/** All tab options: null means "All categories" */
+export type CategoryTab = PositionCategory | null;
 
 // === Filter helpers ===
 
@@ -96,7 +99,7 @@ function renderPositionGroup(
 	header.className = "card-position-header";
 	header.innerHTML = `
 		<span class="card-position-name">${escapeHtml(position.name)}</span>
-		<span class="category-badge" style="background: ${categoryColor}20; color: ${categoryColor}; border: 1px solid ${categoryColor}40">${capitalize(position.category.replace("_", " "))}</span>
+		<span class="category-badge" style="background: ${categoryColor}20; color: ${categoryColor}; border: 1px solid ${categoryColor}40">${capitalize(position.category.replace(/_/g, " "))}</span>
 		<span class="card-tech-count">${techniques.length} technique${techniques.length !== 1 ? "s" : ""}</span>
 	`;
 
@@ -113,15 +116,64 @@ function renderPositionGroup(
 	return group;
 }
 
+// === Category tab bar ===
+
+function renderCategoryTabs(
+	activeCategory: CategoryTab,
+	onTabClick: (category: CategoryTab) => void,
+): HTMLElement {
+	const tabBar = document.createElement("div");
+	tabBar.className = "card-category-tabs";
+
+	const allTab = createTab("All", activeCategory === null, () => onTabClick(null));
+	tabBar.appendChild(allTab);
+
+	for (const cat of CATEGORY_ORDER) {
+		const color = CATEGORY_COLORS[cat] ?? "#9ca3af";
+		const label = capitalize(cat.replace(/_/g, " "));
+		const isActive = activeCategory === cat;
+		const tab = createTab(label, isActive, () => onTabClick(cat));
+		if (isActive) {
+			tab.style.borderBottomColor = color;
+		}
+		tab.dataset.category = cat;
+		tabBar.appendChild(tab);
+	}
+
+	return tabBar;
+}
+
+function createTab(label: string, isActive: boolean, onClick: () => void): HTMLElement {
+	const tab = document.createElement("button");
+	tab.className = `card-category-tab${isActive ? " active" : ""}`;
+	tab.textContent = label;
+	tab.type = "button";
+	tab.addEventListener("click", onClick);
+	return tab;
+}
+
 // === Main render function ===
+
+export interface CardViewOptions {
+	readonly activeCategory?: CategoryTab;
+	readonly onCategoryChange?: (category: CategoryTab) => void;
+}
 
 export function renderCardView(
 	container: HTMLElement,
 	data: GraphData,
 	filters: ActiveFilters,
 	onPositionClick: (positionId: string) => void,
+	options?: CardViewOptions,
 ): void {
 	container.innerHTML = "";
+
+	const activeCategory = options?.activeCategory ?? null;
+
+	// Render category tabs if a callback is provided
+	if (options?.onCategoryChange) {
+		container.appendChild(renderCategoryTabs(activeCategory, options.onCategoryChange));
+	}
 
 	const wrapper = document.createElement("div");
 	wrapper.className = "card-view";
@@ -147,8 +199,10 @@ export function renderCardView(
 		return a.name.localeCompare(b.name);
 	});
 
-	// Render each position group (skip those with 0 visible techniques)
+	// Render each position group, filtered by active category
 	for (const position of sortedPositions) {
+		if (activeCategory !== null && position.category !== activeCategory) continue;
+
 		const techniques = techByPosition.get(position.id);
 		if (!techniques || techniques.length === 0) continue;
 		wrapper.appendChild(renderPositionGroup(position, techniques, onPositionClick));
