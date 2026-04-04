@@ -9,9 +9,8 @@ import {
 } from "./graph";
 import { isLearned, markLearned, unmarkLearned } from "./learning";
 import { syncAfterLearn, syncAfterUnlearn } from "./supabase/sync-manager";
-import "./mobile.css";
 import { initSyncManager } from "./supabase/sync-manager";
-import type { ActiveFilters, GraphData, Technique, TechniqueType } from "./types";
+import type { GraphData, Technique, TechniqueType } from "./types";
 import { CATEGORY_COLORS, DIFFICULTY_COLORS, TYPE_COLORS, capitalize, escapeHtml } from "./types";
 import { initAuthUI } from "./ui/auth-ui";
 import { getActiveFilters, initFilters } from "./ui/filters";
@@ -26,17 +25,15 @@ import {
 	initBottomSheet,
 	openBottomSheet,
 } from "./ui/mobile/bottom-sheet";
-import { renderMobileLearningView } from "./ui/mobile/learning-mobile";
 import { initSearchOverlay, openSearchOverlay } from "./ui/mobile/search-overlay";
 import { initSearch } from "./ui/search";
 import { closeSidebar, initSidebar, openSidebar } from "./ui/sidebar";
 import { initMobileDetection, isMobile, onMobileChange } from "./utils/mobile";
-import { renderMobileCardView } from "./views/mobile-card-view";
-import { renderMobileListView } from "./views/mobile-list-view";
 import {
 	getActiveView,
 	initViewSwitcher,
 	notifyFiltersChanged,
+	setMobileMode,
 	switchView,
 } from "./views/view-switcher";
 
@@ -51,18 +48,10 @@ const TYPE_ORDER: readonly TechniqueType[] = [
 	"transition",
 ] as const;
 
-const DEFAULT_MOBILE_FILTERS: ActiveFilters = {
-	giNogiMode: "both",
-	types: new Set(),
-};
+// === Desktop initialization ===
 
-// === Desktop init (existing behavior) ===
-
-function initDesktopApp(data: GraphData): void {
-	const container = document.getElementById("graph-container");
-	if (!container) {
-		throw new Error("Missing #graph-container element");
-	}
+function initDesktopApp(data: GraphData, container: HTMLElement): void {
+	setMobileMode(false);
 
 	// Init sidebar with technique-to-flow handler + position navigate handler
 	initSidebar(
@@ -91,7 +80,7 @@ function initDesktopApp(data: GraphData): void {
 	// Render the default graph view
 	switchView("graph");
 
-	// Init filters — notify active view on change
+	// Init filters -- notify active view on change
 	initFilters((filters) => {
 		notifyFiltersChanged(filters);
 	});
@@ -154,74 +143,60 @@ function initDesktopApp(data: GraphData): void {
 	initMinimap();
 }
 
-// === Mobile init ===
+// === Mobile initialization ===
 
-function initMobileApp(data: GraphData): void {
-	const container = document.getElementById("graph-container");
-	if (!container) {
-		throw new Error("Missing #graph-container element");
-	}
+function initMobileApp(data: GraphData, _container: HTMLElement): void {
+	setMobileMode(true);
 
-	// 1. Init bottom sheet
+	// Init bottom sheet (position detail panel, replaces sidebar)
 	initBottomSheet();
 
-	// 2. Position click handler — opens bottom sheet with position details
-	const onPositionClick = (positionId: string): void => {
-		const content = buildPositionContent(data, positionId);
-		if (content) {
-			openBottomSheet(content);
-		}
-	};
+	// Init view switcher with mobile node click handler
+	initViewSwitcher(data, {
+		onNodeClick: (nodeId) => {
+			openPositionSheet(data, nodeId);
+		},
+		getActiveFilters,
+	});
 
-	// 3. Mobile view switcher function
-	const switchMobileView = (view: BottomNavTab): void => {
-		container.innerHTML = "";
-		setActiveTab(view);
-
-		switch (view) {
-			case "cards":
-				renderMobileCardView(container, data, DEFAULT_MOBILE_FILTERS, onPositionClick);
-				break;
-			case "list":
-				renderMobileListView(container, data, DEFAULT_MOBILE_FILTERS, onPositionClick);
-				break;
-			case "tree":
-				// Tree view reuses the list view with a different sorting approach
-				renderMobileListView(container, data, DEFAULT_MOBILE_FILTERS, onPositionClick);
-				break;
-			case "learn":
-				renderMobileLearningView(container, data, onPositionClick);
-				break;
-		}
-	};
-
-	// 4. Init bottom nav with callbacks
+	// Init bottom nav with tab change + search tap handlers
 	initBottomNav(
-		(view) => switchMobileView(view as BottomNavTab),
-		() => openSearchOverlay(),
+		(tab: string) => {
+			const viewName = tab as BottomNavTab;
+			switchView(viewName);
+		},
+		() => {
+			openSearchOverlay();
+		},
 	);
 
-	// 5. Init search overlay with data and onSelect callback
+	// Init search overlay with mobile-aware selection handler
 	initSearchOverlay(data, (id, kind) => {
 		if (kind === "position") {
-			onPositionClick(id);
+			openPositionSheet(data, id);
 		} else {
 			const tech = data.techniques.find((t) => t.id === id);
 			if (tech) {
-				onPositionClick(tech.fromPosition);
+				openPositionSheet(data, tech.fromPosition);
 			}
 		}
 	});
 
-	// 6. Default to card view
-	switchMobileView("cards");
+	// Init filters -- notify active view on change
+	initFilters((filters) => {
+		notifyFiltersChanged(filters);
+	});
+
+	// Default to card view on mobile
+	setActiveTab("cards");
+	switchView("cards");
 }
 
-// === Bottom sheet content builder ===
+// === Bottom sheet position detail ===
 
-function buildPositionContent(data: GraphData, positionId: string): BottomSheetContent | null {
+function openPositionSheet(data: GraphData, positionId: string): void {
 	const position = data.positions.find((p) => p.id === positionId);
-	if (!position) return null;
+	if (!position) return;
 
 	const techniques = data.techniques.filter((t) => t.fromPosition === positionId);
 	const categoryColor = CATEGORY_COLORS[position.category] ?? "#9ca3af";
@@ -257,11 +232,13 @@ function buildPositionContent(data: GraphData, positionId: string): BottomSheetC
 		html += "</div>";
 	}
 
-	return {
+	const content: BottomSheetContent = {
 		title: position.name,
 		subtitle,
 		html,
 	};
+
+	openBottomSheet(content);
 }
 
 function buildTechniqueRow(tech: Technique): string {
@@ -269,7 +246,7 @@ function buildTechniqueRow(tech: Technique): string {
 	const learned = isLearned(tech.id);
 	const checkedAttr = learned ? "checked" : "";
 
-	let row = `<div class="bs-technique-row" style="padding:8px 0;border-bottom:1px solid rgba(255,255,255,0.06);display:flex;align-items:flex-start;gap:10px">`;
+	let row = `<div style="padding:8px 0;border-bottom:1px solid rgba(255,255,255,0.06);display:flex;align-items:flex-start;gap:10px">`;
 
 	// Learning toggle checkbox
 	row += `<label style="flex-shrink:0;display:flex;align-items:center;cursor:pointer;min-height:28px">`;
@@ -360,16 +337,21 @@ function attachBottomSheetLearnHandlers(): void {
 async function init(): Promise<void> {
 	const data = await loadGraphData();
 
+	const container = document.getElementById("graph-container");
+	if (!container) {
+		throw new Error("Missing #graph-container element");
+	}
+
 	initMobileDetection();
 
 	// Reload on mobile/desktop switch for clean state
 	onMobileChange(() => window.location.reload());
 
 	if (isMobile()) {
-		initMobileApp(data);
+		initMobileApp(data, container);
 		attachBottomSheetLearnHandlers();
 	} else {
-		initDesktopApp(data);
+		initDesktopApp(data, container);
 	}
 
 	// Init cloud sync and auth UI (shared between mobile & desktop)
