@@ -9,7 +9,7 @@
 NIGHT_SHIFT_ENRICHED_SPEC.md
 
 ### Current Phase
-Stability Gate — Audit Loop 1 (consecutive clean passes: 0/3)
+Stability Gate — Audit Loop 2 (consecutive clean passes: 0/3, loop 1 found issues → fixed)
 
 ### Tasks
 
@@ -38,7 +38,8 @@ Stability Gate — Audit Loop 1 (consecutive clean passes: 0/3)
 - [x] T16: Visual verification on mobile viewport (390x844)
 - [x] T17: Deploy to Vercel (vercel --prod) — LIVE
 
-### Audit Loops Completed: 1
+### Audit Loops Total: 2
+### Consecutive Clean Passes: 0/3
 
 ### Last Checkpoint
 8e67f7a — fix: address audit findings from code review and security review
