@@ -1,64 +1,149 @@
-/* === Mobile-specific Styles ===
- *
- * Applied via the `.is-mobile` class on <html>, set by initMobileDetection().
- * Component-specific CSS is imported by each component's .ts file.
- */
+/* === Mobile Responsive Overrides === */
+/* All mobile-specific styles live here. Desktop styles remain in styles.css. */
+/* Breakpoint: 767px (mobile), 768px+ (desktop) */
+/* Also uses .is-mobile class set by initMobileDetection() for JS-driven toggles */
 
-/* --- Body padding for bottom nav --- */
-.is-mobile body {
-	overflow: auto;
-	padding-bottom: calc(56px + env(safe-area-inset-bottom, 0px));
+/* --- Utility classes (outside media query so desktop defaults apply) --- */
+.mobile-only {
+	display: none;
 }
 
-/* --- Graph container: relative flow instead of absolute overlay --- */
-.is-mobile #graph-container {
-	position: relative;
-	width: 100%;
-	height: auto;
-	min-height: calc(100svh - 56px - env(safe-area-inset-bottom, 0px));
-	top: auto;
-	left: auto;
+.desktop-only {
+	display: block;
 }
 
-/* --- Touch target normalization (44px minimum per Apple HIG) --- */
-.is-mobile button,
-.is-mobile a,
-.is-mobile [role="button"] {
-	min-height: 44px;
-	min-width: 44px;
+/* --- Scrollbar hiding utility --- */
+.hide-scrollbar::-webkit-scrollbar {
+	display: none;
 }
 
-/* --- Safe area insets on edge elements --- */
-.is-mobile #bottom-nav {
-	padding-bottom: env(safe-area-inset-bottom, 0px);
+.hide-scrollbar {
+	-ms-overflow-style: none;
+	scrollbar-width: none;
 }
 
-/* --- Smooth scrolling --- */
-.is-mobile html {
-	scroll-behavior: smooth;
-}
+/* === Mobile media query === */
+@media (max-width: 767px) {
+	/* --- Utility class overrides --- */
+	.mobile-only {
+		display: block;
+	}
 
-/* --- Touch scroll optimization on scrollable containers --- */
-.is-mobile .mcv-container,
-.is-mobile .mobile-list-view,
-.is-mobile .learning-mobile,
-.is-mobile .bottom-sheet-body,
-.is-mobile .search-overlay-content {
-	-webkit-overflow-scrolling: touch;
-}
+	.desktop-only {
+		display: none;
+	}
 
-/* --- Prevent text selection on interactive elements --- */
-.is-mobile .bottom-nav-tab,
-.is-mobile .mcv-tab,
-.is-mobile .mcv-chip,
-.is-mobile .mlist-chip {
-	user-select: none;
-	-webkit-user-select: none;
-}
+	/* --- Body & viewport --- */
+	body {
+		height: 100dvh;
+		overflow: auto;
+		overscroll-behavior: contain;
+		padding-bottom: calc(56px + env(safe-area-inset-bottom, 0px));
+	}
 
-/* --- Tap highlight removal for cleaner touch feedback --- */
-.is-mobile button,
-.is-mobile a,
-.is-mobile [role="button"] {
-	-webkit-tap-highlight-color: transparent;
+	/* --- Smooth scrolling --- */
+	html {
+		scroll-behavior: smooth;
+	}
+
+	/* --- Toolbar: hidden on mobile (replaced by bottom nav) --- */
+	#toolbar {
+		display: none;
+	}
+
+	/* --- Graph container: adjust for mobile bottom nav --- */
+	#graph-container {
+		position: relative;
+		width: 100%;
+		height: auto;
+		min-height: calc(100svh - 56px - env(safe-area-inset-bottom, 0px));
+		top: auto;
+		left: auto;
+		overflow-y: auto;
+		padding-top: env(safe-area-inset-top, 0px);
+		overscroll-behavior: contain;
+		-webkit-overflow-scrolling: touch;
+	}
+
+	/* --- Sidebar: hidden on mobile (replaced by bottom sheet) --- */
+	#sidebar {
+		display: none !important;
+	}
+
+	/* --- Legend & minimap: hidden on mobile --- */
+	#legend,
+	#minimap {
+		display: none;
+	}
+
+	/* --- Flow panel: position above bottom nav --- */
+	#flow-panel {
+		bottom: calc(56px + env(safe-area-inset-bottom, 0px));
+	}
+
+	/* --- Touch targets: enforce 44px minimum (WCAG / Apple HIG) --- */
+	button,
+	a,
+	[role="button"],
+	.clickable {
+		min-height: 44px;
+		min-width: 44px;
+	}
+
+	/* --- Safe area padding on edge-touching elements --- */
+	#flow-panel,
+	#graph-container {
+		padding-left: env(safe-area-inset-left, 0px);
+		padding-right: env(safe-area-inset-right, 0px);
+	}
+
+	/* --- Card view: single column on mobile --- */
+	.card-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.card-view {
+		padding: 8px;
+	}
+
+	/* --- List view table: hidden on mobile (replaced by mobile-list-view) --- */
+	.list-view table {
+		display: none;
+	}
+
+	/* --- Learning panel: full width on mobile --- */
+	.learning-panel {
+		width: 100%;
+		top: 0;
+		height: calc(100dvh - 56px - env(safe-area-inset-bottom, 0px));
+	}
+
+	/* --- Touch scroll optimization on scrollable containers --- */
+	.list-view,
+	.card-view,
+	.tree-view,
+	.mcv-container,
+	.mobile-list-view,
+	.learning-mobile,
+	.bottom-sheet-body,
+	.search-overlay-content {
+		-webkit-overflow-scrolling: touch;
+		overscroll-behavior: contain;
+	}
+
+	/* --- Prevent text selection on interactive elements --- */
+	.bottom-nav-tab,
+	.mcv-tab,
+	.mcv-chip,
+	.mlist-chip {
+		user-select: none;
+		-webkit-user-select: none;
+	}
+
+	/* --- Tap highlight removal for cleaner touch feedback --- */
+	button,
+	a,
+	[role="button"] {
+		-webkit-tap-highlight-color: transparent;
+	}
 }

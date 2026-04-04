@@ -13,6 +13,8 @@
 	--text: #e0e0e0;
 	--text-muted: #8892b0;
 	--dim: 0.15;
+	--safe-area-top: env(safe-area-inset-top, 0px);
+	--safe-area-bottom: env(safe-area-inset-bottom, 0px);
 }
 
 body {
