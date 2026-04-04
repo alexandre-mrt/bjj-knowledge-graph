@@ -45,6 +45,7 @@ let currentData: GraphData | null = null;
 let onTechniqueClick: ((techniqueId: string) => void) | null = null;
 let onPositionNavigate: ((positionId: string) => void) | null = null;
 let currentPositionId: string | null = null;
+let justOpened = false;
 
 export function initSidebar(
 	data: GraphData,
@@ -78,6 +79,7 @@ export function initSidebar(
 		const target = event.target as HTMLElement;
 		if (
 			sidebar &&
+			!justOpened &&
 			!sidebar.classList.contains("hidden") &&
 			!sidebar.contains(target) &&
 			!target.closest(".node-group") &&
@@ -104,6 +106,12 @@ export function openSidebar(positionId: string): void {
 
 	content.innerHTML = buildSidebarHTML(position, techniques);
 	sidebar.classList.remove("hidden");
+
+	// Guard against the same click event closing the sidebar immediately
+	justOpened = true;
+	requestAnimationFrame(() => {
+		justOpened = false;
+	});
 
 	// Attach technique expand handlers
 	attachTechniqueHandlers(content, techniques);
