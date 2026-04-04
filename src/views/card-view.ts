@@ -99,7 +99,7 @@ function renderPositionGroup(
 	header.className = "card-position-header";
 	header.innerHTML = `
 		<span class="card-position-name">${escapeHtml(position.name)}</span>
-		<span class="category-badge" style="background: ${categoryColor}20; color: ${categoryColor}; border: 1px solid ${categoryColor}40">${capitalize(position.category.replace("_", " "))}</span>
+		<span class="category-badge" style="background: ${categoryColor}20; color: ${categoryColor}; border: 1px solid ${categoryColor}40">${capitalize(position.category.replace(/_/g, " "))}</span>
 		<span class="card-tech-count">${techniques.length} technique${techniques.length !== 1 ? "s" : ""}</span>
 	`;
 
@@ -130,7 +130,7 @@ function renderCategoryTabs(
 
 	for (const cat of CATEGORY_ORDER) {
 		const color = CATEGORY_COLORS[cat] ?? "#9ca3af";
-		const label = capitalize(cat.replace("_", " "));
+		const label = capitalize(cat.replace(/_/g, " "));
 		const isActive = activeCategory === cat;
 		const tab = createTab(label, isActive, () => onTabClick(cat));
 		if (isActive) {

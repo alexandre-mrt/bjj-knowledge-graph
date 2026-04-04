@@ -1,7 +1,7 @@
 /* === Mobile List View === */
 
 .mobile-list-view {
-	height: 100vh;
+	height: 100dvh;
 	overflow-y: auto;
 	-webkit-overflow-scrolling: touch;
 }

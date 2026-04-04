@@ -9,7 +9,7 @@
 NIGHT_SHIFT_ENRICHED_SPEC.md
 
 ### Current Phase
-Complete
+Stability Gate — Audit Loop 1 (consecutive clean passes: 0/3)
 
 ### Tasks
 
