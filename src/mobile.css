@@ -1,0 +1,116 @@
+/* === Mobile Responsive Overrides === */
+/* All mobile-specific styles live here. Desktop styles remain in styles.css. */
+/* Breakpoint: 767px (mobile), 768px+ (desktop) */
+
+/* --- Utility classes (outside media query so desktop defaults apply) --- */
+.mobile-only {
+	display: none;
+}
+
+.desktop-only {
+	display: block;
+}
+
+/* --- Scrollbar hiding utility --- */
+.hide-scrollbar::-webkit-scrollbar {
+	display: none;
+}
+
+.hide-scrollbar {
+	-ms-overflow-style: none;
+	scrollbar-width: none;
+}
+
+/* === Mobile media query === */
+@media (max-width: 767px) {
+	/* --- Utility class overrides --- */
+	.mobile-only {
+		display: block;
+	}
+
+	.desktop-only {
+		display: none;
+	}
+
+	/* --- Body & viewport --- */
+	body {
+		height: 100dvh;
+		overscroll-behavior: contain;
+	}
+
+	/* --- Toolbar: hidden on mobile (replaced by bottom nav) --- */
+	#toolbar {
+		display: none;
+	}
+
+	/* --- Graph container: adjust for mobile bottom nav --- */
+	#graph-container {
+		position: relative;
+		height: calc(100dvh - 56px - env(safe-area-inset-bottom, 0px));
+		overflow-y: auto;
+		padding-top: env(safe-area-inset-top, 0px);
+		overscroll-behavior: contain;
+		-webkit-overflow-scrolling: touch;
+	}
+
+	/* --- Sidebar: hidden on mobile (replaced by bottom sheet) --- */
+	#sidebar {
+		display: none !important;
+	}
+
+	/* --- Legend & minimap: hidden on mobile --- */
+	#legend,
+	#minimap {
+		display: none;
+	}
+
+	/* --- Flow panel: position above bottom nav --- */
+	#flow-panel {
+		bottom: calc(56px + env(safe-area-inset-bottom, 0px));
+	}
+
+	/* --- Touch targets: enforce 44px minimum (WCAG) --- */
+	button,
+	a,
+	[role="button"],
+	.clickable {
+		min-height: 44px;
+		min-width: 44px;
+	}
+
+	/* --- Safe area padding on edge-touching elements --- */
+	#flow-panel,
+	#graph-container {
+		padding-left: env(safe-area-inset-left, 0px);
+		padding-right: env(safe-area-inset-right, 0px);
+	}
+
+	/* --- Card view: single column on mobile --- */
+	.card-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.card-view {
+		padding: 8px;
+	}
+
+	/* --- List view table: hidden on mobile (replaced by mobile-list-view) --- */
+	.list-view table {
+		display: none;
+	}
+
+	/* --- Learning panel: full width on mobile --- */
+	.learning-panel {
+		width: 100%;
+		top: 0;
+		height: calc(100dvh - 56px - env(safe-area-inset-bottom, 0px));
+	}
+
+	/* --- Scrollable containers: smooth touch scrolling --- */
+	.list-view,
+	.card-view,
+	.tree-view {
+		-webkit-overflow-scrolling: touch;
+		overscroll-behavior: contain;
+	}
+}

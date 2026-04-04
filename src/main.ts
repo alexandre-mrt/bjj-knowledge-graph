@@ -1,3 +1,4 @@
+import "./mobile.css";
 import { loadGraphData } from "./data-loader";
 import {
 	applyFilters,
