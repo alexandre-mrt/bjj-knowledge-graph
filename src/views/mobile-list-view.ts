@@ -8,6 +8,7 @@ import type {
 	TechniqueType,
 } from "../types";
 import { CATEGORY_COLORS, DIFFICULTY_COLORS, TYPE_COLORS, capitalize, escapeHtml } from "../types";
+import "./mobile-list-view.css";
 
 // === Constants ===
 
@@ -439,7 +440,7 @@ function buildTechniqueRow(
 	if (tech.famousFor) {
 		const famous = document.createElement("div");
 		famous.className = "mlist-famous-for";
-		famous.textContent = escapeHtml(tech.famousFor);
+		famous.textContent = tech.famousFor;
 		row.appendChild(famous);
 	}
 

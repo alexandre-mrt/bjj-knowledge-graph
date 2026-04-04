@@ -1,210 +1,219 @@
-/**
- * Touch gesture utilities for the BJJ Knowledge Graph app.
- *
- * Provides swipe detection and long-press handling using the
- * Pointer Events API for unified mouse/touch/pen support.
- */
+// === Types ===
+
+export interface SwipeEvent {
+	readonly direction: "left" | "right" | "up" | "down";
+	readonly distance: number;
+	readonly velocity: number;
+	readonly startX: number;
+	readonly startY: number;
+	readonly endX: number;
+	readonly endY: number;
+}
+
+export interface GestureOptions {
+	readonly minDistance?: number;
+	readonly maxTime?: number;
+	readonly preventScroll?: boolean;
+}
+
+export interface LongPressEvent {
+	readonly x: number;
+	readonly y: number;
+	readonly target: HTMLElement;
+}
 
 // === Constants ===
 
-const DEFAULT_SWIPE_THRESHOLD = 50;
-const DEFAULT_SWIPE_RESTRAINT = 100;
-const DEFAULT_SWIPE_TIMEOUT = 300;
+const DEFAULT_MIN_DISTANCE = 50;
+const DEFAULT_MAX_TIME = 300;
 const DEFAULT_LONG_PRESS_DURATION = 500;
-const LONG_PRESS_MOVE_TOLERANCE = 10;
-const HAPTIC_DURATION = 50;
+const MOVEMENT_CANCEL_THRESHOLD = 10;
 
-const PRESSING_CLASS = "pressing";
+// === Swipe detection ===
 
-// === Types ===
+export function onSwipe(
+	element: HTMLElement,
+	callback: (event: SwipeEvent) => void,
+	options?: GestureOptions,
+): () => void {
+	const minDistance = options?.minDistance ?? DEFAULT_MIN_DISTANCE;
+	const maxTime = options?.maxTime ?? DEFAULT_MAX_TIME;
+	const preventScroll = options?.preventScroll ?? false;
 
-export interface SwipeOptions {
-	/** Minimum swipe distance in px (default: 50) */
-	readonly threshold?: number;
-	/** Maximum perpendicular movement in px (default: 100) */
-	readonly restraint?: number;
-	/** Maximum swipe duration in ms (default: 300) */
-	readonly timeout?: number;
-}
+	let startX = 0;
+	let startY = 0;
+	let startTime = 0;
+	let activePointerId: number | null = null;
+	let originalTouchAction = "";
 
-export type SwipeDirection = "left" | "right" | "up" | "down";
-export type SwipeCallback = (direction: SwipeDirection) => void;
+	function handlePointerDown(e: PointerEvent): void {
+		// Ignore multi-touch: only track the first pointer
+		if (activePointerId !== null) return;
 
-export interface LongPressOptions {
-	/** Duration in ms before triggering (default: 500) */
-	readonly duration?: number;
-}
+		activePointerId = e.pointerId;
+		startX = e.clientX;
+		startY = e.clientY;
+		startTime = Date.now();
 
-export type LongPressCallback = (element: HTMLElement, event: PointerEvent) => void;
-
-// === SwipeDetector ===
-
-export class SwipeDetector {
-	private readonly element: HTMLElement;
-	private readonly callback: SwipeCallback;
-	private readonly threshold: number;
-	private readonly restraint: number;
-	private readonly timeout: number;
-
-	private startX = 0;
-	private startY = 0;
-	private startTime = 0;
-
-	private readonly handlePointerDown: (e: PointerEvent) => void;
-	private readonly handlePointerUp: (e: PointerEvent) => void;
-
-	constructor(element: HTMLElement, callback: SwipeCallback, options?: SwipeOptions) {
-		this.element = element;
-		this.callback = callback;
-		this.threshold = options?.threshold ?? DEFAULT_SWIPE_THRESHOLD;
-		this.restraint = options?.restraint ?? DEFAULT_SWIPE_RESTRAINT;
-		this.timeout = options?.timeout ?? DEFAULT_SWIPE_TIMEOUT;
-
-		this.handlePointerDown = (e: PointerEvent): void => {
-			this.startX = e.clientX;
-			this.startY = e.clientY;
-			this.startTime = Date.now();
-		};
-
-		this.handlePointerUp = (e: PointerEvent): void => {
-			const elapsed = Date.now() - this.startTime;
-			if (elapsed > this.timeout) return;
-
-			const dx = e.clientX - this.startX;
-			const dy = e.clientY - this.startY;
-			const absDx = Math.abs(dx);
-			const absDy = Math.abs(dy);
-
-			if (absDx >= this.threshold && absDy <= this.restraint) {
-				// Horizontal swipe
-				this.callback(dx > 0 ? "right" : "left");
-			} else if (absDy >= this.threshold && absDx <= this.restraint) {
-				// Vertical swipe
-				this.callback(dy > 0 ? "down" : "up");
-			}
-			// If neither axis passes threshold or both exceed restraint, no swipe detected
-		};
-
-		this.element.addEventListener("pointerdown", this.handlePointerDown);
-		this.element.addEventListener("pointerup", this.handlePointerUp);
-	}
-
-	destroy(): void {
-		this.element.removeEventListener("pointerdown", this.handlePointerDown);
-		this.element.removeEventListener("pointerup", this.handlePointerUp);
-	}
-}
-
-// === LongPressDetector ===
-
-export class LongPressDetector {
-	private readonly element: HTMLElement;
-	private readonly callback: LongPressCallback;
-	private readonly duration: number;
-
-	private timer: ReturnType<typeof setTimeout> | null = null;
-	private startX = 0;
-	private startY = 0;
-
-	private readonly handlePointerDown: (e: PointerEvent) => void;
-	private readonly handlePointerMove: (e: PointerEvent) => void;
-	private readonly handlePointerUp: () => void;
-	private readonly handleContextMenu: (e: Event) => void;
-
-	constructor(element: HTMLElement, callback: LongPressCallback, options?: LongPressOptions) {
-		this.element = element;
-		this.callback = callback;
-		this.duration = options?.duration ?? DEFAULT_LONG_PRESS_DURATION;
-
-		this.handlePointerDown = (e: PointerEvent): void => {
-			this.startX = e.clientX;
-			this.startY = e.clientY;
-			this.element.classList.add(PRESSING_CLASS);
-
-			this.timer = setTimeout(() => {
-				this.triggerHaptic();
-				this.callback(this.element, e);
-				this.cleanup();
-			}, this.duration);
-		};
-
-		this.handlePointerMove = (e: PointerEvent): void => {
-			if (this.timer === null) return;
-
-			const dx = Math.abs(e.clientX - this.startX);
-			const dy = Math.abs(e.clientY - this.startY);
-
-			if (dx > LONG_PRESS_MOVE_TOLERANCE || dy > LONG_PRESS_MOVE_TOLERANCE) {
-				this.cancelTimer();
-			}
-		};
-
-		this.handlePointerUp = (): void => {
-			this.cancelTimer();
-		};
-
-		this.handleContextMenu = (e: Event): void => {
-			e.preventDefault();
-		};
-
-		this.element.addEventListener("pointerdown", this.handlePointerDown);
-		this.element.addEventListener("pointermove", this.handlePointerMove);
-		this.element.addEventListener("pointerup", this.handlePointerUp);
-		this.element.addEventListener("pointercancel", this.handlePointerUp);
-		this.element.addEventListener("contextmenu", this.handleContextMenu);
-	}
-
-	destroy(): void {
-		this.cancelTimer();
-		this.element.removeEventListener("pointerdown", this.handlePointerDown);
-		this.element.removeEventListener("pointermove", this.handlePointerMove);
-		this.element.removeEventListener("pointerup", this.handlePointerUp);
-		this.element.removeEventListener("pointercancel", this.handlePointerUp);
-		this.element.removeEventListener("contextmenu", this.handleContextMenu);
-	}
-
-	private cancelTimer(): void {
-		if (this.timer !== null) {
-			clearTimeout(this.timer);
-			this.timer = null;
+		if (preventScroll) {
+			originalTouchAction = element.style.touchAction;
+			element.style.touchAction = "none";
 		}
-		this.element.classList.remove(PRESSING_CLASS);
+
+		element.setPointerCapture(e.pointerId);
 	}
 
-	private cleanup(): void {
-		this.timer = null;
-		this.element.classList.remove(PRESSING_CLASS);
+	function handlePointerMove(e: PointerEvent): void {
+		if (e.pointerId !== activePointerId) return;
+		// Pointer move is tracked implicitly via start/end positions
+		// No per-frame work needed since we only care about start and end
 	}
 
-	private triggerHaptic(): void {
-		if (typeof navigator !== "undefined" && "vibrate" in navigator) {
-			navigator.vibrate(HAPTIC_DURATION);
+	function handlePointerUp(e: PointerEvent): void {
+		if (e.pointerId !== activePointerId) return;
+
+		const endX = e.clientX;
+		const endY = e.clientY;
+		const elapsed = Date.now() - startTime;
+
+		activePointerId = null;
+
+		if (preventScroll) {
+			element.style.touchAction = originalTouchAction;
+		}
+
+		// Reject if gesture took too long
+		if (elapsed > maxTime) return;
+
+		const deltaX = endX - startX;
+		const deltaY = endY - startY;
+		const absX = Math.abs(deltaX);
+		const absY = Math.abs(deltaY);
+
+		// Use the dominant axis distance
+		const distance = Math.max(absX, absY);
+
+		// Reject if distance too small
+		if (distance < minDistance) return;
+
+		const velocity = distance / elapsed;
+
+		// Determine direction based on dominant axis
+		let direction: SwipeEvent["direction"];
+		if (absX >= absY) {
+			direction = deltaX > 0 ? "right" : "left";
+		} else {
+			direction = deltaY > 0 ? "down" : "up";
+		}
+
+		callback({
+			direction,
+			distance,
+			velocity,
+			startX,
+			startY,
+			endX,
+			endY,
+		});
+	}
+
+	function handlePointerCancel(e: PointerEvent): void {
+		if (e.pointerId !== activePointerId) return;
+		activePointerId = null;
+
+		if (preventScroll) {
+			element.style.touchAction = originalTouchAction;
 		}
 	}
+
+	element.addEventListener("pointerdown", handlePointerDown);
+	element.addEventListener("pointermove", handlePointerMove);
+	element.addEventListener("pointerup", handlePointerUp);
+	element.addEventListener("pointercancel", handlePointerCancel);
+
+	return () => {
+		element.removeEventListener("pointerdown", handlePointerDown);
+		element.removeEventListener("pointermove", handlePointerMove);
+		element.removeEventListener("pointerup", handlePointerUp);
+		element.removeEventListener("pointercancel", handlePointerCancel);
+
+		if (preventScroll) {
+			element.style.touchAction = originalTouchAction;
+		}
+	};
 }
 
-// === Helper functions ===
+// === Long press detection ===
 
-/**
- * Convenience function: creates a SwipeDetector and returns a cleanup function.
- */
-export function attachSwipe(
+export function onLongPress(
 	element: HTMLElement,
-	callback: SwipeCallback,
-	options?: SwipeOptions,
+	callback: (event: LongPressEvent) => void,
+	duration?: number,
 ): () => void {
-	const detector = new SwipeDetector(element, callback, options);
-	return () => detector.destroy();
-}
+	const holdDuration = duration ?? DEFAULT_LONG_PRESS_DURATION;
 
-/**
- * Convenience function: creates a LongPressDetector and returns a cleanup function.
- */
-export function attachLongPress(
-	element: HTMLElement,
-	callback: LongPressCallback,
-	options?: LongPressOptions,
-): () => void {
-	const detector = new LongPressDetector(element, callback, options);
-	return () => detector.destroy();
+	let timerId: ReturnType<typeof setTimeout> | null = null;
+	let startX = 0;
+	let startY = 0;
+	let activePointerId: number | null = null;
+
+	function clearTimer(): void {
+		if (timerId !== null) {
+			clearTimeout(timerId);
+			timerId = null;
+		}
+	}
+
+	function handlePointerDown(e: PointerEvent): void {
+		// Ignore multi-touch
+		if (activePointerId !== null) return;
+
+		activePointerId = e.pointerId;
+		startX = e.clientX;
+		startY = e.clientY;
+
+		const target = e.target as HTMLElement;
+
+		timerId = setTimeout(() => {
+			timerId = null;
+			callback({ x: startX, y: startY, target });
+		}, holdDuration);
+	}
+
+	function handlePointerMove(e: PointerEvent): void {
+		if (e.pointerId !== activePointerId) return;
+
+		// Cancel if the pointer moved too far (finger drift)
+		const deltaX = Math.abs(e.clientX - startX);
+		const deltaY = Math.abs(e.clientY - startY);
+
+		if (deltaX > MOVEMENT_CANCEL_THRESHOLD || deltaY > MOVEMENT_CANCEL_THRESHOLD) {
+			clearTimer();
+		}
+	}
+
+	function handlePointerUp(e: PointerEvent): void {
+		if (e.pointerId !== activePointerId) return;
+		activePointerId = null;
+		clearTimer();
+	}
+
+	function handlePointerCancel(e: PointerEvent): void {
+		if (e.pointerId !== activePointerId) return;
+		activePointerId = null;
+		clearTimer();
+	}
+
+	element.addEventListener("pointerdown", handlePointerDown);
+	element.addEventListener("pointermove", handlePointerMove);
+	element.addEventListener("pointerup", handlePointerUp);
+	element.addEventListener("pointercancel", handlePointerCancel);
+
+	return () => {
+		clearTimer();
+		element.removeEventListener("pointerdown", handlePointerDown);
+		element.removeEventListener("pointermove", handlePointerMove);
+		element.removeEventListener("pointerup", handlePointerUp);
+		element.removeEventListener("pointercancel", handlePointerCancel);
+	};
 }
