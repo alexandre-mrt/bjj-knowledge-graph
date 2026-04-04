@@ -7,6 +7,7 @@ import {
 	resetHighlights,
 	switchLayout,
 } from "./graph";
+import { registerPWA } from "./pwa-register";
 import { initSyncManager } from "./supabase/sync-manager";
 import { initAuthUI } from "./ui/auth-ui";
 import { getActiveFilters, initFilters } from "./ui/filters";
@@ -123,6 +124,9 @@ async function init(): Promise<void> {
 	// Init cloud sync and auth UI (no-op if Supabase not configured)
 	initSyncManager();
 	initAuthUI();
+
+	// Register PWA service worker for offline support
+	registerPWA();
 
 	console.log("BJJ Knowledge Graph initialized");
 }
