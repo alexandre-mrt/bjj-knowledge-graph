@@ -51,7 +51,7 @@ body {
 	align-items: center;
 	gap: 12px;
 	padding: 0 16px;
-	z-index: 10;
+	z-index: 15;
 	border-bottom: 1px solid var(--primary);
 }
 
