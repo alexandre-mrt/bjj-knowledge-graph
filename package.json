@@ -15,7 +15,7 @@
 	"devDependencies": {
 		"@biomejs/biome": "^1",
 		"@types/d3": "^7",
-		"typescript": "^5",
+		"typescript": "^6",
 		"vite": "^6",
 		"vite-plugin-pwa": "^1.2.0"
 	}
