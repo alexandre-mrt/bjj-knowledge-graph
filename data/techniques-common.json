@@ -1453,7 +1453,7 @@
 		"gi_nogi": "universal",
 		"difficulty": "advanced",
 		"style": "offensive",
-		"counters": ["base_recovery", "guard_pull_counter_pass"],
+		"counters": ["guard_pull_counter_pass"],
 		"famous_for": "Miyao Brothers",
 		"video_keywords": "guard pull immediate sweep BJJ competition Miyao",
 		"attack_chains": ["armbar_from_mount", "cross_collar_choke_mount", "arm_triangle_mount"],
@@ -1472,11 +1472,7 @@
 		"counters": ["guard_pull_standard", "butterfly_hook_sweep"],
 		"famous_for": "Andre Galvao",
 		"video_keywords": "guard pull counter pass Andre Galvao BJJ defense",
-		"attack_chains": [
-			"knee_on_belly_transition",
-			"mount_from_side_control",
-			"north_south_transition"
-		],
+		"attack_chains": ["mount_transition_from_side", "north_south_transition"],
 		"video_url": "https://www.youtube.com/watch?v=gstQuj57i_Y"
 	},
 	{

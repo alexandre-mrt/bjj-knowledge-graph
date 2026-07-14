@@ -6,6 +6,7 @@
 		"dev": "vite",
 		"build": "vite build",
 		"lint": "bunx biome check --write .",
+		"validate": "bun scripts/validate-data.ts",
 		"preview": "vite preview"
 	},
 	"dependencies": {

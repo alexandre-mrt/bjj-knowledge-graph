@@ -88,7 +88,10 @@ nodes, and the graph turns to spaghetti.
 **The second graph.** `counters` and `attack_chains` reference other *technique* ids, so the dataset
 also contains a technique-level graph layered on top of the position-level one. Flow Mode walks it:
 pick a technique, and the app highlights the positions and edges its attack chain runs through
-(depth 1), which is much closer to how a system like Danaher's actually reads.
+(depth 1), which is much closer to how a system like Danaher's actually reads. All 1047 of these
+cross-references resolve to a real technique, and `bun run validate` is what keeps that true — the
+app resolves them with `Array.find`, so a dangling id fails *silently* (dead text in the sidebar,
+skipped by Flow Mode) rather than loudly. CI fails the build instead.
 
 The JSON is snake_case; `src/data-loader.ts` is the only place that knows that, and maps it to the
 camelCase domain types in `src/types.ts`.
@@ -120,25 +123,31 @@ auth/sync affordance stays hidden when they are not.
 
 ```bash
 bun install
-bun run dev      # vite dev server
-bun run build    # typechecked separately: bunx tsc --noEmit
-bun run lint     # biome check --write .
+bun run dev       # vite dev server
+bun run build     # typechecked separately: bunx tsc --noEmit
+bun run lint      # biome check --write .
+bun run validate  # dataset referential integrity (also runs in CI)
 ```
 
 Stack: TypeScript, D3 v7, Vite, Biome, vite-plugin-pwa, optional Supabase. No framework.
 
 ## Honest limitations
 
-- **No automated tests.** CI runs Biome, `tsc --noEmit` and the production build — that is all it
-  proves. The dataset has no schema validation step either; a bad `from_position` id would only show
-  up as a missing node at runtime (it did, once).
+- **No automated tests.** CI runs Biome, `tsc --noEmit`, `bun run validate` and the production build
+  — that is all it proves. No unit tests, and nothing exercises the UI.
+- **`validate` checks references, not values.** It proves every id resolves (and that no id is
+  duplicated), which is the failure mode that used to bite: five `counters` / `attack_chains` ids
+  pointed at techniques that did not exist and silently resolved to nothing. It does *not* validate
+  field types or enum values — a `difficulty` of `"banana"` would sail through.
 - **The data is opinionated, not authoritative.** 366 techniques is a decent map of the modern game,
   not a complete one — it leans towards the systems in `research/`. `difficulty` and the prerequisite
   ordering used by the Progress view are hand-assigned heuristics, not a real curriculum.
 - **The edge data is incomplete.** 61 of the 214 transitions have an empty `technique_ids` — they
   assert that a path from A to B exists, but no technique is attached to it yet. They still render as
-  arrows, so the graph looks more complete than the data underneath it is. A further 34 non-terminal
-  techniques are referenced by no transition at all, so they never appear on an edge.
+  arrows, so the graph looks more complete than the data underneath it is. Side control → knee-on-
+  belly is one of them: the edge is drawn, but the dataset holds no technique that *enters*
+  knee-on-belly, only four that leave it. A further 34 non-terminal techniques are referenced by no
+  transition at all, so they never appear on an edge.
 - 15 of 366 techniques have no video link.
 - Techniques are not nodes, so you cannot pathfind "shortest route from closed guard to a heel hook"
   at technique granularity — only position granularity.

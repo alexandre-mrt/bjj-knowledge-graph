@@ -28,5 +28,8 @@ jobs:
       - name: Typecheck
         run: bunx tsc --noEmit
 
+      - name: Validate dataset referential integrity
+        run: bun run validate
+
       - name: Build
         run: bun run build

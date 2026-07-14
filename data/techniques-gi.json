@@ -1407,10 +1407,10 @@
 		"gi_nogi": "gi_only",
 		"difficulty": "intermediate",
 		"style": "offensive",
-		"counters": ["knee_cut_pass", "toreando_pass"],
+		"counters": ["knee_cut_pass_gi", "toreando_pass"],
 		"famous_for": "Paulo Miyao",
 		"video_keywords": "De La Riva guard pull gi BJJ Paulo Miyao",
-		"attack_chains": ["berimbolo", "dlr_sweep_basic", "kiss_of_the_dragon"],
+		"attack_chains": ["berimbolo", "dlr_sweep", "kiss_of_the_dragon"],
 		"video_url": "https://www.youtube.com/watch?v=Ct5yCkAxuis"
 	},
 	{
