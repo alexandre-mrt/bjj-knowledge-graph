@@ -65,9 +65,13 @@ anywhere, so `to_position: null` is the signal for "terminal move".
 ```
 
 **Transitions are the edges.** An edge is not one technique — it is the *bundle* of every technique
-that gets you from A to B, which is why `technique_ids` is an array. Rendering one edge per technique
-turns the graph into spaghetti; bundling keeps 366 techniques inside 214 readable arrows, and the
-arrow is coloured by the bundle's `primary_type`.
+that gets you from A to B, which is why `technique_ids` is an array, and the arrow is coloured by the
+bundle's `primary_type`. Not every technique can be an edge: the 121 submissions are terminal
+(`to_position: null`), which leaves 245 that actually move you somewhere. The 214 transitions
+reference 211 of those 245, and the references concentrate into the 153 edges that carry at least one
+technique — 120 carry exactly one, 33 bundle several, and the largest bundle holds 23. That last
+number is the whole point: rendering one arrow per technique would put 23 parallel edges between two
+nodes, and the graph turns to spaghetti.
 
 ```json
 {
@@ -131,6 +135,10 @@ Stack: TypeScript, D3 v7, Vite, Biome, vite-plugin-pwa, optional Supabase. No fr
 - **The data is opinionated, not authoritative.** 366 techniques is a decent map of the modern game,
   not a complete one — it leans towards the systems in `research/`. `difficulty` and the prerequisite
   ordering used by the Progress view are hand-assigned heuristics, not a real curriculum.
+- **The edge data is incomplete.** 61 of the 214 transitions have an empty `technique_ids` — they
+  assert that a path from A to B exists, but no technique is attached to it yet. They still render as
+  arrows, so the graph looks more complete than the data underneath it is. A further 34 non-terminal
+  techniques are referenced by no transition at all, so they never appear on an edge.
 - 15 of 366 techniques have no video link.
 - Techniques are not nodes, so you cannot pathfind "shortest route from closed guard to a heel hook"
   at technique granularity — only position granularity.
